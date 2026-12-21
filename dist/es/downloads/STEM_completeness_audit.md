@@ -6,7 +6,7 @@ Verificación: 2026-10-02. Versión 51.
 
 CHE/ESP/FRA escenarios de decisión familiar, niveles de cursos junior y puertas de la escuela/campamento Rosenberg
 
-Fichas en la base: 12707. Competiciones: 5584. Eventos: 883. Campamentos o programas: 6240. Perfiles de ligas y programas: 359. Fichas de grandes exposiciones y exposiciones especializadas: 775. Se cuentan ediciones y sedes.
+Total de fichas 12741. Competiciones 5586. Eventos 886. Campamentos y programas 6269. Perfiles de ligas y programas 359. Las 775 fichas de ferias grandes y especializadas cuentan ediciones y sedes, no marcas únicas.
 
 Hay fichas concretas para 245 de 249 países y territorios. Países auditados por completo: 0. Revisión histórica v51: se añadieron 21 fichas y 3 perfiles. Se conservaron todas las fichas anteriores.
 
@@ -14,16 +14,16 @@ Hay fichas concretas para 245 de 249 países y territorios. Países auditados po
 
 ○ Continente ○ Países/territorios con grabaciones de la competencia ○ grandes exposiciones ○ Campamentos / programas
 |---|---:|---:|---:|---:|
-| América del Norte | 41 | 2251 | 200 | 1588 |
-| América del Sur | 15 | 509 | 65 | 306 |
-| Europa | 55 | 796 | 189 | 1809 |
+| América del Norte | 41 | 2252 | 200 | 1596 |
+| América del Sur | 15 | 509 | 65 | 311 |
+| Europa | 55 | 797 | 189 | 1811 |
 | África | 61 | 293 | 52 | 167 |
-| Asia | 51 | 1305 | 219 | 1939 |
+| Asia | 51 | 1305 | 219 | 1953 |
 | Oceanía | 28 | 185 | 48 | 416 |
 
 Fichas interregionales o globales sin continente asignado: 267. América del Norte incluye América Central y el Caribe. Las cifras reflejan el inventario de la base.
 
-VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibrada.
+VEX: 821 de 5586 fichas de competiciones (14.7%). Hay un claro sesgo de cobertura.
 
 ## Lo que queda
 
@@ -121,7 +121,7 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **Robotex International**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robotex.international/lego-sumo
 - **RobotChallenge**: 17 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robotchallenge.org.cn/competition-RobotSumo.html
 - **ENJOY AI**: 6 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.enjoyaiglobal.org/
-- **Junior Botball Challenge**: 4 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.kipr.org/junior-botball-challenge
+- **Junior Botball Challenge**: 4 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.kipr.org/jr-botball/events-jbc
 - **International Robot Olympiad**: 11 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.iroc.org/home?l=ko&s=10280
 - **IYRC**: 1 tarjeta, 0 con fechas exactas futuras. https://www.myrobotacademy.ai/iyrcasean2026
 - **International Robot Challenge · Egypt**: 8 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://international-robotchallenge.org/competition/robo-boom
@@ -195,7 +195,7 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - *Australian STEM Video Game Challenge**: 1 tarjeta, 0 con fechas exactas futuras. https://www.stemgames.org.au/
 - **RoboCupJunior Australia · Primary / Australian Open**: 1 tarjeta, 0 con fechas exactas futuras. https://www.robocupjunior.org.au/challenge-regions/nat/
 - **WRO Switzerland · Starter / Elementary**: 5 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://wro.swiss/en/information-on/categories-and-age-groups/
-- **WRO Spain · RoboBasic a partir de los 6 años / Elementary**: 4 tarjetas, 0 con fechas exactas futuras. https://www.wroboto.es/competicion/
+- **WRO Spain · RoboBasic desde los 6 años / Elementary**: 5 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.wroboto.es/competicion/
 - **FIRST LEGO League · Switzerland / Spain / France**: 12 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firstlegoleague.soy/inscripciones-bioglow/
 - **Coupe de France de Robotique Junior / Eurobot Junior**: 7 fichas, 7 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.coupederobotique.fr/participer-a-la-coupe-junior/
 - **WRO India · Rutas nacionales**: 2 tarjetas, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://wroindia.org/season-2026/
@@ -292,7 +292,7 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **WRO Guatemala · STEAM Group / UVG**: 2 tarjetas, 0 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://noticias.uvg.edu.gt/uvg-steam-group-final-nacional-robotica-wro-2026/
 - **WRO Colombia · Fundación Conecta +**: 1 tarjeta, 0 con fechas exactas futuras, perfil y tarjetas, cobertura local parcial. https://wrocolombia.org/
 - **RECF Achieve · Pinnacle**: 356 fichas, 179 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/recf-robotics-competition/
-- **RECF Inspire · Pinnacle**: 9 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://games.recf.org/inspire/2.0
+- **RECF Inspire · Pinnacle**: 9 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://games.recf.org/inspire/3.0
 - **RECF ADC Pro · Off Grid**: 28 fichas, 17 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://games.recf.org/pro/2.0
 - **RECF Launch · Crossfield**: 0 fichas, 0 con fechas futuras precisas. sólo el perfil; no se ha añadido el calendario de etapas. https://games.recf.org/launch-robotics/1.1
 - **International Scratch Creative Programming Olympiad**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://creativeprogramming.org/

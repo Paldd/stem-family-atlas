@@ -1,6 +1,6 @@
 # Vacaciones 2026–2027: Expedientes detallados
 
-Estado de la base: 2026-11-10. 2565 fichas en 141 países y territorios. Cada ficha indica las fechas de comprobación de sus fuentes.
+Base a fecha de 2026-11-10. 2618 fichas en 141 países. Cada ficha indica las fechas de revisión de las fuentes.
 
 El paso más profundo prioritario: campamentos comunes y temáticos, cursos técnicos y pensiones vacacionales. es un registro separado de programas/operadores, no el número de campamentos únicos en la antigua base de turnos y actividades.
 
@@ -61776,7 +61776,7 @@ Francia - París 15 - Centro Helen Doron
 
 Suiza · TechLabs ELYS · Elsässerstrasse 215 · Basel
 
-**Se ha comprobado:** 2026-11-07
+**Verificado:** 2026-12-20
 
 **edad:** El título indica 6–9 años y la descripción 6–8. Confirmar admisión a los 9 años con TechLabs.
 
@@ -61886,7 +61886,7 @@ Suiza · TechLabs ELYS · Elsässerstrasse 215 · Basel
 
 - [pago/revocación/día versus overnight](https://www.techlabs.ch/terms-and-conditions) · 2026-10-06
 
-- [Página oficial del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c69aa724869c_7779904111.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%208-12) · 2026-11-07
+- [Página oficial del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c69aa724869c_7779904111.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%208-12) · 2026-12-20
 
 - [Página oficial del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c6a09210476a_7789932157.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%2015-19) · 2026-11-07
 
@@ -115202,7 +115202,7 @@ Costa Rica · Talenttec · Los Parques, San Ramón
 
 México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
-**Se ha comprobado:** 2026-11-06
+**Verificado:** 2026-12-20
 
 **edad:** 6 años y 8 años
 
@@ -115212,7 +115212,7 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 **Alojamiento:** Clases presenciales regulares por edades.
 
-**Fechas / estado:** Sáb 09:00–10:30.
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo. 09:00–10:30
 
 **Precio / año:** sin establecer · La tarifa de este programa no está publicada.
 
@@ -115234,13 +115234,13 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 ### Fuentes
 
-- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-11-06
+- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-12-20
 
 ## CP1501 · Inspire Robotics · Santa Cruz Atoyac · 9-11
 
 México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
-**Se ha comprobado:** 2026-11-06
+**Verificado:** 2026-12-20
 
 **edad:** 9–11 años
 
@@ -115250,7 +115250,7 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 **Alojamiento:** Clases presenciales regulares por edades.
 
-**Fechas / estado:** Sáb 10:30–12:00.
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo. 10:30–12:00
 
 **Precio / año:** sin establecer · La tarifa de este programa no está publicada.
 
@@ -115272,13 +115272,13 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 ### Fuentes
 
-- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-11-06
+- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-12-20
 
 ## CP1502 · Inspire Robotics · Santa Cruz Atoyac · 12-17
 
 México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
-**Se ha comprobado:** 2026-11-06
+**Verificado:** 2026-12-20
 
 **edad:** 12–17 años
 
@@ -115288,7 +115288,7 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 **Alojamiento:** Clases presenciales regulares por edades.
 
-**Fechas / estado:** Sáb 12:00–13:30.
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo. 12:00–13:30
 
 **Precio / año:** sin establecer · La tarifa de este programa no está publicada.
 
@@ -115310,7 +115310,7 @@ México · Casa de Cultura Santa Cruz Atoyac · CDMX
 
 ### Fuentes
 
-- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-11-06
+- [Inspire Robotics · cursos en Casa de Cultura](https://www.inspirerobotics.com.mx/casa-de-cultura) · 2026-12-20
 
 ## CP1503 · Tech & Science Kids · CreateLab
 
@@ -131392,7 +131392,7 @@ Francia · Périscope · 83 avenue d’Italie · Paris
 
 Suiza · TechLabs ELYS · Elsässerstrasse 215 · Basel
 
-**Se ha comprobado:** 2026-11-07
+**Verificado:** 2026-12-20
 
 **Edad:** 8–12
 
@@ -131452,7 +131452,7 @@ Suiza · TechLabs ELYS · Elsässerstrasse 215 · Basel
 
 ### Fuentes
 
-- [Página oficial del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Robotics%20Camp%20CuteBot%20Edition/Basel%20%C2%A0TechLabs%20ELYS/Camp.ed.fd724a1d5a2a_7544904325.BS%20%20Robotics%20Camp%20CuteBot%20Edition%20%20Ages%208-12%20%20Feb%2015-19) · 2026-11-07
+- [Página oficial del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Robotics%20Camp%20CuteBot%20Edition/Basel%20%C2%A0TechLabs%20ELYS/Camp.ed.fd724a1d5a2a_7544904325.BS%20%20Robotics%20Camp%20CuteBot%20Edition%20%20Ages%208-12%20%20Feb%2015-19) · 2026-12-20
 
 - [Página oficial del organizador](https://www.techlabs.ch/basel) · 2026-11-07
 
@@ -201083,6 +201083,2024 @@ Costa Rica · ADEC · Sede Ayarco
 ### Fuentes
 
 - [Se comprobó la ficha oficial del programa.](https://colegiosadec.org/site/kids-camp-ayarco/) · 2026-11-10
+
+## CP2566 · BusinessKids · After School
+
+Costa Rica · Costa Rica
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4–6 / 7–10 / 11–14 / 15–17
+
+**Idioma:** Idiomas disponibles. Confirmar el grupo concreto. ES EN FR
+
+**Programa:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.co.cr/colegios/after-school/) · 2026-12-20
+
+## CP2567 · BusinessKids · After School
+
+Colombia · Colombia
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4–6 / 7–10 / 11–14 / 15–17
+
+**Idioma:** Idiomas disponibles. Confirmar el grupo concreto. ES EN FR
+
+**Programa:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.co/colegios/after-school/) · 2026-12-20
+
+## CP2568 · BusinessKids · After School
+
+Argentina · Argentina
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4–6 / 7–10 / 11–14 / 15–17
+
+**Idioma:** Idiomas disponibles. Confirmar el grupo concreto. ES EN
+
+**Programa:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.ar/programa-escuelas/after-school/) · 2026-12-20
+
+## CP2569 · BusinessKids · After School
+
+España · España
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4–6 / 7–10 / 11–14 / 15–17
+
+**Idioma:** Idiomas disponibles. Confirmar el grupo concreto. ES EN FR
+
+**Programa:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Idea, producto, precio y ventas en una feria escolar durante el curso.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.es/colegios/after-school/) · 2026-12-20
+
+## CP2570 · BusinessKids · After School
+
+panamá · Panamá
+
+**Verificado:** 2026-12-20
+
+**Edad:** El colegio determina el grupo.
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Crear un producto o servicio y presentarlo en una feria de emprendimiento.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Crear un producto o servicio y presentarlo en una feria de emprendimiento.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.pa/colegios/after-school/) · 2026-12-20
+
+## CP2571 · BusinessKids · Club
+
+Costa Rica · Costa Rica
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4–6 / 7–9 / 10–12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Elegir una idea y desarrollarla mediante juegos. Grupos una o dos veces entre semana y también los sábados.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Elegir una idea y desarrollarla mediante juegos. Grupos una o dos veces entre semana y también los sábados.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.co.cr/edades/) · 2026-12-20
+
+- [Página del organizador](https://businesskids.co.cr/businesskids/) · 2026-12-20
+
+- [Página del organizador](https://businesskids.co.cr/horarios/) · 2026-12-20
+
+## CP2572 · BusinessKids · Curso de Verano
+
+México · México
+
+**Verificado:** 2026-12-20
+
+**edad:** 4–14
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Negocio propio mediante juegos y práctica. Se pueden elegir semanas hasta completar 80 horas.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** El próximo turno requiere confirmación.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Negocio propio mediante juegos y práctica. Se pueden elegir semanas hasta completar 80 horas.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.mx/curso-de-verano/) · 2026-12-20
+
+## CP2573 · BusinessKids · E-Learning
+
+Guatemala · Guatemala
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Módulos en línea sobre negocios y precios. 40 horas y acceso durante 2 meses.
+
+**Alojamiento:** En línea. Consultar el acceso desde Costa Rica.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Módulos en línea sobre negocios y precios. 40 horas y acceso durante 2 meses.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.gt/cursos/e-learning/) · 2026-12-20
+
+## CP2574 · BusinessKids · E-Learning
+
+Colombia · Colombia
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Módulos en línea sobre negocios y precios. 40 horas y acceso durante 2 meses.
+
+**Alojamiento:** En línea. Consultar el acceso desde Costa Rica.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Módulos en línea sobre negocios y precios. 40 horas y acceso durante 2 meses.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://businesskids.com.co/cursos/e-learning/) · 2026-12-20
+
+## CP2575 · Sebrae · JEPP
+
+Brasil · Brasil
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–14
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Emprendimiento escolar en educación básica. Consultar si se ofrece en español.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Emprendimiento escolar en educación básica. Consultar si se ofrece en español.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ead4.fgv.br/producao/sebrae_modelo/modulo1/programa_nacional_educacao_empreendedora_sebrae/pag_apostila/1_4_1.htm) · 2026-12-20
+
+## CP2576 · USIL · Mi Primer Negocio
+
+Perú · Perú
+
+**Verificado:** 2026-12-20
+
+**Edad:** 9–14
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Nombre, propuesta y presentación en feria. 8 clases los miércoles y viernes de 09:00 a 10:30.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Inicio el 6 de enero de 2027. Confirmar la fecha final.
+
+**Precio / año:** sin confirmar · PEN 300
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Nombre, propuesta y presentación en feria. 8 clases los miércoles y viernes de 09:00 a 10:30.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://cursos-cortos.institutoemprendedores.pe/cursos-de-verano-teens-2027/emprende-mi-primer-negocio/) · 2026-12-20
+
+## CP2577 · CCLL · Semillero Emprendedor 2027
+
+Perú · La Libertad
+
+**Verificado:** 2026-12-20
+
+**Edad:** Escolares. Confirmar la edad.
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Emprendimiento, IA y finanzas. Curso híbrido de 120 horas académicas.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Inicio el 8 de enero de 2027. Lunes, miércoles y viernes.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Emprendimiento, IA y finanzas. Curso híbrido de 120 horas académicas.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://camaralalibertad.org.pe/camara-de-comercio-de-la-libertad-lanza-programa-de-verano-para-formar-a-emprendedores-desde-la-etapa-escolar/) · 2026-12-20
+
+## CP2578 · BusinessHero · Perfectly Me
+
+Estados Unidos · Baltimore, MD
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–10
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Detectar una necesidad local, diseñar un negocio y vender a clientes reales. El beneficio se destina a una causa comunitaria.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Detectar una necesidad local, diseñar un negocio y vender a clientes reales. El beneficio se destina a una causa comunitaria.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.perfectlyme.com/camps/businesshero) · 2026-12-20
+
+## CP2579 · Value Village · Kidpreneur Camp
+
+Estados Unidos · South Carolina
+
+**Verificado:** 2026-12-20
+
+**Edad:** 7–17
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** 6 sesiones de 2 horas. De la idea al negocio propio. Confirmar sede y convocatoria de verano.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** El próximo turno requiere confirmación.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** 6 sesiones de 2 horas. De la idea al negocio propio. Confirmar sede y convocatoria de verano.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://valuevillagecollective.com/kidpreneur-camp) · 2026-12-20
+
+## CP2580 · 7EDU · Project Discovery
+
+Estados Unidos · Cupertino, CA
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 6–8
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Investigar una necesidad del usuario y elaborar un plan individual. 10:00–13:00 PT.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Aún por debajo de la edad prevista.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Investigar una necesidad del usuario y elaborar un plan individual. 10:00–13:00 PT.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138) · 2026-12-20
+
+## CP2581 · 7EDU · Entrepreneurship Lab
+
+Estados Unidos · Cupertino, CA
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 8–10
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Prototipo con IA en equipos de 2–3 personas. 10:00–14:00 PT.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Aún por debajo de la edad prevista.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Prototipo con IA en equipos de 2–3 personas. 10:00–14:00 PT.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138) · 2026-12-20
+
+## CP2582 · 7EDU · Venture Accelerator
+
+Estados Unidos · Cupertino, CA
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 9–12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Validación, modelo de negocio, prototipo, ventas y presentación. Es un solo curso con pausa.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 7–9 y 12–16 de julio de 2027. Un programa de 8 días.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Aún por debajo de la edad prevista.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Validación, modelo de negocio, prototipo, ventas y presentación. Es un solo curso con pausa.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138) · 2026-12-20
+
+## CP2583 · BizWorld+
+
+Estados Unidos · USA
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 3–8
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Empresa, presupuesto, marketing y ventas en un mercado. 17 sesiones.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Empresa, presupuesto, marketing y ventas en un mercado. 17 sesiones.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://bizworld.org/educators/) · 2026-12-20
+
+## CP2584 · JA Our City
+
+Estados Unidos · USA
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grade 3
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Economía local, división del trabajo y colaboración. 5 sesiones con docente.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Economía local, división del trabajo y colaboración. 5 sesiones con docente.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://jausa.ja.org/programs/ja-our-city) · 2026-12-20
+
+## CP2585 · MBA Kids · Extraescolar
+
+España · España
+
+**Verificado:** 2026-12-20
+
+**edad:** 6–11
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Unas 31 sesiones. Proyecto propio, marketing, ventas, finanzas y liderazgo.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Unas 31 sesiones. Proyecto propio, marketing, ventas, finanzas y liderazgo.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://thembakids.com/extraescolar) · 2026-12-20
+
+## CP2586 · English Summer · MBA Kids Camp
+
+España · Vallclara
+
+**Verificado:** 2026-12-20
+
+**Edad:** 8–13
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Emprendimiento y finanzas por la mañana, luego actividades generales. Confirmar idioma del módulo y alojamiento.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 18–25 de julio. Confirmar año y tarifa vigente.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Emprendimiento y finanzas por la mañana, luego actividades generales. Confirmar idioma del módulo y alojamiento.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.englishsummer.com/campamentos/mba-kids-camp/) · 2026-12-20
+
+## CP2587 · Mini-Entreprise · EPA
+
+Francia · France
+
+**Verificado:** 2026-12-20
+
+**Edad:** 9–25
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Proyecto empresarial con docente y mentor. Acceso mediante el centro educativo.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Proyecto empresarial con docente y mentor. Acceso mediante el centro educativo.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.entreprendre-pour-apprendre.fr/mini-entreprise) · 2026-12-20
+
+## CP2588 · Les P’tits Preneurs · Académie
+
+Francia · France
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–14
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Curso infantil en línea para emprender. Confirmar traducción del francés.
+
+**Alojamiento:** En línea. Consultar el acceso desde Costa Rica.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Curso infantil en línea para emprender. Confirmar traducción del francés.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://monmondeamoi.fr/produit/les-ptits-preneurs-academie/) · 2026-12-20
+
+## CP2589 · IW JUNIOR primo
+
+Alemania · Deutschland
+
+**Verificado:** 2026-12-20
+
+**Edad:** Klassen 1–4
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Economía y sociedad en primaria. Materiales para docentes.
+
+**Alojamiento:** A través del colegio. Comprobar si participa el centro del menor.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Economía y sociedad en primaria. Materiales para docentes.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://iwjunior.de/angebote/primarstufe/) · 2026-12-20
+
+## CP2590 · Ultra Education · Wembley
+
+Reino Unido · Seeds Hub, Wembley
+
+**Verificado:** 2026-12-20
+
+**Edad:** Eventbrite
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** 6 sesiones los martes de 16:00 a 17:00. Club empresarial infantil. Revisar restricciones locales en Eventbrite.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** 5 de enero – 9 de febrero de 2027, solo los martes.
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** 6 sesiones los martes de 16:00 a 17:00. Club empresarial infantil. Revisar restricciones locales en Eventbrite.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
+
+## CP2591 · Bermotech · Tech Entrepreneurship
+
+Reino Unido · London W4
+
+**Verificado:** 2026-12-20
+
+**Edad:** Consultar la edad del grupo.
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Identificar oportunidades y desarrollar un producto tecnológico en equipo. Ordenador incluido.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Identificar oportunidades y desarrollar un producto tecnológico en equipo. Ordenador incluido.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.bermotech.com/product/entrepreneurship-easter-kids/) · 2026-12-20
+
+## CP2592 · MoneyKids · Entrepreneurship Bootcamp
+
+Singapur · Singapore
+
+**Verificado:** 2026-12-20
+
+**Edad:** Consultar la edad del grupo.
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Desarrollo de una idea y de las funciones empresariales mediante la práctica.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** El próximo turno requiere confirmación.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Desarrollo de una idea y de las funciones empresariales mediante la práctica.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://moneykids.com.sg/entrepreneurship-bootcamp-for-kids-singapore/) · 2026-12-20
+
+## CP2593 · SLR Robotics · LEGO WeDo 2.0
+
+Taiwán · Kaohsiung · Zuoying
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 1–6
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Máquinas de vapor, historia de la tecnología y robótica. Mínimo 6 participantes.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Máquinas de vapor, historia de la tecnología y robótica. Mínimo 6 participantes.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://legorobot.com.tw/camp-winter-2027/) · 2026-12-20
+
+## CP2594 · SLR Robotics · AI Film
+
+Taiwán · Kaohsiung · Zuoying
+
+**Verificado:** 2026-12-20
+
+**edad:** Grades 3–6
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Creación de cine con IA. Se requiere manejo básico del ordenador.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Creación de cine con IA. Se requiere manejo básico del ordenador.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://legorobot.com.tw/camp-winter-2027/) · 2026-12-20
+
+## CP2595 · Beyond Coding · A1 LEGO
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**edad:** Grades K–2
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Reparación de juguetes LEGO desde el último año de infantil.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Necesita un grupo de mayor edad.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Reparación de juguetes LEGO desde el último año de infantil.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2596 · Beyond Coding · B1 Minecraft
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 2–4
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Minecraft
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Minecraft
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2597 · Beyond Coding · B3 AI
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 3–4
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Ingeniería e IA.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Ingeniería e IA.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2598 · Beyond Coding · A2 Scratch
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**edad:** Grades 1–3
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Proyecto espacial en Scratch.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Proyecto espacial en Scratch.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2599 · Beyond Coding · B2 micro:bit
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 3–4
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Programación de la placa micro:bit.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Programación de la placa micro:bit.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2600 · Beyond Coding · C1 Roblox
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 5–9
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Roblox
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Aún por debajo de la edad prevista.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Roblox
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2601 · Beyond Coding · C2 Generative AI
+
+Taiwán · Taipei · Songshan · Yanshou
+
+**Verificado:** 2026-12-20
+
+**Edad:** Grades 5–9
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** IA generativa.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Aún por debajo de la edad prevista.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** IA generativa.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.beyond-coding.org.tw/children-camp/) · 2026-12-20
+
+## CP2602 · CPI · Little Scientists
+
+Costa Rica · San Joaquín de Flores · Heredia
+
+**Verificado:** 2026-12-20
+
+**Edad:** 5–7
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Martes y jueves 11:00–13:00. Experimentos y práctica de inglés. 8 horas en dos semanas.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Dentro del periodo 11.01–19.02.2027. Acordar las dos semanas con CPI.
+
+**Precio / año:** sin confirmar · CRC 28000
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Necesita un grupo de mayor edad.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Martes y jueves 11:00–13:00. Experimentos y práctica de inglés. 8 horas en dos semanas.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://cpi-cr.com/talleres-de-verano) · 2026-12-20
+
+## CP2603 · CPI · STEM Lab
+
+Costa Rica · San Joaquín de Flores · Heredia
+
+**Verificado:** 2026-12-20
+
+**Edad:** 8–11
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Lunes y miércoles 08:30–10:30. Experimentos y práctica de inglés. 8 horas en dos semanas.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Dentro del periodo 11.01–19.02.2027. Acordar las dos semanas con CPI.
+
+**Precio / año:** sin confirmar · CRC 28000
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Lunes y miércoles 08:30–10:30. Experimentos y práctica de inglés. 8 horas en dos semanas.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://cpi-cr.com/talleres-de-verano) · 2026-12-20
+
+## CP2604 · Machinecare Education · Starter / Explorer · course
+
+México · Monterrey
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–8 / 9–11
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Robótica, código y CAD en 5 meses. Carga semanal 3 h
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · MXN 2650 al mes. Inscripción MXN 400.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Robótica, código y CAD en 5 meses. Carga semanal 3 h
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://machinecareeducation.com.mx/cursos/) · 2026-12-20
+
+## CP2605 · Machinecare Education · Starter / Explorer · online
+
+México · Online
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–8 / 9–11
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Robótica, código y CAD en 5 meses. Carga semanal 2 × 1.5 h
+
+**Alojamiento:** En línea. Consultar el acceso desde Costa Rica.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · MXN 2150 al mes. Inscripción MXN 400.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Robótica, código y CAD en 5 meses. Carga semanal 2 × 1.5 h
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://machinecareeducation.com.mx/cursos/) · 2026-12-20
+
+## CP2606 · TechLabs Zürich · Battle Bot
+
+Suiza · Zürich
+
+**Verificado:** 2026-12-20
+
+**Edad:** 8–14
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Construcción de un robot VEX IQ y programación en VEXcode IQ.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · CHF 525 por media jornada o CHF 990 por jornada completa durante la semana.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Construcción de un robot VEX IQ y programación en VEXcode IQ.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Battle%20Bots%20Camp/Z%C3%BCrich%20%20TechLabs/Camp.ed.96126b953c5e_7930013749.ZH%20%20Battle%20Bot%20Robotics%20Camp%20%20Age%208-14%20%20Aug%2016-20?edref=techlabs&wmode=opaque) · 2026-12-20
+
+## CP2607 · Embry-Riddle · LEGO Bot Builders
+
+Estados Unidos · Daytona Beach, FL
+
+**Verificado:** 2026-12-20
+
+* Edad:** 7*12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Construcción y programación de robots LEGO.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · USD 450
+
+**Incluido:** Incluye materiales y almuerzo.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Construcción y programación de robots LEGO.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.enrole.com/eraucamps/jsp/session.jsp?categoryId=C16BEAF8&courseId=RO&sessionId=DB0727-RO-F2) · 2026-12-20
+
+## CP2608 · Bull City Robotics · First Builds
+
+Estados Unidos · Durham, NC
+
+**Verificado:** 2026-12-20
+
+**Edad:** 4+ / rising Grade 1
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–12:00
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 07.06–20.08.2027. Consultar la semana del grupo elegido.
+
+**Precio / año:** sin confirmar · USD 250 por semana.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Necesita un grupo de mayor edad.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–12:00
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.bullcityrobots.org/age-groups) · 2026-12-20
+
+## CP2609 · Bull City Robotics · Mini Makers
+
+Estados Unidos · Durham, NC
+
+**Verificado:** 2026-12-20
+
+**Edad:** rising Grades 1–3
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–15:30
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 07.06–20.08.2027. Consultar la semana del grupo elegido.
+
+**Precio / año:** sin confirmar · USD 500 por semana.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Comprobar el curso o la edad al inicio.
+
+**Motivo de selección:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–15:30
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.bullcityrobots.org/age-groups) · 2026-12-20
+
+## CP2610 · Bull City Robotics · Robo Explorers
+
+Estados Unidos · Durham, NC
+
+**Verificado:** 2026-12-20
+
+**Edad:** rising Grades 4–5
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–15:30
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 07.06–20.08.2027. Consultar la semana del grupo elegido.
+
+**Precio / año:** sin confirmar · USD 500 por semana.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Taller de ingeniería. El grupo depende del curso escolar siguiente. 09:00–15:30
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.bullcityrobots.org/age-groups) · 2026-12-20
+
+## CP2611 · NeoEduca · Sala Maker Berry 18
+
+Chile · Providencia · Santiago
+
+**Verificado:** 2026-12-20
+
+* Edad:** 8+
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Montaje y programación de 10:00 a 12:00.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** Los turnos de 2027 figuran en el calendario.
+
+**Precio / año:** 2027 · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Montaje y programación de 10:00 a 12:00.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://neoeduca.cl/taller-verano.html) · 2026-12-20
+
+## CP2612 · IDR · Green Rhino
+
+México · CDMX · Del Valle Norte
+
+**Verificado:** 2026-12-20
+
+**Edad:** 6–8
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Montaje de mecanismos y resolución de problemas. De martes a viernes desde las 16:00 o los sábados desde las 09:00 por grupos.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Curso regular. Consultar las fechas del próximo grupo.
+
+**Precio / año:** sin confirmar · Consultar la tarifa del grupo elegido.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Necesita un grupo de mayor edad.
+
+**Oscar:** Cumple la edad. Confirmar plaza.
+
+**Motivo de selección:** Montaje de mecanismos y resolución de problemas. De martes a viernes desde las 16:00 o los sábados desde las 09:00 por grupos.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.idr.mx/site/green/) · 2026-12-20
+
+## CP2613 · Nodo360 · Pequeños Grandes Exploradores
+
+Chile · Ñuñoa · Santiago
+
+**Verificado:** 2026-12-20
+
+**Edad:** 9–12
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Robot el 6 de enero, ingeniería el 20 de enero, juego en Scratch el 22 de enero. Reserva semanal o mensual. No se venden días sueltos.
+
+**Alojamiento:** Programa diurno sin alojamiento.
+
+**Fechas / estado:** 5–29 de enero de 2027, martes, miércoles y viernes 10:00–13:30.
+
+**Precio / año:** sin confirmar · CLP 74990 por 3 días o CLP 219990 por 12 días.
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Cumple la edad. Confirmar plaza.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Robot el 6 de enero, ingeniería el 20 de enero, juego en Scratch el 22 de enero. Reserva semanal o mensual. No se venden días sueltos.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://www.talleresnodo360.cl/taller/escuela-de-verano-2027/) · 2026-12-20
+
+## CP2614 · Ultra Education · Southall
+
+Reino Unido · Open Southall
+
+**Verificado:** 2026-12-20
+
+**Edad:** Eventbrite
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** 06.01–10.02.2027 · Wed · 17:00–18:00 UK
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
+
+## CP2615 · Ultra Education · South London
+
+Reino Unido · Harry Caddick Community Centre
+
+**Verificado:** 2026-12-20
+
+**Edad:** Eventbrite
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** 07.01–11.02.2027 · Thu · 17:00–18:00 UK
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
+
+## CP2616 · Ultra Education · East London
+
+Reino Unido · London
+
+**Verificado:** 2026-12-20
+
+**Edad:** Eventbrite
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** 11.01–15.02.2027 · Mon · 17:00–18:00 UK
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
+
+## CP2617 · Ultra Education · Zoom
+
+Reino Unido · Online
+
+**Verificado:** 2026-12-20
+
+**Edad:** Eventbrite
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+**Alojamiento:** En línea. Consultar el acceso desde Costa Rica.
+
+**Fechas / estado:** 20.01–24.02.2027 · Wed · 17:00–18:00 UK
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Consultar las condiciones de admisión.
+
+**Oscar:** Consultar las condiciones de admisión.
+
+**Motivo de selección:** Club gratuito. 6 sesiones sobre dinero y negocios. Consultar edad y admisión de no residentes en Eventbrite.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
+
+## CP2618 · Ultra Education · Golden Lane
+
+Reino Unido · City of London
+
+**Verificado:** 2026-12-20
+
+**Edad:** 8–16
+
+**Idioma:** Confirmar el idioma de enseñanza por separado.
+
+**Programa:** Solo residentes de City of London. 10 sesiones de dos horas y una presentación. 30 plazas.
+
+**Alojamiento:** Clases sin alojamiento confirmado.
+
+**Fechas / estado:** Solicitud hasta el 10 de enero de 2027. Confirmar fechas de las clases.
+
+**Precio / año:** sin confirmar · GBP 0
+
+**Incluido:** Consultar qué incluye el precio.
+
+**Suplementos:** Verificar materiales y transporte aparte.
+
+**Pago:** Consulte al organizador.
+
+**Matvey:** Comprobar el curso o la edad al inicio.
+
+**Oscar:** Aún por debajo de la edad prevista.
+
+**Motivo de selección:** Solo residentes de City of London. 10 sesiones de dos horas y una presentación. 30 plazas.
+
+### Antes de solicitar plaza
+
+- Confirmar edad, admisión internacional, idioma de las clases, plazas y condiciones de reembolso.
+
+### Fuentes
+
+- [Página del organizador](https://ultra.education/kids-business-clubs/) · 2026-12-20
 
 ## ~ Comprobaciones no cerradas
 

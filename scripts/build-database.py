@@ -126,7 +126,7 @@ current_audits = [
                  'guatemala-norfolk-and-holiday-programmes-audit-v386.json',
                  'codi-arena-and-chile-family-programmes-audit-v387.json',
                  'taiwan-maker-and-science-fair-audit-v388.json',
-                 'mexico-regular-robotics-and-ayarco-audit-v389.json')
+                 'mexico-regular-robotics-and-ayarco-audit-v389.json', 'regional-review-v391.json')
 ]
 # Preserve the current registration fields through older enrichment imports.
 refresh_ids = set(json.loads((ROOT/'data/registration-review-v390.json').read_text())['updated_ids'])

@@ -10760,6 +10760,71 @@ Restricciones: Matvey: Por debajo del grupo de edad publicado. Oscar: Por debajo
 Fuente: https://www.colegiodelbosque.cl/talleres-de-verano
 Verificado: 2026-11-10
 
+### CP2611-20270104-20270108 · NeoEduca · Sala Maker Berry 18 · 2027-01-04–2027-01-08
+
+Fecha: 2027-01-04 — 2027-01-08
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270111-20270115 · NeoEduca · Sala Maker Berry 18 · 2027-01-11–2027-01-15
+
+Fecha: 2027-01-11 — 2027-01-15
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270118-20270122 · NeoEduca · Sala Maker Berry 18 · 2027-01-18–2027-01-22
+
+Fecha: 2027-01-18 国 2027-01-22
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270125-20270129 · NeoEduca · Sala Maker Berry 18 · 2027-01-25–2027-01-29
+
+Fecha: 2027-01-25 国 2027-01-29
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270201-20270205 · NeoEduca · Sala Maker Berry 18 · 2027-02-01–2027-02-05
+
+Fecha: 2027-02-01 国 2027-02-05
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
 ### E298 · Brasil Game Show 2027 · public exhibition
 
 Fecha: 2027-10-09 — 2027-10-12

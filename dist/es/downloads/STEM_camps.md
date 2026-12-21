@@ -43444,7 +43444,7 @@ Precio: 2027 · CHF 495 por media jornada 09:00–12:30 o CHF 859 por jornada co
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Condicional. Confirmar edad del grupo concreto y plaza. Oscar: Condicional si ya ha cumplido 6 años al comenzar. Suplementos: CHF 1000 en el formulario es una opción preliminar de horario personalizado. Confirmar precio final de extras y cancelación. Pago: Confirmar plaza, idioma del grupo, pago y reembolso con el organizador.
 Fuente: https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c69aa724869c_7779904111.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%208-12
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### CP822-20270215-20270219 · TechLabs Basel · LEGO Inventors · Taller diurno. · 2027-02-15–2027-02-19
 
@@ -43460,7 +43460,7 @@ Precio: 2027 · CHF 495 por media jornada 09:00–12:30 o CHF 859 por jornada co
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Condicional. Confirmar edad del grupo concreto y plaza. Oscar: Condicional si ya ha cumplido 6 años al comenzar. Suplementos: CHF 1000 en el formulario es una opción preliminar de horario personalizado. Confirmar precio final de extras y cancelación. Pago: Confirmar plaza, idioma del grupo, pago y reembolso con el organizador.
 Fuente: https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c6a09210476a_7789932157.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%2015-19
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### CP824-20270703-20270709 · TechLabs × Pestalozzi · Alpine RC Aviation Boarding · RC aviation ·6 nights · 2027-07-03–2027-07-09
 
@@ -72324,7 +72324,7 @@ Precio: 2027 · CHF 495 por media jornada 09:00–12:30 o CHF 859 por jornada co
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Edad adecuada según el rango publicado. Confirmar plaza e idioma del grupo. Oscar: Edad mínima superior a la actual. Confirmar edad el primer día del turno. Suplementos: CHF 1000 en el formulario es una opción preliminar de horario personalizado. Confirmar precio final de extras y cancelación. Pago: Confirmar plaza, idioma del grupo, pago y reembolso con el organizador.
 Fuente: https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Robotics%20Camp%20CuteBot%20Edition/Basel%20%C2%A0TechLabs%20ELYS/Camp.ed.fd724a1d5a2a_7544904325.BS%20%20Robotics%20Camp%20CuteBot%20Edition%20%20Ages%208-12%20%20Feb%2015-19
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### CP1656-20270208-20270212 · TechLabs Basel · Retro Arcade · Taller diurno. · 2027-02-08–2027-02-12
 
@@ -98629,6 +98629,470 @@ Acceso: Solicitudes hasta el 20 de noviembre de 2026. Antes de pagar, confirme g
 Restricciones: Matvey: Grupos KG1, KG2, KG3 y OPTs. No se publican las edades exactas de OPTs ni la admisión de escolares externos. Oscar: Grupos KG1, KG2, KG3 y OPTs. No se publican las edades exactas de OPTs ni la admisión de escolares externos. Suplementos: Cuidado ampliado con tarifa aparte. Pago: Consulte al organizador.
 Fuente: https://colegiosadec.org/site/kids-camp-ayarco/
 Verificado: 2026-11-10
+
+### CP2578-20270628-20270702 · BusinessHero · Perfectly Me · 2027-06-28–2027-07-02
+
+Lugar: Estados Unidos · Baltimore, MD
+Fecha: 2027-06-28 — 2027-07-02
+Edad: 6 &apos; 10
+Matway: Sí, por edad; inscripción separada
+Oscar: Sí por edad; inscripción separada
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Cumple la edad. Confirmar plaza. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.perfectlyme.com/camps/businesshero
+Verificado: 2026-12-20
+
+### CP2578-20270712-20270716 · BusinessHero · Perfectly Me · 2027-07-12–2027-07-16
+
+Lugar: Estados Unidos · Baltimore, MD
+Fecha: 2027-07-12 — 2027-07-16
+Edad: 6 &apos; 10
+Matway: Sí, por edad; inscripción separada
+Oscar: Sí por edad; inscripción separada
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Cumple la edad. Confirmar plaza. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.perfectlyme.com/camps/businesshero
+Verificado: 2026-12-20
+
+### CP2578-20270719-20270723 · BusinessHero · Perfectly Me · 2027-07-19–2027-07-23
+
+Lugar: Estados Unidos · Baltimore, MD
+Fecha: 2027-07-19 国 2027-07-23
+Edad: 6 &apos; 10
+Matway: Sí, por edad; inscripción separada
+Oscar: Sí por edad; inscripción separada
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Cumple la edad. Confirmar plaza. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.perfectlyme.com/camps/businesshero
+Verificado: 2026-12-20
+
+### CP2578-20270726-20270730 · BusinessHero · Perfectly Me · 2027-07-26–2027-07-30
+
+Lugar: Estados Unidos · Baltimore, MD
+Fecha: 2027-07-26 Å 2027-07-30
+Edad: 6 &apos; 10
+Matway: Sí, por edad; inscripción separada
+Oscar: Sí por edad; inscripción separada
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Cumple la edad. Confirmar plaza. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.perfectlyme.com/camps/businesshero
+Verificado: 2026-12-20
+
+### CP2580-20270621-20270625 · 7EDU · Project Discovery · 2027-06-21–2027-06-25
+
+Lugar: Estados Unidos · Cupertino, CA
+Fecha: 2027-06-21 国 2027-06-25
+Edad: Grades 6–8
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138
+Verificado: 2026-12-20
+
+### CP2581-20270628-20270702 · 7EDU · Entrepreneurship Lab · 2027-06-28–2027-07-02
+
+Lugar: Estados Unidos · Cupertino, CA
+Fecha: 2027-06-28 — 2027-07-02
+Edad: Grades 8–10
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138
+Verificado: 2026-12-20
+
+### CP2591-20270330-20270402 · Bermotech · Tech Entrepreneurship · 2027-03-30–2027-04-02
+
+Lugar: Reino Unido · London W4
+Fecha: 2027-03-30 - 2027-04-02
+Edad: Consultar la edad del grupo.
+Matway: especificar; no se ha establecido la edad de admisión
+Oscar: especificar; no se ha establecido la edad de admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Consultar las condiciones de admisión. Oscar: Consultar las condiciones de admisión. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.bermotech.com/product/entrepreneurship-easter-kids/
+Verificado: 2026-12-20
+
+### CP2593-20270121-20270122 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-21–2027-01-22
+
+Lugar: Taiwán · Kaohsiung · Zuoying
+Fecha: 2027-01-21 国 2027-01-22
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2593-20270125-20270126 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-25–2027-01-26
+
+Lugar: Taiwán · Kaohsiung · Zuoying
+Fecha: 2027-01-25 — 2027-01-26
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2593-20270128-20270129 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-28–2027-01-29
+
+Lugar: Taiwán · Kaohsiung · Zuoying
+Fecha: 2027-01-28 - 2027-01-29
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2594-20270121-20270122 · SLR Robotics · AI Film · 2027-01-21–2027-01-22
+
+Lugar: Taiwán · Kaohsiung · Zuoying
+Fecha: 2027-01-21 国 2027-01-22
+edad: Grades 3–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2594-20270125-20270126 · SLR Robotics · AI Film · 2027-01-25–2027-01-26
+
+Lugar: Taiwán · Kaohsiung · Zuoying
+Fecha: 2027-01-25 — 2027-01-26
+edad: Grades 3–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2595-20270121-20270123 · Beyond Coding · A1 LEGO · 2027-01-21–2027-01-23
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-21 — 2027-01-23
+edad: Grades K–2
+Matway: No según la pista seleccionada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Necesita un grupo de mayor edad. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2595-20270201-20270203 · Beyond Coding · A1 LEGO · 2027-02-01–2027-02-03
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-02-01 国 2027-02-03
+edad: Grades K–2
+Matway: No según la pista seleccionada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Necesita un grupo de mayor edad. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2596-20270121-20270123 · Beyond Coding · B1 Minecraft · 2027-01-21–2027-01-23
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-21 — 2027-01-23
+Edad: Grades 2–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2596-20270201-20270203 · Beyond Coding · B1 Minecraft · 2027-02-01–2027-02-03
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-02-01 国 2027-02-03
+Edad: Grades 2–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2597-20270121-20270123 · Beyond Coding · B3 AI · 2027-01-21–2027-01-23
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-21 — 2027-01-23
+Edad: Grades 3–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2598-20270125-20270129 · Beyond Coding · A2 Scratch · 2027-01-25–2027-01-29
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-25 国 2027-01-29
+edad: Grades 1–3
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2599-20270125-20270129 · Beyond Coding · B2 micro:bit · 2027-01-25–2027-01-29
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-25 国 2027-01-29
+Edad: Grades 3–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2600-20270125-20270129 · Beyond Coding · C1 Roblox · 2027-01-25–2027-01-29
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-01-25 国 2027-01-29
+Edad: Grades 5–9
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2601-20270201-20270203 · Beyond Coding · C2 Generative AI · 2027-02-01–2027-02-03
+
+Lugar: Taiwán · Taipei · Songshan · Yanshou
+Fecha: 2027-02-01 国 2027-02-03
+Edad: Grades 5–9
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2606-20270816-20270820 · TechLabs Zürich · Battle Bot · 2027-08-16–2027-08-20
+
+Lugar: Suiza · Zürich
+Fecha: 2027-08-16 — 2027-08-20
+edad: 8–14
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · CHF 525 por media jornada o CHF 990 por jornada completa durante la semana.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Battle%20Bots%20Camp/Z%C3%BCrich%20%20TechLabs/Camp.ed.96126b953c5e_7930013749.ZH%20%20Battle%20Bot%20Robotics%20Camp%20%20Age%208-14%20%20Aug%2016-20?edref=techlabs&wmode=opaque
+Verificado: 2026-12-20
+
+### CP2607-20270628-20270701 · Embry-Riddle · LEGO Bot Builders · 2027-06-28–2027-07-01
+
+Lugar: Estados Unidos · Daytona Beach, FL
+Fecha: 2027-06-28 — 2027-07-01
+Edad: 7*12
+Matway: Sí, por edad; inscripción separada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · USD 450
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.enrole.com/eraucamps/jsp/session.jsp?categoryId=C16BEAF8&courseId=RO&sessionId=DB0727-RO-F2
+Verificado: 2026-12-20
+
+### CP2607-20270705-20270708 · Embry-Riddle · LEGO Bot Builders · 2027-07-05–2027-07-08
+
+Lugar: Estados Unidos · Daytona Beach, FL
+Fecha: 2027-07-05 — 2027-07-08
+Edad: 7*12
+Matway: Sí, por edad; inscripción separada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · USD 450
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.enrole.com/eraucamps/jsp/session.jsp?categoryId=C16BEAF8&courseId=RO&sessionId=DB0727-RO-F2
+Verificado: 2026-12-20
+
+### CP2611-20270104-20270108 · NeoEduca · Sala Maker Berry 18 · 2027-01-04–2027-01-08
+
+Lugar: Chile · Providencia · Santiago
+Fecha: 2027-01-04 — 2027-01-08
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270111-20270115 · NeoEduca · Sala Maker Berry 18 · 2027-01-11–2027-01-15
+
+Lugar: Chile · Providencia · Santiago
+Fecha: 2027-01-11 — 2027-01-15
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270118-20270122 · NeoEduca · Sala Maker Berry 18 · 2027-01-18–2027-01-22
+
+Lugar: Chile · Providencia · Santiago
+Fecha: 2027-01-18 国 2027-01-22
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270125-20270129 · NeoEduca · Sala Maker Berry 18 · 2027-01-25–2027-01-29
+
+Lugar: Chile · Providencia · Santiago
+Fecha: 2027-01-25 国 2027-01-29
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
+
+### CP2611-20270201-20270205 · NeoEduca · Sala Maker Berry 18 · 2027-02-01–2027-02-05
+
+Lugar: Chile · Providencia · Santiago
+Fecha: 2027-02-01 国 2027-02-05
+edad: 8+
+Matway: Sí, por edad; inscripción separada
+Óscar: No ahora; la edad futura
+Formato: day_camp
+Idioma: Confirmar el idioma de enseñanza por separado.
+Marca de idioma: unconfirmed; apoyo: no declarado
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Restricciones: Matvey: Cumple la edad. Confirmar plaza. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://neoeduca.cl/taller-verano.html
+Verificado: 2026-12-20
 
 ### L491 · Exupery · Primary Academic Saturday · EIS Campus
 

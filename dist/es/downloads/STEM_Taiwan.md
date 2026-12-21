@@ -65,7 +65,7 @@ Entrada: Registro y pago 01.10.2026 12:00 — 22.10.2026 23:59 Asia/Taipei. Para
 Precio: NT$1 800 Por participante; No se han transferido a la familia las prestaciones de las escuelas locales individuales
 Limitaciones: Reglamento consultado v4 de 16.09.2026: Bandas de matrículas en los nombres Founders y edad en la sección de admisión. Clases no comunicadas. El pago determina el orden de prioridad de los lugares; No se ha completado la inscripción de los formularios sin pago. Condiciones de entrada en el extranjero y EN-no se ha publicado claramente. Primero, la confirmación del organizador, Luego el pago. Explore no tiene cuota Houston 2027; El reconocimiento local no promete una medalla mundial.
 Fuente: https://www.era.org.tw/main/2026-2027-first%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%a4%a7%e8%b3%bd%e8%87%ba%e7%81%a3%e9%81%b8%e6%8b%94%e8%b3%bd%e5%a0%b1%e5%90%8d%e6%ad%a5%e9%a9%9f%e6%b3%a8%e6%84%8f%e4%ba%8b%e9%a0%85/
-Comprobado: 2026-10-01
+Verificado: 2026-12-20
 
 ### C034 · FIRST Taiwan — FLL Challenge
 
@@ -78,7 +78,7 @@ Entrada: Registro y pago 01.10.2026 12:00 — 22.10.2026 23:59 Asia/Taipei. Para
 Precio: NT$1 800 Por participante; No se han transferido a la familia las prestaciones de las escuelas locales individuales
 Limitaciones: Reglamento consultado v4 de 16.09.2026: Bandas de matrículas en los nombres Founders y edad en la sección de admisión. Clases no comunicadas. El pago determina el orden de prioridad de los lugares; No se ha completado la inscripción de los formularios sin pago. Condiciones de entrada en el extranjero y EN-no se ha publicado claramente. Primero, la confirmación del organizador, Luego el pago. Cuotas Houston / Otros open events Depende FIRST; Representación familiar de Taiwán no confirmada.
 Fuente: https://www.era.org.tw/main/2026-2027-first%e6%a9%9f%e5%99%a8%e4%ba%ba%e5%a4%a7%e8%b3%bd%e8%87%ba%e7%81%a3%e9%81%b8%e6%8b%94%e8%b3%bd%e5%a0%b1%e5%90%8d%e6%ad%a5%e9%a9%9f%e6%b3%a8%e6%84%8f%e4%ba%8b%e9%a0%85/
-Comprobado: 2026-10-01
+Verificado: 2026-12-20
 
 ### C035 · MARC Taiwan · LOM Elementary · 2027
 
@@ -4733,6 +4733,188 @@ Coste: 2027 · TWD 3000 por turno. Hasta el 30 de noviembre de 2026 a las 23:59,
 Restricciones: Matvey: Para grados 3–6 de primaria. Mínimo 20 para abrir el turno, máximo 30 participantes. Confirme equivalencia de grado, idioma, admisión desde el extranjero y plaza. Oscar: Por debajo del nivel habitual del grado 3. La edad por sí sola no da acceso. Suplementos: Al inscribir a un mismo niño en 3 turnos o más, se descuentan TWD 150 adicionales del total. Pago: Pago tras aviso de la universidad. Hasta el 18 de diciembre a las 17:00 se retienen TWD 15 por cancelar. Después se retienen TWD 500 y TWD 15. El envío del kit F1, cuando corresponda, se cobra aparte, TWD 105.
 Fuente: https://startup.nkust.edu.tw/p/406-1149-109043,r1718.php
 Verificado: 2026-11-10
+
+### CP2593-20270121-20270122 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-21–2027-01-22
+
+Fecha: 2027-01-21 国 2027-01-22
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2593-20270125-20270126 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-25–2027-01-26
+
+Fecha: 2027-01-25 — 2027-01-26
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2593-20270128-20270129 · SLR Robotics · LEGO WeDo 2.0 · 2027-01-28–2027-01-29
+
+Fecha: 2027-01-28 - 2027-01-29
+Edad: Grades 1–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2594-20270121-20270122 · SLR Robotics · AI Film · 2027-01-21–2027-01-22
+
+Fecha: 2027-01-21 国 2027-01-22
+edad: Grades 3–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2594-20270125-20270126 · SLR Robotics · AI Film · 2027-01-25–2027-01-26
+
+Fecha: 2027-01-25 — 2027-01-26
+edad: Grades 3–6
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://legorobot.com.tw/camp-winter-2027/
+Verificado: 2026-12-20
+
+### CP2595-20270121-20270123 · Beyond Coding · A1 LEGO · 2027-01-21–2027-01-23
+
+Fecha: 2027-01-21 — 2027-01-23
+edad: Grades K–2
+Matway: No según la pista seleccionada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Necesita un grupo de mayor edad. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2595-20270201-20270203 · Beyond Coding · A1 LEGO · 2027-02-01–2027-02-03
+
+Fecha: 2027-02-01 国 2027-02-03
+edad: Grades K–2
+Matway: No según la pista seleccionada
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Necesita un grupo de mayor edad. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2596-20270121-20270123 · Beyond Coding · B1 Minecraft · 2027-01-21–2027-01-23
+
+Fecha: 2027-01-21 — 2027-01-23
+Edad: Grades 2–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2596-20270201-20270203 · Beyond Coding · B1 Minecraft · 2027-02-01–2027-02-03
+
+Fecha: 2027-02-01 国 2027-02-03
+Edad: Grades 2–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2597-20270121-20270123 · Beyond Coding · B3 AI · 2027-01-21–2027-01-23
+
+Fecha: 2027-01-21 — 2027-01-23
+Edad: Grades 3–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2598-20270125-20270129 · Beyond Coding · A2 Scratch · 2027-01-25–2027-01-29
+
+Fecha: 2027-01-25 国 2027-01-29
+edad: Grades 1–3
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: Condicional; comprobar la edad, la clase y la admisión
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Comprobar el curso o la edad al inicio. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2599-20270125-20270129 · Beyond Coding · B2 micro:bit · 2027-01-25–2027-01-29
+
+Fecha: 2027-01-25 国 2027-01-29
+Edad: Grades 3–4
+Matway: Condicional; comprobar la edad, clase y admisión
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Comprobar el curso o la edad al inicio. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2600-20270125-20270129 · Beyond Coding · C1 Roblox · 2027-01-25–2027-01-29
+
+Fecha: 2027-01-25 国 2027-01-29
+Edad: Grades 5–9
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
+
+### CP2601-20270201-20270203 · Beyond Coding · C2 Generative AI · 2027-02-01–2027-02-03
+
+Fecha: 2027-02-01 国 2027-02-03
+Edad: Grades 5–9
+Matvey: No ahora; la edad futura
+Óscar: No ahora; la edad futura
+Idioma: Confirmar el idioma de enseñanza por separado.
+Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
+Coste: 2027 · Consultar la tarifa del grupo elegido.
+Restricciones: Matvey: Aún por debajo de la edad prevista. Oscar: Aún por debajo de la edad prevista. Suplementos: Verificar materiales y transporte aparte. Pago: Consultar al organizador.
+Fuente: https://www.beyond-coding.org.tw/children-camp/
+Verificado: 2026-12-20
 
 ## ~ Comprobar de nuevo
 

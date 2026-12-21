@@ -16,10 +16,10 @@
     "fully_audited_countries": 0
   },
   "counts": {
-    "cards": 12707,
-    "competition_cards": 5584,
-    "event_cards": 883,
-    "camp_cards": 6240,
+    "cards": 12741,
+    "competition_cards": 5586,
+    "event_cards": 886,
+    "camp_cards": 6269,
     "league_profiles": 359,
     "major_exhibition_cards": 775,
     "vex_cards": 821,
@@ -34,12 +34,12 @@
         "Центральная Америка",
         "Карибский регион"
       ],
-      "total": 4088,
+      "total": 4100,
       "countries_with_records": 41,
-      "competitions": 2251,
-      "events": 249,
+      "competitions": 2252,
+      "events": 252,
       "major_exhibitions": 200,
-      "camps": 1588,
+      "camps": 1596,
       "status": "Частично исследовано",
       "remaining": "Сильный перекос в каталог VEX США. México / Costa Rica приоритетны, но полный список местных турниров, школ и заявок не закрыт."
     },
@@ -48,12 +48,12 @@
       "regions": [
         "Южная Америка"
       ],
-      "total": 886,
+      "total": 891,
       "countries_with_records": 15,
       "competitions": 509,
       "events": 71,
       "major_exhibitions": 65,
-      "camps": 306,
+      "camps": 311,
       "status": "Частично исследовано",
       "remaining": "Много карточек Ecuador и региональных маршрутов Chile; Brazil, Perú и другие страны требуют местных этапов, квот и календарей."
     },
@@ -62,12 +62,12 @@
       "regions": [
         "Европа"
       ],
-      "total": 2818,
+      "total": 2821,
       "countries_with_records": 55,
-      "competitions": 796,
+      "competitions": 797,
       "events": 213,
       "major_exhibitions": 189,
-      "camps": 1809,
+      "camps": 1811,
       "status": "Частично исследовано",
       "remaining": "CHE/ESP/FRA углублены повторно. Не закрыты все местные лиги, новые qualifiers 2027, преподавание на английском / испанском, иностранные квоты, текущие juniormentors и полные школьные протоколы 5–10 лет. Германия / Нидерланды / Бельгия: первый частичный проход; все местные клубы, языки, иностранные квоты и полные школьные результаты остаются открыты."
     },
@@ -90,12 +90,12 @@
       "regions": [
         "Азия"
       ],
-      "total": 3476,
+      "total": 3490,
       "countries_with_records": 51,
       "competitions": 1305,
       "events": 232,
       "major_exhibitions": 219,
-      "camps": 1939,
+      "camps": 1953,
       "status": "Частично исследовано",
       "remaining": "Добавлены India camp candidates и первые Pakistan / Bangladesh / Sri Lanka маршруты. Не все national qualifiers, языки и иностранный приём закрыты; другие страны Азии исследованы частично."
     },
@@ -567,7 +567,7 @@
       ],
       "cards": 312,
       "future_dated": 126,
-      "linked_card_count": 312,
+      "linked_card_count": 313,
       "status": "Есть профиль и карточки; местный охват частичный",
       "source": "https://www.firstinspires.org/programs/fll/",
       "new": false
@@ -2468,7 +2468,7 @@
       ],
       "cards": 27,
       "future_dated": 12,
-      "linked_card_count": 30,
+      "linked_card_count": 31,
       "status": "Есть профиль и карточки; местный охват частичный",
       "source": "https://www.robofest.net/index.php/current-competitions/main-page",
       "new": false
@@ -2551,7 +2551,7 @@
       "future_dated": 2,
       "linked_card_count": 4,
       "status": "Есть профиль и карточки; местный охват частичный",
-      "source": "https://www.kipr.org/junior-botball-challenge",
+      "source": "https://www.kipr.org/jr-botball/events-jbc",
       "new": false
     },
     {
@@ -3984,11 +3984,12 @@
         "C910",
         "C911",
         "C930",
-        "C931"
+        "C931",
+        "C6003"
       ],
-      "cards": 4,
-      "future_dated": 0,
-      "linked_card_count": 4,
+      "cards": 5,
+      "future_dated": 1,
+      "linked_card_count": 5,
       "status": "Есть профиль и карточки; местный охват частичный",
       "source": "https://www.wroboto.es/competicion/",
       "new": false
@@ -6283,7 +6284,7 @@
       "future_dated": 5,
       "linked_card_count": 9,
       "status": "Есть профиль и карточки; местный охват частичный",
-      "source": "https://games.recf.org/inspire/2.0",
+      "source": "https://games.recf.org/inspire/3.0",
       "new": false
     },
     {
@@ -21184,8 +21185,8 @@
       }
     ],
     "counts": {
-      "records": 6240,
-      "holiday": 5562,
+      "records": 6269,
+      "holiday": 5591,
       "regular": 238,
       "self_paced_materials": 4,
       "boarding": 1050,

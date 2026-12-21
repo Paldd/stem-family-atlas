@@ -30,19 +30,19 @@
     "school_grades_known": false
   },
   "counts": {
-    "dossiers": 2565,
+    "dossiers": 2618,
     "countries": 141,
-    "swiss": 165,
+    "swiss": 166,
     "by_status": {
       "published_2026_27": 346,
-      "published_2027": 748,
+      "published_2027": 764,
       "partial_2027": 185,
-      "next_unannounced": 489,
+      "next_unannounced": 500,
       "published_2026": 493,
       "partial_2026_27": 44,
       "partial_2026": 25,
       "archive_next_unannounced": 152,
-      "regular_programme": 33,
+      "regular_programme": 59,
       "regular_2026_27": 33,
       "historical_2026_next_season_unknown": 4,
       "announced_dates_programme_pending": 5,
@@ -51,7 +51,7 @@
       "future_cohort_unknown": 3,
       "dates_pending": 1
     },
-    "source_urls": 3478
+    "source_urls": 3515
   },
   "countries": [
     {
@@ -80,7 +80,7 @@
     },
     {
       "country": "Аргентина",
-      "count": 13
+      "count": 14
     },
     {
       "country": "Аруба",
@@ -120,7 +120,7 @@
     },
     {
       "country": "Бразилия",
-      "count": 9
+      "count": 10
     },
     {
       "country": "Британские Виргинские острова",
@@ -133,6 +133,10 @@
     {
       "country": "Бурунди",
       "count": 1
+    },
+    {
+      "country": "Великобритания",
+      "count": 57
     },
     {
       "country": "Венгрия",
@@ -164,11 +168,11 @@
     },
     {
       "country": "Гватемала",
-      "count": 8
+      "count": 9
     },
     {
       "country": "Германия",
-      "count": 28
+      "count": 29
     },
     {
       "country": "Гернси",
@@ -177,6 +181,10 @@
     {
       "country": "Гондурас",
       "count": 2
+    },
+    {
+      "country": "Гонконг",
+      "count": 68
     },
     {
       "country": "Гренада",
@@ -240,7 +248,7 @@
     },
     {
       "country": "Испания",
-      "count": 167
+      "count": 170
     },
     {
       "country": "Италия",
@@ -275,20 +283,16 @@
       "count": 14
     },
     {
-      "country": "Китай, Специальный административный район Гонконг",
-      "count": 68
-    },
-    {
       "country": "Кокосовых (Килинг) островов",
       "count": 1
     },
     {
       "country": "Колумбия",
-      "count": 21
+      "count": 23
     },
     {
       "country": "Коста-Рика",
-      "count": 64
+      "count": 68
     },
     {
       "country": "Кувейт",
@@ -309,6 +313,10 @@
     {
       "country": "Либерия",
       "count": 1
+    },
+    {
+      "country": "Литва",
+      "count": 4
     },
     {
       "country": "Лихтенштейн",
@@ -352,7 +360,7 @@
     },
     {
       "country": "Мексика",
-      "count": 84
+      "count": 88
     },
     {
       "country": "Мозамбик",
@@ -375,7 +383,7 @@
       "count": 7
     },
     {
-      "country": "Нидерланды (Королевство)",
+      "country": "Нидерланды",
       "count": 21
     },
     {
@@ -391,11 +399,7 @@
       "count": 1
     },
     {
-      "country": "Объединенная Республика Танзания",
-      "count": 6
-    },
-    {
-      "country": "Объединенные Арабские Эмираты",
+      "country": "ОАЭ",
       "count": 8
     },
     {
@@ -416,7 +420,7 @@
     },
     {
       "country": "Панама",
-      "count": 16
+      "count": 17
     },
     {
       "country": "Парагвай",
@@ -424,7 +428,7 @@
     },
     {
       "country": "Перу",
-      "count": 90
+      "count": 92
     },
     {
       "country": "Польша",
@@ -439,16 +443,16 @@
       "count": 7
     },
     {
-      "country": "Республика Корея",
-      "count": 45
-    },
-    {
       "country": "Республика Молдова",
       "count": 14
     },
     {
       "country": "Руанда",
       "count": 4
+    },
+    {
+      "country": "США",
+      "count": 228
     },
     {
       "country": "Сальвадор",
@@ -472,15 +476,7 @@
     },
     {
       "country": "Сингапур",
-      "count": 204
-    },
-    {
-      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
-      "count": 50
-    },
-    {
-      "country": "Соединенные Штаты Америки",
-      "count": 217
+      "count": 205
     },
     {
       "country": "Суринам",
@@ -500,7 +496,11 @@
     },
     {
       "country": "Тайвань",
-      "count": 229
+      "count": 238
+    },
+    {
+      "country": "Танзания",
+      "count": 6
     },
     {
       "country": "Тринидад и Тобаго",
@@ -544,7 +544,7 @@
     },
     {
       "country": "Франция",
-      "count": 152
+      "count": 154
     },
     {
       "country": "Французская Гвиана",
@@ -568,11 +568,11 @@
     },
     {
       "country": "Чили",
-      "count": 50
+      "count": 52
     },
     {
       "country": "Швейцария",
-      "count": 165
+      "count": 166
     },
     {
       "country": "Швеция",
@@ -599,8 +599,12 @@
       "count": 3
     },
     {
-      "country": "Южная Африка",
+      "country": "ЮАР",
       "count": 4
+    },
+    {
+      "country": "Южная Корея",
+      "count": 45
     },
     {
       "country": "Южные земли (французская заморская территория)",
@@ -613,10 +617,6 @@
     {
       "country": "Япония",
       "count": 96
-    },
-    {
-      "country": "Литва",
-      "count": 4
     }
   ],
   "profiles": [
@@ -99267,7 +99267,7 @@
         {
           "url": "https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c69aa724869c_7779904111.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%208-12",
           "title": "Официальная страница организатора",
-          "checked": "2026-11-07"
+          "checked": "2026-12-20"
         },
         {
           "url": "https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Junior%20STEAM%20Camp/Lego%20STEM%20Camp/Basel%20%7C%20TechLabs%20ELYS/Camp.ed.c6a09210476a_7789932157.BS%20%20Lego%20Inventors%20Camp%20%20Age%206-9%20%20Feb%2015-19",
@@ -99285,7 +99285,7 @@
           "checked": "2026-11-07"
         }
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-12-20",
       "availability": {
         "status": "open",
         "label": "Организатор принимает заявки. Наличие конкретного места уточнить."
@@ -214892,7 +214892,7 @@
       "programme": "Интегрированная платформа для первых роботов, логики и блочного мышления.",
       "timing": {
         "status": "regular_programme",
-        "label": "Сб 09:00–10:30.",
+        "label": "Регулярный курс. Даты следующей группы уточнить. 09:00–10:30",
         "sessions": []
       },
       "price": {
@@ -214922,10 +214922,10 @@
         {
           "url": "https://www.inspirerobotics.com.mx/casa-de-cultura",
           "title": "Inspire Robotics · курсы в Casa de Cultura",
-          "checked": "2026-11-06"
+          "checked": "2026-12-20"
         }
       ],
-      "checked": "2026-11-06",
+      "checked": "2026-12-20",
       "catalog_participation": "regular"
     },
     {
@@ -214949,7 +214949,7 @@
       "programme": "Интерактивные проекты с отдельными компонентами и структурированным программированием.",
       "timing": {
         "status": "regular_programme",
-        "label": "Сб 10:30–12:00.",
+        "label": "Регулярный курс. Даты следующей группы уточнить. 10:30–12:00",
         "sessions": []
       },
       "price": {
@@ -214979,10 +214979,10 @@
         {
           "url": "https://www.inspirerobotics.com.mx/casa-de-cultura",
           "title": "Inspire Robotics · курсы в Casa de Cultura",
-          "checked": "2026-11-06"
+          "checked": "2026-12-20"
         }
       ],
-      "checked": "2026-11-06",
+      "checked": "2026-12-20",
       "catalog_participation": "regular"
     },
     {
@@ -215006,7 +215006,7 @@
       "programme": "Инженерные проекты с открытой платформой и текстовым кодом.",
       "timing": {
         "status": "regular_programme",
-        "label": "Сб 12:00–13:30.",
+        "label": "Регулярный курс. Даты следующей группы уточнить. 12:00–13:30",
         "sessions": []
       },
       "price": {
@@ -215036,10 +215036,10 @@
         {
           "url": "https://www.inspirerobotics.com.mx/casa-de-cultura",
           "title": "Inspire Robotics · курсы в Casa de Cultura",
-          "checked": "2026-11-06"
+          "checked": "2026-12-20"
         }
       ],
-      "checked": "2026-11-06",
+      "checked": "2026-12-20",
       "catalog_participation": "regular"
     },
     {
@@ -244278,7 +244278,7 @@
         {
           "url": "https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Robotics%20Camp%20CuteBot%20Edition/Basel%20%C2%A0TechLabs%20ELYS/Camp.ed.fd724a1d5a2a_7544904325.BS%20%20Robotics%20Camp%20CuteBot%20Edition%20%20Ages%208-12%20%20Feb%2015-19",
           "title": "Официальная страница организатора",
-          "checked": "2026-11-07"
+          "checked": "2026-12-20"
         },
         {
           "url": "https://www.techlabs.ch/basel",
@@ -244296,7 +244296,7 @@
           "checked": "2026-11-07"
         }
       ],
-      "checked": "2026-11-07",
+      "checked": "2026-12-20",
       "availability": {
         "status": "open",
         "label": "Организатор принимает заявки. Наличие конкретного места уточнить."
@@ -395237,6 +395237,3588 @@
       "materials_languages": [
         "ES"
       ]
+    },
+    {
+      "id": "CP2566",
+      "slug": "family-2566-bc1",
+      "provider": "BusinessKids · After School",
+      "iso": "CRI",
+      "country": "Коста-Рика",
+      "place": "Коста-Рика",
+      "age": "4–6 / 7–10 / 11–14 / 15–17",
+      "programme": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Языки на выбор. Уточнить состав конкретной группы. ES EN FR",
+      "confirmed_instruction_languages": [
+        "ES",
+        "EN",
+        "FR"
+      ],
+      "language_evidence_role": "instruction",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.co.cr/colegios/after-school/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2567",
+      "slug": "family-2567-co2",
+      "provider": "BusinessKids · After School",
+      "iso": "COL",
+      "country": "Колумбия",
+      "place": "Колумбия",
+      "age": "4–6 / 7–10 / 11–14 / 15–17",
+      "programme": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Языки на выбор. Уточнить состав конкретной группы. ES EN FR",
+      "confirmed_instruction_languages": [
+        "ES",
+        "EN",
+        "FR"
+      ],
+      "language_evidence_role": "instruction",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.co/colegios/after-school/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2568",
+      "slug": "family-2568-ar2",
+      "provider": "BusinessKids · After School",
+      "iso": "ARG",
+      "country": "Аргентина",
+      "place": "Аргентина",
+      "age": "4–6 / 7–10 / 11–14 / 15–17",
+      "programme": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Языки на выбор. Уточнить состав конкретной группы. ES EN",
+      "confirmed_instruction_languages": [
+        "ES",
+        "EN"
+      ],
+      "language_evidence_role": "instruction",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.ar/programa-escuelas/after-school/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2569",
+      "slug": "family-2569-eu4",
+      "provider": "BusinessKids · After School",
+      "iso": "ESP",
+      "country": "Испания",
+      "place": "Испания",
+      "age": "4–6 / 7–10 / 11–14 / 15–17",
+      "programme": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Языки на выбор. Уточнить состав конкретной группы. ES EN FR",
+      "confirmed_instruction_languages": [
+        "ES",
+        "EN",
+        "FR"
+      ],
+      "language_evidence_role": "instruction",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Идея, продукт, цена и продажи на школьной ярмарке. Занятия в течение учебного года.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.es/colegios/after-school/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2570",
+      "slug": "family-2570-ca5",
+      "provider": "BusinessKids · After School",
+      "iso": "PAN",
+      "country": "Панама",
+      "place": "Panamá",
+      "age": "Группу определяет школа.",
+      "programme": "Создать продукт или услугу и представить на ярмарке предпринимателей.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Создать продукт или услугу и представить на ярмарке предпринимателей.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.pa/colegios/after-school/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2571",
+      "slug": "family-2571-bc0",
+      "provider": "BusinessKids · Club",
+      "iso": "CRI",
+      "country": "Коста-Рика",
+      "place": "Costa Rica",
+      "age": "4–6 / 7–9 / 10–12",
+      "programme": "Выбрать свою идею и развить её на игровых занятиях. В будни есть группы один или два раза в неделю, также по субботам.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Выбрать свою идею и развить её на игровых занятиях. В будни есть группы один или два раза в неделю, также по субботам.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.co.cr/edades/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://businesskids.co.cr/businesskids/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://businesskids.co.cr/horarios/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2572",
+      "slug": "family-2572-bm1",
+      "provider": "BusinessKids · Curso de Verano",
+      "iso": "MEX",
+      "country": "Мексика",
+      "place": "México",
+      "age": "4–14",
+      "programme": "Собственное дело через игры и практику. Можно выбирать недели до завершения 80 часов.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "Следующая смена требует подтверждения.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Собственное дело через игры и практику. Можно выбирать недели до завершения 80 часов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.mx/curso-de-verano/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2573",
+      "slug": "family-2573-ca4",
+      "provider": "BusinessKids · E-Learning",
+      "iso": "GTM",
+      "country": "Гватемала",
+      "place": "Гватемала",
+      "age": "6–12",
+      "programme": "Самостоятельные онлайн-модули по бизнесу и ценообразованию. 40 часов, доступ на 2 месяца.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "online"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Онлайн. Уточнить доступ из Коста-Рики.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Самостоятельные онлайн-модули по бизнесу и ценообразованию. 40 часов, доступ на 2 месяца.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.gt/cursos/e-learning/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2574",
+      "slug": "family-2574-co3",
+      "provider": "BusinessKids · E-Learning",
+      "iso": "COL",
+      "country": "Колумбия",
+      "place": "Колумбия",
+      "age": "6–12",
+      "programme": "Самостоятельные онлайн-модули по бизнесу и ценообразованию. 40 часов, доступ на 2 месяца.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "online"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Онлайн. Уточнить доступ из Коста-Рики.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Самостоятельные онлайн-модули по бизнесу и ценообразованию. 40 часов, доступ на 2 месяца.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://businesskids.com.co/cursos/e-learning/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2575",
+      "slug": "family-2575-br3",
+      "provider": "Sebrae · JEPP",
+      "iso": "BRA",
+      "country": "Бразилия",
+      "place": "Brasil",
+      "age": "6–14",
+      "programme": "Школьная программа предпринимательства для начальных и средних классов. Уточнить возможность обучения на испанском.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Школьная программа предпринимательства для начальных и средних классов. Уточнить возможность обучения на испанском.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ead4.fgv.br/producao/sebrae_modelo/modulo1/programa_nacional_educacao_empreendedora_sebrae/pag_apostila/1_4_1.htm",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2576",
+      "slug": "family-2576-lat1",
+      "provider": "USIL · Mi Primer Negocio",
+      "iso": "PER",
+      "country": "Перу",
+      "place": "Perú",
+      "age": "9–14",
+      "programme": "Название, предложение и презентация на ярмарке. 8 занятий по средам и пятницам с 09:00 до 10:30.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Начало 6 января 2027. Дата завершения требует проверки.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "PEN",
+        "amount": 300,
+        "unit": "course",
+        "year": null,
+        "label": "PEN 300",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Название, предложение и презентация на ярмарке. 8 занятий по средам и пятницам с 09:00 до 10:30.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://cursos-cortos.institutoemprendedores.pe/cursos-de-verano-teens-2027/emprende-mi-primer-negocio/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2577",
+      "slug": "family-2577-lat5",
+      "provider": "CCLL · Semillero Emprendedor 2027",
+      "iso": "PER",
+      "country": "Перу",
+      "place": "La Libertad",
+      "age": "Школьники. Возраст уточнить.",
+      "programme": "Предпринимательство, ИИ и финансы. Гибридный курс, 120 академических часов.",
+      "themes": [
+        "entrepreneurship",
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Начало 8 января 2027. Понедельник, среда и пятница.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Предпринимательство, ИИ и финансы. Гибридный курс, 120 академических часов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://camaralalibertad.org.pe/camara-de-comercio-de-la-libertad-lanza-programa-de-verano-para-formar-a-emprendedores-desde-la-etapa-escolar/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2578",
+      "slug": "family-2578-us1",
+      "provider": "BusinessHero · Perfectly Me",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Baltimore, MD",
+      "age": "6–10",
+      "programme": "Найти проблему в городе, придумать бизнес и попробовать продажи реальным клиентам. Прибыль идёт на общественную задачу.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-06-28",
+            "2027-07-02"
+          ],
+          [
+            "2027-07-12",
+            "2027-07-16"
+          ],
+          [
+            "2027-07-19",
+            "2027-07-23"
+          ],
+          [
+            "2027-07-26",
+            "2027-07-30"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Найти проблему в городе, придумать бизнес и попробовать продажи реальным клиентам. Прибыль идёт на общественную задачу.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.perfectlyme.com/camps/businesshero",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2579",
+      "slug": "family-2579-us2",
+      "provider": "Value Village · Kidpreneur Camp",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "South Carolina",
+      "age": "7–17",
+      "programme": "6 занятий по 2 часа. От идеи до собственного бизнеса. Уточнить площадку и летний набор.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "Следующая смена требует подтверждения.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "6 занятий по 2 часа. От идеи до собственного бизнеса. Уточнить площадку и летний набор.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://valuevillagecollective.com/kidpreneur-camp",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2580",
+      "slug": "family-2580-us4",
+      "provider": "7EDU · Project Discovery",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Cupertino, CA",
+      "age": "Grades 6–8",
+      "programme": "Изучить потребность пользователя и составить индивидуальный план проекта. 10:00–13:00 PT.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-06-21",
+            "2027-06-25"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Изучить потребность пользователя и составить индивидуальный план проекта. 10:00–13:00 PT.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2581",
+      "slug": "family-2581-us4",
+      "provider": "7EDU · Entrepreneurship Lab",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Cupertino, CA",
+      "age": "Grades 8–10",
+      "programme": "Создание прототипа с ИИ в командах по 2–3 человека. 10:00–14:00 PT.",
+      "themes": [
+        "entrepreneurship",
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-06-28",
+            "2027-07-02"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Создание прототипа с ИИ в командах по 2–3 человека. 10:00–14:00 PT.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2582",
+      "slug": "family-2582-us4",
+      "provider": "7EDU · Venture Accelerator",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Cupertino, CA",
+      "age": "Grades 9–12",
+      "programme": "Проверка спроса, бизнес-модель, прототип, продажи и защита проекта. Это единый курс с перерывом.",
+      "themes": [
+        "entrepreneurship",
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "7–9 и 12–16 июля 2027. Единая программа на 8 дней.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Проверка спроса, бизнес-модель, прототип, продажи и защита проекта. Это единый курс с перерывом.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.7edu.org/shop/yep-youth-entrepreneurship-summer-camp-2027-138",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2583",
+      "slug": "family-2583-biz0",
+      "provider": "BizWorld+",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "USA",
+      "age": "Grades 3–8",
+      "programme": "Создание компании, бюджет, маркетинг и продажи на рынке. 17 занятий.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Создание компании, бюджет, маркетинг и продажи на рынке. 17 занятий.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://bizworld.org/educators/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2584",
+      "slug": "family-2584-ja0",
+      "provider": "JA Our City",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "USA",
+      "age": "Grade 3",
+      "programme": "Экономика города, разделение труда и сотрудничество. 5 занятий с преподавателем.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Экономика города, разделение труда и сотрудничество. 5 занятий с преподавателем.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://jausa.ja.org/programs/ja-our-city",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2585",
+      "slug": "family-2585-eu0",
+      "provider": "MBA Kids · Extraescolar",
+      "iso": "ESP",
+      "country": "Испания",
+      "place": "España",
+      "age": "6–11",
+      "programme": "Около 31 занятия. Собственный проект, маркетинг, продажи, финансы и лидерство.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Около 31 занятия. Собственный проект, маркетинг, продажи, финансы и лидерство.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://thembakids.com/extraescolar",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2586",
+      "slug": "family-2586-eu2",
+      "provider": "English Summer · MBA Kids Camp",
+      "iso": "ESP",
+      "country": "Испания",
+      "place": "Vallclara",
+      "age": "8–13",
+      "programme": "Утром предпринимательство и финансы, затем общие занятия. Уточнить язык бизнес-модуля и условия проживания.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "18–25 июля. Год смены и текущий тариф подтвердить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Утром предпринимательство и финансы, затем общие занятия. Уточнить язык бизнес-модуля и условия проживания.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.englishsummer.com/campamentos/mba-kids-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2587",
+      "slug": "family-2587-fr0",
+      "provider": "Mini-Entreprise · EPA",
+      "iso": "FRA",
+      "country": "Франция",
+      "place": "France",
+      "age": "9–25",
+      "programme": "Проект компании с педагогом и наставником. Организация через учебное заведение.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Проект компании с педагогом и наставником. Организация через учебное заведение.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.entreprendre-pour-apprendre.fr/mini-entreprise",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2588",
+      "slug": "family-2588-fr3",
+      "provider": "Les P’tits Preneurs · Académie",
+      "iso": "FRA",
+      "country": "Франция",
+      "place": "France",
+      "age": "6–14",
+      "programme": "Детский онлайн-курс по созданию своего дела. Уточнить доступность перевода с французского.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "online"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Онлайн. Уточнить доступ из Коста-Рики.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Детский онлайн-курс по созданию своего дела. Уточнить доступность перевода с французского.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://monmondeamoi.fr/produit/les-ptits-preneurs-academie/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2589",
+      "slug": "family-2589-de0",
+      "provider": "IW JUNIOR primo",
+      "iso": "DEU",
+      "country": "Германия",
+      "place": "Deutschland",
+      "age": "Klassen 1–4",
+      "programme": "Экономика и общество в начальной школе. Материалы для учителя.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Через школу. Уточнить, участвует ли школа ребёнка.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Экономика и общество в начальной школе. Материалы для учителя.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://iwjunior.de/angebote/primarstufe/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2590",
+      "slug": "family-2590-uk2",
+      "provider": "Ultra Education · Wembley",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "Seeds Hub, Wembley",
+      "age": "Eventbrite",
+      "programme": "6 встреч по вторникам с 16:00 до 17:00. Детский бизнес-клуб. Проверить местные условия через Eventbrite.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "5 января – 9 февраля 2027, только вторники.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "6 встреч по вторникам с 16:00 до 17:00. Детский бизнес-клуб. Проверить местные условия через Eventbrite.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2591",
+      "slug": "family-2591-uk4",
+      "provider": "Bermotech · Tech Entrepreneurship",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "London W4",
+      "age": "Возраст группы уточнить.",
+      "programme": "Поиск возможности и совместная разработка технологического продукта. Ноутбук предоставляется.",
+      "themes": [
+        "entrepreneurship",
+        "technology"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-03-30",
+            "2027-04-02"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Поиск возможности и совместная разработка технологического продукта. Ноутбук предоставляется.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.bermotech.com/product/entrepreneurship-easter-kids/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2592",
+      "slug": "family-2592-sg1",
+      "provider": "MoneyKids · Entrepreneurship Bootcamp",
+      "iso": "SGP",
+      "country": "Сингапур",
+      "place": "Singapore",
+      "age": "Возраст группы уточнить.",
+      "programme": "Разработка бизнес-идеи и изучение функций компании на практике.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "Следующая смена требует подтверждения.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Разработка бизнес-идеи и изучение функций компании на практике.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://moneykids.com.sg/entrepreneurship-bootcamp-for-kids-singapore/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2593",
+      "slug": "family-2593-tw1",
+      "provider": "SLR Robotics · LEGO WeDo 2.0",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Kaohsiung · Zuoying",
+      "age": "Grades 1–6",
+      "programme": "Паровые машины, история техники и робототехника. Старт от 6 детей.",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-21",
+            "2027-01-22"
+          ],
+          [
+            "2027-01-25",
+            "2027-01-26"
+          ],
+          [
+            "2027-01-28",
+            "2027-01-29"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Паровые машины, история техники и робототехника. Старт от 6 детей.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://legorobot.com.tw/camp-winter-2027/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2594",
+      "slug": "family-2594-tw1",
+      "provider": "SLR Robotics · AI Film",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Kaohsiung · Zuoying",
+      "age": "Grades 3–6",
+      "programme": "Создание фильма с ИИ. Нужны базовые навыки работы с компьютером.",
+      "themes": [
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-21",
+            "2027-01-22"
+          ],
+          [
+            "2027-01-25",
+            "2027-01-26"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Создание фильма с ИИ. Нужны базовые навыки работы с компьютером.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://legorobot.com.tw/camp-winter-2027/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2595",
+      "slug": "family-2595-tw2",
+      "provider": "Beyond Coding · A1 LEGO",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades K–2",
+      "programme": "Ремонт игрушек LEGO с последнего года детского сада.",
+      "themes": [
+        "engineering",
+        "makers"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-21",
+            "2027-01-23"
+          ],
+          [
+            "2027-02-01",
+            "2027-02-03"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "not_eligible",
+          "detail": "Нужна старшая группа."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Ремонт игрушек LEGO с последнего года детского сада.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2596",
+      "slug": "family-2596-tw2",
+      "provider": "Beyond Coding · B1 Minecraft",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 2–4",
+      "programme": "Minecraft",
+      "themes": [
+        "games",
+        "coding"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-21",
+            "2027-01-23"
+          ],
+          [
+            "2027-02-01",
+            "2027-02-03"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Minecraft",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2597",
+      "slug": "family-2597-tw2",
+      "provider": "Beyond Coding · B3 AI",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 3–4",
+      "programme": "Инженерия и ИИ.",
+      "themes": [
+        "engineering",
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-21",
+            "2027-01-23"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Инженерия и ИИ.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2598",
+      "slug": "family-2598-tw2",
+      "provider": "Beyond Coding · A2 Scratch",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 1–3",
+      "programme": "Космический проект в Scratch.",
+      "themes": [
+        "coding"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-25",
+            "2027-01-29"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Космический проект в Scratch.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2599",
+      "slug": "family-2599-tw2",
+      "provider": "Beyond Coding · B2 micro:bit",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 3–4",
+      "programme": "Программирование платы micro:bit.",
+      "themes": [
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-25",
+            "2027-01-29"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Программирование платы micro:bit.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2600",
+      "slug": "family-2600-tw2",
+      "provider": "Beyond Coding · C1 Roblox",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 5–9",
+      "programme": "Roblox",
+      "themes": [
+        "games",
+        "coding"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-25",
+            "2027-01-29"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Roblox",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2601",
+      "slug": "family-2601-tw2",
+      "provider": "Beyond Coding · C2 Generative AI",
+      "iso": "TWN",
+      "country": "Тайвань",
+      "place": "Taipei · Songshan · Yanshou",
+      "age": "Grades 5–9",
+      "programme": "Генеративный ИИ.",
+      "themes": [
+        "ai"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-02-01",
+            "2027-02-03"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Генеративный ИИ.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.beyond-coding.org.tw/children-camp/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2602",
+      "slug": "family-2602-cr2",
+      "provider": "CPI · Little Scientists",
+      "iso": "CRI",
+      "country": "Коста-Рика",
+      "place": "San Joaquín de Flores · Heredia",
+      "age": "5–7",
+      "programme": "Вт и чт 11:00–13:00. Эксперименты и практика английского. 8 часов за две недели.",
+      "themes": [
+        "science",
+        "languages"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "В период 11.01–19.02.2027. Выбранные две недели согласовать с CPI.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "CRC",
+        "amount": 28000,
+        "unit": "course",
+        "year": null,
+        "label": "CRC 28000",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "not_eligible",
+          "detail": "Нужна старшая группа."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Вт и чт 11:00–13:00. Эксперименты и практика английского. 8 часов за две недели.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://cpi-cr.com/talleres-de-verano",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2603",
+      "slug": "family-2603-cr2",
+      "provider": "CPI · STEM Lab",
+      "iso": "CRI",
+      "country": "Коста-Рика",
+      "place": "San Joaquín de Flores · Heredia",
+      "age": "8–11",
+      "programme": "Пн и ср 08:30–10:30. Эксперименты и практика английского. 8 часов за две недели.",
+      "themes": [
+        "science",
+        "languages"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "В период 11.01–19.02.2027. Выбранные две недели согласовать с CPI.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "CRC",
+        "amount": 28000,
+        "unit": "course",
+        "year": null,
+        "label": "CRC 28000",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Пн и ср 08:30–10:30. Эксперименты и практика английского. 8 часов за две недели.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://cpi-cr.com/talleres-de-verano",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2604",
+      "slug": "family-2604-mxstem4",
+      "provider": "Machinecare Education · Starter / Explorer · course",
+      "iso": "MEX",
+      "country": "Мексика",
+      "place": "Monterrey",
+      "age": "6–8 / 9–11",
+      "programme": "Робототехника, код и CAD за 5 месяцев. Нагрузка в неделю 3 h",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "MXN",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "MXN 2650 в месяц. Регистрация MXN 400.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Робототехника, код и CAD за 5 месяцев. Нагрузка в неделю 3 h",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://machinecareeducation.com.mx/cursos/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2605",
+      "slug": "family-2605-mxstem4",
+      "provider": "Machinecare Education · Starter / Explorer · online",
+      "iso": "MEX",
+      "country": "Мексика",
+      "place": "Online",
+      "age": "6–8 / 9–11",
+      "programme": "Робототехника, код и CAD за 5 месяцев. Нагрузка в неделю 2 × 1.5 h",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "online"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Онлайн. Уточнить доступ из Коста-Рики.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "MXN",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "MXN 2150 в месяц. Регистрация MXN 400.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Робототехника, код и CAD за 5 месяцев. Нагрузка в неделю 2 × 1.5 h",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://machinecareeducation.com.mx/cursos/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2606",
+      "slug": "family-2606-eustem5",
+      "provider": "TechLabs Zürich · Battle Bot",
+      "iso": "CHE",
+      "country": "Швейцария",
+      "place": "Zürich",
+      "age": "8–14",
+      "programme": "Сборка робота VEX IQ и программирование в VEXcode IQ.",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-08-16",
+            "2027-08-20"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "CHF",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "CHF 525 за полдня или CHF 990 за полный день на неделю.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Сборка робота VEX IQ и программирование в VEXcode IQ.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://app1.edoobox.com/en/TechLabs/Kids%20and%20Family%20Programs/Holiday%20Camps/Robotics%20Camps/Battle%20Bots%20Camp/Z%C3%BCrich%20%20TechLabs/Camp.ed.96126b953c5e_7930013749.ZH%20%20Battle%20Bot%20Robotics%20Camp%20%20Age%208-14%20%20Aug%2016-20?edref=techlabs&wmode=opaque",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2607",
+      "slug": "family-2607-usa4",
+      "provider": "Embry-Riddle · LEGO Bot Builders",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Daytona Beach, FL",
+      "age": "7–12",
+      "programme": "Сборка и программирование роботов LEGO.",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-06-28",
+            "2027-07-01"
+          ],
+          [
+            "2027-07-05",
+            "2027-07-08"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "USD",
+        "amount": 450,
+        "unit": "session",
+        "year": 2027,
+        "label": "USD 450",
+        "included": "Материалы и обед включены.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Сборка и программирование роботов LEGO.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.enrole.com/eraucamps/jsp/session.jsp?categoryId=C16BEAF8&courseId=RO&sessionId=DB0727-RO-F2",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2608",
+      "slug": "family-2608-usa0",
+      "provider": "Bull City Robotics · First Builds",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Durham, NC",
+      "age": "4+ / rising Grade 1",
+      "programme": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–12:00",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "07.06–20.08.2027. Неделю конкретной группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "USD",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "USD 250 за неделю.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "not_eligible",
+          "detail": "Нужна старшая группа."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–12:00",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.bullcityrobots.org/age-groups",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2609",
+      "slug": "family-2609-usa0",
+      "provider": "Bull City Robotics · Mini Makers",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Durham, NC",
+      "age": "rising Grades 1–3",
+      "programme": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–15:30",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "07.06–20.08.2027. Неделю конкретной группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "USD",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "USD 500 за неделю.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        }
+      },
+      "editorial_reason": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–15:30",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.bullcityrobots.org/age-groups",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2610",
+      "slug": "family-2610-usa0",
+      "provider": "Bull City Robotics · Robo Explorers",
+      "iso": "USA",
+      "country": "Соединенные Штаты Америки",
+      "place": "Durham, NC",
+      "age": "rising Grades 4–5",
+      "programme": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–15:30",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "07.06–20.08.2027. Неделю конкретной группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "USD",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "USD 500 за неделю.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Инженерная мастерская. Группу определяет класс следующего учебного года. 09:00–15:30",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.bullcityrobots.org/age-groups",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2611",
+      "slug": "family-2611-lat3",
+      "provider": "NeoEduca · Sala Maker Berry 18",
+      "iso": "CHL",
+      "country": "Чили",
+      "place": "Providencia · Santiago",
+      "age": "8+",
+      "programme": "Сборка и программирование с 10:00 до 12:00.",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "published_2027",
+        "label": "Смены 2027 года указаны в календаре.",
+        "sessions": [
+          [
+            "2027-01-04",
+            "2027-01-08"
+          ],
+          [
+            "2027-01-11",
+            "2027-01-15"
+          ],
+          [
+            "2027-01-18",
+            "2027-01-22"
+          ],
+          [
+            "2027-01-25",
+            "2027-01-29"
+          ],
+          [
+            "2027-02-01",
+            "2027-02-05"
+          ]
+        ],
+        "precision": "published_sessions"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "session",
+        "year": 2027,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Сборка и программирование с 10:00 до 12:00.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://neoeduca.cl/taller-verano.html",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2612",
+      "slug": "family-2612-mxstem0",
+      "provider": "IDR · Green Rhino",
+      "iso": "MEX",
+      "country": "Мексика",
+      "place": "CDMX · Del Valle Norte",
+      "age": "6–8",
+      "programme": "Сборка первых механизмов и решение задач. Со вторника по пятницу после 16:00 или в субботу с 09:00 по группам.",
+      "themes": [
+        "engineering",
+        "robotics"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Регулярный курс. Даты следующей группы уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "Уточнить тариф выбранной группы.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "not_eligible",
+          "detail": "Нужна старшая группа."
+        },
+        "oscar": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        }
+      },
+      "editorial_reason": "Сборка первых механизмов и решение задач. Со вторника по пятницу после 16:00 или в субботу с 09:00 по группам.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.idr.mx/site/green/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2613",
+      "slug": "family-2613-latin20",
+      "provider": "Nodo360 · Pequeños Grandes Exploradores",
+      "iso": "CHL",
+      "country": "Чили",
+      "place": "Ñuñoa · Santiago",
+      "age": "9–12",
+      "programme": "6 января робот, 20 января инженерия, 22 января игра в Scratch. Бронируют неделю или месяц. Отдельные дни не продаются.",
+      "themes": [
+        "robotics",
+        "coding",
+        "engineering",
+        "general"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Дневная программа без проживания.",
+      "timing": {
+        "status": "next_unannounced",
+        "label": "5–29 января 2027 года, вт, ср и пт 10:00–13:30.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "",
+        "amount": null,
+        "unit": "course",
+        "year": null,
+        "label": "CLP 74990 за 3 дня или CLP 219990 за 12 дней.",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "candidate",
+          "detail": "Возраст подходит. Наличие места уточнить."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "6 января робот, 20 января инженерия, 22 января игра в Scratch. Бронируют неделю или месяц. Отдельные дни не продаются.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://www.talleresnodo360.cl/taller/escuela-de-verano-2027/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "holiday_camp"
+    },
+    {
+      "id": "CP2614",
+      "slug": "family-2614-uk2",
+      "provider": "Ultra Education · Southall",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "Open Southall",
+      "age": "Eventbrite",
+      "programme": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "06.01–10.02.2027 · Wed · 17:00–18:00 UK",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2615",
+      "slug": "family-2615-uk2",
+      "provider": "Ultra Education · South London",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "Harry Caddick Community Centre",
+      "age": "Eventbrite",
+      "programme": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "07.01–11.02.2027 · Thu · 17:00–18:00 UK",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2616",
+      "slug": "family-2616-uk2",
+      "provider": "Ultra Education · East London",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "London",
+      "age": "Eventbrite",
+      "programme": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "11.01–15.02.2027 · Mon · 17:00–18:00 UK",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2617",
+      "slug": "family-2617-uk2",
+      "provider": "Ultra Education · Zoom",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "Online",
+      "age": "Eventbrite",
+      "programme": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "online"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Онлайн. Уточнить доступ из Коста-Рики.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "20.01–24.02.2027 · Wed · 17:00–18:00 UK",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        },
+        "oscar": {
+          "status": "unknown",
+          "detail": "Уточнить условия приёма."
+        }
+      },
+      "editorial_reason": "Бесплатный клуб. 6 встреч о деньгах и бизнесе. В Eventbrite уточнить возраст и допуск для нерезидентов.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
+    },
+    {
+      "id": "CP2618",
+      "slug": "family-2618-uk2",
+      "provider": "Ultra Education · Golden Lane",
+      "iso": "GBR",
+      "country": "Соединенное Королевство Великобритании и Северной Ирландии",
+      "place": "City of London",
+      "age": "8–16",
+      "programme": "Только жители City of London. 10 двухчасовых занятий и презентация. 30 мест.",
+      "themes": [
+        "entrepreneurship"
+      ],
+      "formats": [
+        "day"
+      ],
+      "language": "Язык преподавания уточнить отдельно.",
+      "confirmed_instruction_languages": [],
+      "language_evidence_role": "unconfirmed",
+      "accommodation": "Занятия без подтверждённого проживания.",
+      "timing": {
+        "status": "regular_programme",
+        "label": "Заявка до 10 января 2027 года. Даты занятий уточнить.",
+        "sessions": [],
+        "precision": "undated"
+      },
+      "price": {
+        "currency": "GBP",
+        "amount": 0,
+        "unit": "course",
+        "year": null,
+        "label": "GBP 0",
+        "included": "Состав цены уточнить.",
+        "extras": "Материалы и транспорт проверить отдельно.",
+        "deposit": "Уточнить у организатора."
+      },
+      "family_fit": {
+        "matvey": {
+          "status": "conditional",
+          "detail": "Проверить класс или возраст на дату начала."
+        },
+        "oscar": {
+          "status": "later",
+          "detail": "Пока младше целевой группы."
+        }
+      },
+      "editorial_reason": "Только жители City of London. 10 двухчасовых занятий и презентация. 30 мест.",
+      "shortlist": [],
+      "questions": [
+        "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      ],
+      "sources": [
+        {
+          "url": "https://ultra.education/kids-business-clubs/",
+          "title": "Страница организатора",
+          "checked": "2026-12-20"
+        }
+      ],
+      "checked": "2026-12-20",
+      "availability": {
+        "status": "unconfirmed",
+        "label": "Подтвердить возраст, приём детей из другой страны, язык занятий, места и условия возврата."
+      },
+      "programme_type": "regular_programme"
     }
   ],
   "gaps": [
@@ -413797,7 +417379,7 @@
       }
     ],
     "coverage": {
-      "total_dossiers": 2565,
+      "total_dossiers": 2618,
       "reviewed": 71,
       "refresh_pending": 4,
       "review_dossiers": 75,
