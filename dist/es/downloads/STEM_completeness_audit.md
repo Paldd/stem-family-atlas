@@ -107,63 +107,63 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 
 ## ~ Proyecciones de ligas y programas
 
-- **WRO**: 119 fichas, 6 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wro-association.org/competition/categories/
-- **FIRST**: 312 fichas, 170 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstinspires.org/programs/fll/
-- **VEX Robotics**: 821 fichas, 688 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.vexrobotics.com/official-path
-- **RoboCupJunior**: 7 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://junior.robocup.org/
-- **MakeX**: 19 fichas, 11 con fechas futuras exactas. Hay perfil y fichas; cobertura local parcial. https://www.makex.cc/en/2026-makex
-- **RECF Robotics**: 624 fichas, 494 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/recf-robotics-competition/
-- **RECF Aerial Drone**: 204 fichas, 158 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://recf.org/teams/competition/aerial-drone-competition/
+- **WRO**: 119 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://wro-association.org/competition/categories/
+- **FIRST**: 312 fichas, 126 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstinspires.org/programs/fll/
+- **VEX Robotics**: 821 fichas, 412 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.vexrobotics.com/official-path
+- **RoboCupJunior**: 7 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://junior.robocup.org/
+- **MakeX**: 19 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.makex.cc/en/2026-makex
+- **RECF Robotics**: 624 fichas, 321 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/recf-robotics-competition/
+- **RECF Aerial Drone**: 204 fichas, 106 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/competition/aerial-drone-competition/
 - **WER**: 3 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.wermexico.com/competencia
-- **RoboMatrix / Infomatrix**: 59 fichas, 26 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robomatrix.org/
-- **RoboRAVE**: 20 fichas, 18 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.roboraveinternational.org/eventos
-- **Robofest · LTU**: 27 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robofest.net/index.php/current-competitions/main-page
+- **RoboMatrix / Infomatrix**: 59 fichas, 18 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://robomatrix.org/
+- **RoboRAVE**: 20 fichas, 17 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.roboraveinternational.org/eventos
+- **Robofest · LTU**: 27 fichas, 12 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.robofest.net/index.php/current-competitions/main-page
 - **Robotex International**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robotex.international/lego-sumo
 - **RobotChallenge**: 17 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robotchallenge.org.cn/competition-RobotSumo.html
-- **ENJOY AI**: 6 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.enjoyaiglobal.org/
-- **Junior Botball Challenge**: 4 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.kipr.org/junior-botball-challenge
+- **ENJOY AI**: 6 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.enjoyaiglobal.org/
+- **Junior Botball Challenge**: 4 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.kipr.org/junior-botball-challenge
 - **International Robot Olympiad**: 11 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.iroc.org/home?l=ko&s=10280
 - **IYRC**: 1 tarjeta, 0 con fechas exactas futuras. https://www.myrobotacademy.ai/iyrcasean2026
 - **International Robot Challenge · Egypt**: 8 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://international-robotchallenge.org/competition/robo-boom
-- **TechnoXian**: 5 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.technoxian.com/events
+- **TechnoXian**: 5 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.technoxian.com/events
 - **Robofest · Azerbaijan**: 1 tarjeta, 0 con fechas exactas futuras. https://robofestinternational.org/sumo-strike-junior-6-10-yas/
-- **WAICY**: 6 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.waicy.org/waicy-2026/
+- **WAICY**: 6 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.waicy.org/waicy-2026/
 - **Codeavour**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://codeavour.org/
 - **Coolest Projects**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://online.coolestprojects.org/help
-- **Bebras**: 52 fichas, 48 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.bebras.org/countries
+- **Bebras**: 52 fichas, 4 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.bebras.org/countries
 - **ACSL**: 1 tarjeta, 0 con fechas exactas futuras. https://www.acsl.org/get-started/divisions
 - **Torneo Mexicano de Robótica**: 1 tarjeta, 1 con fechas exactas futuras, perfil y tarjetas, cobertura local parcial. https://femexrobotica.org/tmr2026/index.php/participantes/inscripciones
-- **TJR Mini / RoboLeague**: 2 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.torneiojrobotica.org/TJR-MINI/
-- **ITR · serie internacional TJR / RoboLeague**: 7 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://internationaltournamentofrobots.org/contribution/
+- **TJR Mini / RoboLeague**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.torneiojrobotica.org/TJR-MINI/
+- **ITR · serie internacional TJR / RoboLeague**: 7 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://internationaltournamentofrobots.org/contribution/
 - **TecPro Challenge · LATAM / Virtual**: 10 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://tdrobotica.co/tecpro-challenge-2026-2027
 - **Ceibal · Uruguay**: 12 tarjetas, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://ceibal.edu.uy/institucional/articulos/tematica-olimpiada-de-robotica-programacion-y-videojuegos-edicion13/
 - **RoboJam**: 22 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robojam.live/
-- *RoboLiga · Argentina**: 11 tarjetas, 11 con fechas exactas futuras, perfil y tarjetas, cobertura local parcial. https://roboliga.edu.ar/edicion-2026/default.asp
+- **RoboLiga · Argentina**: 11 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://roboliga.edu.ar/edicion-2026/default.asp
 - **STEMLab Sumo League**: 5 tarjetas, 0 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://stemlab.co.za/sumo-robotics-league/
-- **FCTI · Costa Rica**: 2 tarjetas, 1 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://www.mep.go.cr/sites/default/files/2026-04/ManualFCTI2026.pdf
+- **FCTI · Costa Rica**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.mep.go.cr/sites/default/files/2026-04/ManualFCTI2026.pdf
 - **LUVÁ · Costa Rica**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.torneoluva.com
 - ¡Play! Pokémon**: 1 tarjeta, 0 con fecha exacta futura. https://championships.pokemon.com/en-us/about/2027-season-changes/
 - **Botball**: 1 ficha, 1 con fechas futuras exactas. Hay perfil y fichas; cobertura local parcial. https://www.kipr.org/botball
 - *RoboMaster · University**: 0 tarjetas, 0 con fechas exactas futuras. https://www.robomaster.com/en-US/robo/rm
-- **IOAI · la olimpiada por la**: 28 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://ioai-official.org/editions/singapore-2027/
+- **IOAI · Olimpiada de IA**: 28 fichas, 17 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://ioai-official.org/editions/singapore-2027/
 - **IOI - Olimpiadas de informática**: 0 tarjetas, 0 con fechas exactas futuras, solo perfil; no se ha añadido un calendario de etapas. https://ioinformatics.org/files/regulations24-web.pdf
 - *Regeneron ISEF**: 0 tarjetas, 0 con fechas exactas futuras. https://www.societyforscience.org/isef/international-rules/rules-for-all-projects/
 - **FIRST Global Challenge**: 16 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://first.global/fgc/
 - **FIRA RoboWorld Cup / Youth**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firaworldcup.org/news/fira-roboworld-cup-and-summit-2026-call-for-paper/
 - *Universal Robotics Challenge (URC)**: 1 tarjeta, 0 con fechas exactas futuras. https://www.urc21.org/en/overview.php
-- **World Robot Contest (CIE)**: 109 fichas, 88 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.worldrobotconference.com/contest/regulations/2632.html
+- **World Robot Contest (CIE)**: 109 fichas, 25 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.worldrobotconference.com/contest/regulations/2632.html
 - **IAIO · International Artificial Intelligence Olympiad**: 1 tarjeta, 1 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://iaio-official.org/
-- **SeaPerch / RoboNation**: 4 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://seaperch.org/programs/2027-challenge/
+- **SeaPerch / RoboNation**: 4 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://seaperch.org/programs/2027-challenge/
 - **MATE ROV Competition**: 2 tarjetas, 1 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://materovcompetition.org/scout
 - **ICYS · Young Scientifics**: 1 tarjeta, 1 con fechas exactas futuras. https://icysconference.com/
 - **PARC · Pan-African Robotics Competition**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.parcrobotics.org/
 - **ABU Robocon**: 2 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.abu.org.my/news/hong-kong-hosts-abu-robocon-2026-as-young-innovators-take-on-kung-fu-quest/
-- **ROBO-ONE / Light / auto / Beginners**: 7 fichas, 7 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.robo-one.com/en/
+- **ROBO-ONE / Light / auto / Beginners**: 7 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.robo-one.com/en/
 - *RoboCup Major · Socker / Rescue / @Home / Industrial**: 1 tarjeta, 1 con fechas exactas futuras. https://www.robocup.org/
 - **MARC Taiwan**: 4 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.era.org.tw/main/wp-content/uploads/2026/09/2026-2027-FIRST%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%A4%A7%E8%B3%BD-%E5%8F%B0%E7%81%A3%E9%81%B8%E6%8B%94%E8%B3%BD_%E7%B0%A1%E7%AB%A0-1.pdf
 - **TIRT Taiwan**: 5 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.tirtpointsrace.org/Registration/Event/ca28e72a-26a0-49fc-8bc6-8e26fac27c68
-- **OBR / CBR / LARC · Brazil**: 16 fichas, 6 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robotica.robocup.org.br/
-- **Liga Robótica Chile**: 12 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.torneorobotica.cl/
+- **OBR / CBR / LARC · Brazil**: 16 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://robotica.robocup.org.br/
+- **Liga Robótica Chile**: 12 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.torneorobotica.cl/
 - **Technovation Girls**: 1 tarjeta, 0 con fechas exactas futuras. https://technovationchallenge.org/
 - **Rcube Robotics League**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.technoxian.com/rcube-robotic-league
 - **BAFTA Young Game Designers**: 1 tarjeta, 0 con fechas exactas futuras. https://www.bafta.org/programmes/young-game-designer/
@@ -171,30 +171,30 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **Global Robotics Games · GRG**: 4 tarjetas, 0 con fechas exactas futuras. https://www.globalroboticsgames.com/
 - **Liga Nacional de Robótica · Argentina**: 10 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://lnr-argentina.com.ar/
 - *Olippiada Brasileira de Robótica · OBR**: 7 tarjetas, 0 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://obr.robocup.org.br/wp-content/uploads/2026/03/OBR2026_MP_Manual-de-Inscricao.pdf%20
-- **Competição Brasileira de Robótica · CBR Petrobras**: 4 tarjetas, 4 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://cbr.robocup.org.br/index.php/categorias/
-- **Mostra Nacional de Robótica · MNR**: 4 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://mnr.robocup.org.br/cronograma/
+- **Competição Brasileira de Robótica · CBR Petrobras**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://cbr.robocup.org.br/index.php/categorias/
+- **Mostra Nacional de Robótica · MNR**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://mnr.robocup.org.br/cronograma/
 - **Liga Nacional de Robótica · Paraguay / VEX**: 1 tarjeta, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-5257.html
-- **Global Appathon · MIT App Inventor**: 2 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://globalappathon.org/
+- **Global Appathon · MIT App Inventor**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://globalappathon.org/
 - **Games for Change · Student Challenge**: 1 ficha, 1 con fechas futuras precisas. Hay un perfil y fichas. La cobertura local es parcial. https://learn.gamesforchange.org/student-challenge
 - *Astro Pi · Proyecto de capacitación espacial**: 0 tarjetas, 0 con fechas exactas futuras; programa de capacitación/alumnos; no hay etapas competitivas. https://astro-pi.org/mission-zero/eligibility
-- **Avishkaar League · IRC / Makeathon / CodeQuest / Soccer**: 13 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://community.avishkaar.cc/avishkaar-league-2026
+- **Avishkaar League · IRC / Makeathon / CodeQuest / Soccer**: 13 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://community.avishkaar.cc/avishkaar-league-2026
 - **Robotek Grand Tournament · Kazajistán / Taiwán**: 16 fichas, 15 con fechas futuras precisas. Hay perfil y fichas. La cobertura local es parcial. https://rgt.robotek.kz/
 - **RoboLand · Kazajstán**: 2 tarjetas, 0 con fechas exactas futuras. https://www.gov.kz/memleket/entities/edu-osakarovka/press/news/details/1141030?lang=kk
 - **CazRobotics · KazRoboSport / Project / RoboBalapan**: 5 tarjetas, 0 con fechas exactas futuras. https://t.me/s/kazrobotics2020
 - **Almaty TechCup · robotics / AI / hackathons**: 1 tarjeta, 0 con fechas exactas futuras. https://www.gov.kz/memleket/entities/almaty/press/news/details/1250916?lang=ru
 - **RoboBoat · RoboNation**: 1 tarjeta, 1 con fechas exactas futuras. https://roboboat.org/programs/2027/
 - **RoboSub · RoboNation**: 1 tarjeta, 1 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://robosub.org/programs/2027/
-- **RobotX / Virtual RobotX · RoboNation**: 4 tarjetas, 4 con fechas exactas futuras. https://robotx.org/programs/2026/
+- **RobotX / Virtual RobotX · RoboNation**: 4 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://robotx.org/programs/2026/
 - **SUAS · Student Unmanned Aerial Systems**: 1 tarjeta, 1 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://suas-competition.org/competitions
 - **IGVC · Intelligent Ground Vehicle Competition**: 1 tarjeta, 1 con fechas exactas futuras. https://robonation.org/2027-season-launch/
 - **IARC · International Aerial Robotics Competition**: 1 tarjeta, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://robonation.org/2027-season-launch/
 - **Barbados Robotics Innovation Challenge**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://caribbeanscience.org/bric/
-- **Caribbean STEM Olympiads**: 7 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://caribbeanscience.org/cso/
+- **Caribbean STEM Olympiads**: 7 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://caribbeanscience.org/cso/
 - **CoderZ League · robótica virtual**: 1 tarjeta, 0 con fechas exactas futuras. https://competition.gocoderz.com/fall-league/
 - **CodeAI / Hour of AI · capacitación**: 0 tarjetas, 0 con fechas exactas futuras; programa de capacitación y asistencia; no hay etapas de concurso. https://code.org/es/curriculum/computer-science-fundamentals
 - *Australian STEM Video Game Challenge**: 1 tarjeta, 0 con fechas exactas futuras. https://www.stemgames.org.au/
 - **RoboCupJunior Australia · Primary / Australian Open**: 1 tarjeta, 0 con fechas exactas futuras. https://www.robocupjunior.org.au/challenge-regions/nat/
-- **WRO Switzerland · Starter / Elementary**: 5 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wro.swiss/en/information-on/categories-and-age-groups/
+- **WRO Switzerland · Starter / Elementary**: 5 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://wro.swiss/en/information-on/categories-and-age-groups/
 - **WRO Spain · RoboBasic a partir de los 6 años / Elementary**: 4 tarjetas, 0 con fechas exactas futuras. https://www.wroboto.es/competicion/
 - **FIRST LEGO League · Switzerland / Spain / France**: 12 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firstlegoleague.soy/inscripciones-bioglow/
 - **Coupe de France de Robotique Junior / Eurobot Junior**: 7 fichas, 7 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.coupederobotique.fr/participer-a-la-coupe-junior/
@@ -207,15 +207,15 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **FIRST LEGO League DACH · Alemania**: 5 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.first-lego-league.org/en/divisions/explore
 - **RoboCupJunior Germany ·Entry Junior y final**: 1 tarjeta, 1 con fechas exactas futuras. https://robocup.de/events/junior-finale-2027
 - **WRO Netherlands · Elementary**: 2 tarjetas, 0 con fechas exactas futuras. https://wro-nederland.nl/Seizoen
-- **FIRST LEGO League Netherlands · temporada 2026/27**: 23 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firstlegoleague.nl/seizoen_2026_2027/
-- **FIRST LEGO League Belgium / BeLux**: 10 tarjetas, 9 con fechas exactas futuras. https://www.voka.be/first-lego-league-be/timing
-- **FIRST LEGO League Switzerland · cuatro rutas menores 2026/27**: 16 fichas, 12 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.first-lego-league.org/en/faq
+- **FIRST LEGO League Netherlands · temporada 2026/27**: 23 fichas, 20 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://firstlegoleague.nl/seizoen_2026_2027/
+- **FIRST LEGO League Belgium / BeLux**: 10 fichas, 8 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.voka.be/first-lego-league-be/timing
+- **FIRST LEGO League Switzerland · cuatro vías para los menores 2026/27**: 16 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.first-lego-league.org/en/faq
 - **FIRST LEGO League Italia · Founders / Future**: 43 fichas, 39 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firstlegoleague.it/p/edizioni
 - **WRO Italia · Kids / Elementary / Starter**: 3 tarjetas, 0 con fechas exactas futuras. https://www.worldrobotolympiad.it/fasce-eta/
 - **RoboCupJunior Academy Italia · OnStage escalón**: 3 tarjetas, 0 con fechas exactas futuras. https://www.robocupjra.it/
 - **FNR / RoboCup Portugal Open · Junior 2027**: 9 tarjetas, 9 con fechas exactas futuras. https://www.festivalnacionalrobotica.pt/
 - **RoboParty · Equipo de ingeniería familiar**: 0 tarjetas, 0 con fechas exactas futuras; programa de capacitación y asistencia; no hay etapas de concurso. https://www.roboparty.org/RPGuimaraes/pdfs/Regulamento.pdf
-- **Malaysia NRC / NROC · diversas reglas menores**: 4 tarjetas, 1 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://nroc.sasbadi.com/competition
+- **Malaysia NRC / NROC · distintas reglas infantiles**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://nroc.sasbadi.com/competition
 - **IYRC ASEAN Malaysia · Foundation / Primary / Creative**: 1 tarjeta, 0 con fechas exactas futuras. https://www.myrobotacademy.ai/iyrcasean2026
 - **WRO Indonesia · Regional Entry National**: 3 tarjetas, 0 con fechas exactas futuras. https://wroindonesia.org/kategori_00.html
 - **IYRF / IYRC Indonesia · robots, AI animation, games**: 4 tarjetas, 0 con fechas exactas futuras. https://iyra-indonesia.id/iyrc-indonesia-2026/
@@ -224,10 +224,10 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **LEGO League · una rama independiente desde 2027/28**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.education.lego.com/en-us/lego-league/program-update/
 - **FIRST K–8 · programa futuro**: 1 Tarjetas, 0 con fechas exactas futuras. Hay un perfil y tarjetas.; Cobertura local parcial. https://www.firstinspires.org/programs/k-8
 - **VEX Switzerland · EN/DE menor**: 1 tarjeta, 1 con fechas exactas futuras; perfil y tarjetas; cobertura parcial local. https://www.techlabs.ch/vex-events-products
-- **Bebras / Castor · tres países, diferentes clases e idiomas**: 5 tarjetas, 4 con fechas exactas futuras. https://www.informatik-biber.ch/was-ist-der-informatik-biber/
+- **Bebras / Castor · tres países, diferentes cursos e idiomas**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.informatik-biber.ch/was-ist-der-informatik-biber/
 - **RoboCampeones · Ruta escolar regional**: 1 tarjeta, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://sites.google.com/view/robocampeonesfuenlabrada/
-- *RoboOlympics OST · Enseñanza superior**: 1 tarjeta, 1 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://www.robolympics.ch/
-- **WRO Kenya · Elementary / Rookie RoboStarter**: 4 tarjetas, 2 con fechas exactas futuras. https://wrokenya.stemimpactcenterkenya.org/register
+- **RobOlympics OST · educación secundaria superior**: 1 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.robolympics.ch/
+- **WRO Kenya · Elementary / Rookie RoboStarter**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://wrokenya.stemimpactcenterkenya.org/register
 - **WRO Nigeria / Arc-Lights · Categorías básicas y RoboStarter**: 2 tarjetas, 0 con fechas exactas futuras. https://arclightsfoundationng.com/wro/categories
 - **RobotChallenge Nigeria / RC.CODE**: 3 tarjetas, 0 con fechas exactas futuras. https://www.robotchallenge.ng/nationalcahllengeregistration/
 - *ENJOY AI African Open Ghana**: 1 tarjeta, 0 con fechas exactas futuras. https://makersplacegh.com/enjoyai-2026/
@@ -244,20 +244,20 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **FIRST LEGO League México · cuatro rutas de BIOGLOW 2026/27**: 6 tarjetas, 0 con fechas exactas futuras; perfil y tarjetas; cobertura local parcial. https://www.firstlegoleagues.mx/preguntas-frecuentes/
 - **LATI / LTRC Tabasco · Junior y Regional RoboMatrix**: 3 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://laliga.lati.mx/convocatoria/
 - **WRO México · Kinder / Primaria Baja / Elementary**: 24 tarjetas, 0 con fechas exactas futuras. https://wromexico.org/categorias/
-- **FIRST Japan · Explore / Challenge / Future 2026*27**: 11 tarjetas, 10 con fechas exactas futuras. https://firstjapan.jp/events/fll-explore-2026-2027/
-- **VEX IQ Japan · domestic qualification route**: 6 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4838.html
-- *China · junior VEX / FIRST through school or academy**: 3 tarjetas, 3 con fechas exactas futuras. https://www.ycyw-edu.com/en/2026-ycyw-summer-programme-primary-programme
+- **FIRST Japan · Explore / Challenge / Future 2026–27**: 11 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://firstjapan.jp/events/fll-explore-2026-2027/
+- **VEX IQ Japan · domestic qualification route**: 6 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4838.html
+- **China · junior VEX / FIRST through school or academy**: 3 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.ycyw-edu.com/en/2026-ycyw-summer-programme-primary-programme
 - **World Robot League / IREA · KoreaOpen**: 14 fichas, 12 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://worldrobotleague.net/
 - **RoboLiga Virtual**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://virtual.roboliga.ar/
-- **Infomatrix · SOLACYT · proyectos**: 40 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://drive.google.com/file/d/1x9HlwJ4FOtPf9cu_bJsSwAPXUdW9jp27/view
-- **Robomatrix · Junior / Master**: 17 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://drive.google.com/file/d/10BTty6JLpHxooXhXKXwx7OQOeY6KulVI/view
+- **Infomatrix · SOLACYT · proyectos**: 40 fichas, 18 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://drive.google.com/file/d/1x9HlwJ4FOtPf9cu_bJsSwAPXUdW9jp27/view
+- **Robomatrix · Junior / Master**: 17 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://drive.google.com/file/d/10BTty6JLpHxooXhXKXwx7OQOeY6KulVI/view
 - **FIRST LEGO League Costa Rica · BIOGLOW Founders**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://fundacionsteam.org/cmsevents/festival-nacional-de-robotica/
 - **FIRE · nueva red institucional**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://federacionfire.org/
 - **RoboCupJunior Américas · Primary / SuperRegional**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robocupamericas.org/es/
 - **Eduvisión Robotics Challenge Panamá**: 7 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.eduvisionpnm.com/challenge/
-- **FIRST Central Asia · Kazakhstan / Kyrgyzstan / Uzbekistan**: 111 fichas, 94 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firstrobotics.kz/
+- **FIRST Central Asia · Kazakhstan / Kyrgyzstan / Uzbekistan**: 111 fichas, 28 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://firstrobotics.kz/
 - **Zambia JETS · Digital, Robotics & Intelligent Systems**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.dnsc.gov.zm/jets26/index.php?year=2026
-- **RoboCupJunior Japan · World / Challenge Class**: 16 fichas, 16 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://drive.google.com/uc?export=download&id=1ZB16rlv9flh-L2RZobxL1oL_uDYUnBaW
+- **RoboCupJunior Japan · World / Challenge Class**: 16 fichas, 14 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://drive.google.com/uc?export=download&id=1ZB16rlv9flh-L2RZobxL1oL_uDYUnBaW
 - **Código TBox · LATAM school STEAM**: 8 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.tboxplanet.com/web/codigo26/page1.html
 - **WRO El Salvador · RoboStarter / Elementary**: 3 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.wroelsalvador.org/temporada-2026/categor%C3%ADas/robo-starter
 - **World Techlympics · Cambodia national route**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://worldtechlympics.org/kh
@@ -274,8 +274,8 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **FIRST LEGO League · Sierra Leone**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://docs.google.com/forms/d/e/1FAIpQLSc1YOlpivTDVNi7sCj6L0RBb5dTNfUWkcyukl56KyRvANFhog/viewform?usp=header
 - **Robotics for Good · Lesotho / STEAMLes**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://steamles.org/2024/04/14/ai-for-good-challenge-2024-lesotho/
 - **FTC · eSwatini Qualifier / South Africa region**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://ftc-events.firstinspires.org/2026/ZAESQ
-- **Robo Blasters · Lebotics / PrepaTec Cuernavaca**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://drive.google.com/file/d/1GmLvL1QYylVly3P2_rvBXW1Ofmi-nyUL/preview
-- **ITU · Robotics for Good Youth Challenge**: 55 fichas, 5 con fechas futuras exactas. Hay perfil y fichas, con cobertura local parcial. https://s41721.pcdn.co/wp-content/uploads/2022/06/ENG-V11-Youth-Challenge-Rulebook-2026-2027-Health-Emergencies.pdf
+- **Robo Blasters · Lebotics / PrepaTec Cuernavaca**: 1 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://drive.google.com/file/d/1GmLvL1QYylVly3P2_rvBXW1Ofmi-nyUL/preview
+- **ITU · Robotics for Good Youth Challenge**: 55 fichas, 4 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://s41721.pcdn.co/wp-content/uploads/2022/06/ENG-V11-Youth-Challenge-Rulebook-2026-2027-Health-Emergencies.pdf
 - **WRO Myanmar · national route**: 6 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.wro-mm.com/
 - **WRO Haiti · Pennies / STEM Alliance**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wro-association.org/about-wro/association/member-countries/
 - **Robotics for Good Haiti · operator claim**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.haitistemalliance.com/national-organizer
@@ -291,15 +291,15 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **WRO Panamá - 2027 y ruta nacional**: 23 fichas, 13 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wropanama.com/temporada
 - **WRO Guatemala · STEAM Group / UVG**: 2 tarjetas, 0 con fechas exactas futuras, perfil y tarjetas; cobertura local parcial. https://noticias.uvg.edu.gt/uvg-steam-group-final-nacional-robotica-wro-2026/
 - **WRO Colombia · Fundación Conecta +**: 1 tarjeta, 0 con fechas exactas futuras, perfil y tarjetas, cobertura local parcial. https://wrocolombia.org/
-- **RECF Achieve · Pinnacle**: 356 fichas, 281 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/recf-robotics-competition/
-- **RECF Inspire · Pinnacle**: 9 fichas, 6 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://games.recf.org/inspire/2.0
-- **RECF ADC Pro · Off Grid**: 28 fichas, 22 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://games.recf.org/pro/2.0
+- **RECF Achieve · Pinnacle**: 356 fichas, 179 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/recf-robotics-competition/
+- **RECF Inspire · Pinnacle**: 9 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://games.recf.org/inspire/2.0
+- **RECF ADC Pro · Off Grid**: 28 fichas, 17 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://games.recf.org/pro/2.0
 - **RECF Launch · Crossfield**: 0 fichas, 0 con fechas futuras precisas. sólo el perfil; no se ha añadido el calendario de etapas. https://games.recf.org/launch-robotics/1.1
 - **International Scratch Creative Programming Olympiad**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://creativeprogramming.org/
-- **Brainiacs · Robotics**: 5 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.brainiacsolympiad.com/en/olympiads/robotics
+- **Brainiacs · Robotics**: 5 fichas, 3 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.brainiacsolympiad.com/en/olympiads/robotics
 - **STEMATHLON Greece 2027**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://portal.stem.edu.gr/en/contests/
-- **NASA Space Apps Challenge**: 601 fichas, 30 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.spaceappschallenge.org/2026/
-- **OICC · Olimpiada de Informática**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.oicc-oficial.org/inicio
+- **NASA Space Apps Challenge**: 601 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.spaceappschallenge.org/2026/
+- **OICC · Olimpiada de Informática**: 1 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.oicc-oficial.org/inicio
 - **PRONAFECYT · Costa Rica**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.mep.go.cr/noticias/calendario-escolar-2027-clases-1o-marzo-30-noviembre
 - **Eurobot Spain · Junior / Novel**: 3 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.eurobot.es/inscripcion-de-equipo/
 - **FIRST Tech Challenge France · BIOBUZZ**: 7 fichas, 7 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.ledefirobotique.fr/
@@ -308,18 +308,18 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **World Robot Contest Malaysia · IntelekEDU**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://intelek.edu.my/competitions/
 - **FIRST LEGO League UAE · BIOGLOW Founders 2026/27**: 11 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.flluae.org/
 - **AstanaTechCup · Kazakhstan 2027**: 7 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://astanatechcup.kz/ru
-- **HERO Challenge · Explorer / Pro**: 6 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://hero-challenge.org/events
+- **HERO Challenge · Explorer / Pro**: 6 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://hero-challenge.org/events
 - **FIRST LEGO League Colombia · BIOGLOW Founders**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://unno.uniminuto.edu/bioglow/
-- **Chaski Bots LAB · Ecuador**: 10 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://chaskibots.com/torneo-de-robotica-2026-el-chaco/
+- **Chaski Bots LAB · Ecuador**: 10 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://chaskibots.com/torneo-de-robotica-2026-el-chaco/
 - **STRIPE Jamaica · Ride-Rush**: 6 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.zedmakeylatechnologies.com/forum2026
-- **Classic Tetris World Championship**: 5 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://thectwc.com/events/
-- **Brainiacs · Coding & AI**: 10 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.brainiacsolympiad.com/en/olympiads/coding
-- **Global Robotics Challenge · GRC**: 13 fichas, 13 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.grc-championship.com/en
+- **Classic Tetris World Championship**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://thectwc.com/events/
+- **Brainiacs · Coding & AI**: 10 fichas, 6 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.brainiacsolympiad.com/en/olympiads/coding
+- **Global Robotics Challenge · GRC**: 13 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.grc-championship.com/en
 - **ENJOY AI Caribbean · Curaçao**: 7 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://enjoyaicaribbean.com/
 - **OECS Super Regional Robotics**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.steamtournament.com/public-registration?tournament=126b27b2-cf70-443b-b54e-1233b10aaa9d
-- **iCode784 · NTRC Saint Vincent and the Grenadines**: 7 fichas, 7 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.ntrc.vc/general/ntrcs-i-code784-competition/
+- **iCode784 · NTRC Saint Vincent and the Grenadines**: 7 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.ntrc.vc/general/ntrcs-i-code784-competition/
 - **CIPTA · Brunei and ASEAN Invention Awards**: 5 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://cipta.utb.edu.bn/
-- **APICTA · Asia Pacific ICT Alliance Awards**: 18 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.apicta.id/faq/
+- **APICTA · Asia Pacific ICT Alliance Awards**: 18 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.apicta.id/faq/
 - **APICTA Taiwan · Junior Student**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://app.apicta.tw/pdf/2026_APICTA_Awards_Guideline.pdf
 - **AIIA iAwards · Australia**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://aiia.com.au/iawards/competition/student-entries/
 - **P@SHA ICT Awards · Pakistan**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://applications.pashaictawards.com/
@@ -327,70 +327,70 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **Young Computer Scientist · FITIS Sri Lanka**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://ycs.lk/
 - **Robotics by Olamí ORT**: 17 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.olamiort.edu.mx/robotics-convocatoria
 - **Liga Tabasqueña de Robótica de Competencia**: 8 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://laliga.lati.mx/wp-content/uploads/2026/09/Convocatoria-LTRC-3T-1.pdf
-- **Kanturobot Reloaded · UNE**: 9 fichas, 9 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://progluis.github.io/KantuRobot2026/
-- **BelOAI**: 4 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://edu.gov.by/molodezhnaya-politika/glavnoe-upravlenie-vospitatelnoy-raboty-i-molodezhnoy-politiki/konkurs-beloai/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%20%D0%BF%D0%BE%20%D0%98%D0%98.docx
+- **Kanturobot Reloaded · UNE**: 9 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://progluis.github.io/KantuRobot2026/
+- **BelOAI**: 4 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://edu.gov.by/molodezhnaya-politika/glavnoe-upravlenie-vospitatelnoy-raboty-i-molodezhnoy-politiki/konkurs-beloai/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%20%D0%BF%D0%BE%20%D0%98%D0%98.docx
 - **Liga Abierta de Robótica de Minsk · temporada 2026–2027**: 22 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://roboturnir.by/
 - **Torneo Abierto de Robótica de Minsk · RoboFinist**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://edu4future.by/project/minskij-otkrytyj-roboturnir
-- **innovatiQ Digital Cup**: 21 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://innovatiq.education/digitalcup/2027/
-- **RoboThink DREAM Thailand**: 2 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robothinkdreamthailand.com/2027?lang=en
-- **Encode Creative Coding**: 4 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.encode-world.com/encode-online-creative-coding-competition-2026
-- **ICCADA International Scratch**: 5 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.iccada.com/scratch
-- **Main Team Coding Olympiad**: 10 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://main-team.org/documents/exam_schedule_2026_2027.pdf
+- **innovatiQ Digital Cup**: 21 fichas, 16 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://innovatiq.education/digitalcup/2027/
+- **RoboThink DREAM Thailand**: 2 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.robothinkdreamthailand.com/2027?lang=en
+- **Encode Creative Coding**: 4 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.encode-world.com/encode-online-creative-coding-competition-2026
+- **ICCADA International Scratch**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.iccada.com/scratch
+- **Main Team Coding Olympiad**: 10 fichas, 8 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://main-team.org/documents/exam_schedule_2026_2027.pdf
 - **STEM Birds Australian Coding**: 7 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.stembirds.com.au/stem-birds-australian-coding-competition
-- **Code Battle UAE**: 5 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://codebattle.tech/
+- **Code Battle UAE**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://codebattle.tech/
 - **Virtual Xplore League · Firefly IO**: 6 fichas, 6 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://xploreleague.com/virtual/
 - **FIRST LEGO League Morocco · BIOGLOW 2026/27**: 5 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.loop4st.org/fll
 - **UAS4STEM**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://amablog.modelaircraft.org/uas4stem/
-- **FIRST LEGO League · Honduras**: 3 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://firsthonduras.org/bioglow-2026
+- **FIRST LEGO League · Honduras**: 3 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://firsthonduras.org/bioglow-2026
 - **World Robot Olympiad · Honduras**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wrohonduras.org/wro-2026
-- **Robot Drone League · Urban Rescue 2026/27**: 10 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robotdroneleague.com/
+- **Robot Drone League · Urban Rescue 2026/27**: 10 fichas, 7 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.robotdroneleague.com/
 - **IYRC Colombia · Edubótica 2027**: 8 fichas, 6 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.edubotica.com.co/IYRC/iyrc-colombia-2027
-- **RECF Online Challenges · 2026/27**: 14 fichas, 14 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://recf.org/teams/competition/online-challenges/
+- **RECF Online Challenges · 2026/27**: 14 fichas, 8 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://recf.org/teams/competition/online-challenges/
 - **USSEO Human-in-the-Loop Robotics & AI**: 5 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://recf.org/online_challenge/usseo-human-in-the-loop-robotics-ai-challenge/
 - **VEXcode VR Autonomous Skills · Global STEM Challenge**: 4 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://kb.vex.com/hc/en-us/articles/53216784941716-Entering-the-VEXcode-VR-Autonomous-Skills-Global-STEM-Challenge
 - **Innokas · Robotics and Programming Tournament**: 8 fichas, 8 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.innokas.fi/en/turnaus-en/innokas-tournament-info/
 - **Zone01 Robotics / WRO Canada · 2027**: 23 fichas, 17 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.zone01.ca/index.php/en-ca/events/regionals-2027
-- **FIRST LEGO League Minnesota · BIOGLOW 2026/27**: 21 fichas, 21 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://hightechkids.org/fll-explore-overview/fll-explore-festival-schedule/festival-schedule-in-person-events/
-- **FIRST LEGO League East Texas · BIOGLOW 2026/27**: 11 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.kidsroboticfoundation.org/fll/schedule
+- **FIRST LEGO League Minnesota · BIOGLOW 2026/27**: 21 fichas, 9 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://hightechkids.org/fll-explore-overview/fll-explore-festival-schedule/festival-schedule-in-person-events/
+- **FIRST LEGO League East Texas · BIOGLOW 2026/27**: 11 fichas, 8 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.kidsroboticfoundation.org/fll/schedule
 - **FIRST LEGO League UK · IET BIOGLOW 2026/27**: 55 fichas, 40 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://education.theiet.org/first-lego-league-programmes/challenge/find-a-tournament-near-you
 - **FIRST LEGO League Ireland · Creative Hut BIOGLOW 2026/27**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://fll.ie/
 - **ENJOY AI Morocco · Robots Makers / Crafters / Titans**: 10 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://enjoyaimorocco.org/competition/
 - **Eurobot Junior Tunisia · ATR**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://atr.tn/eurobot.html
 - **ATAST Tunisia · Robotics and science routes**: 10 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://atast.org/
 - **DVLA Code Challenge · Wales**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://stem.dvla.gov.uk/dvla-code-challenge/
-- **NKCC România · Scratch Game-Script**: 4 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.nkcc.ikcc.info/
+- **NKCC România · Scratch Game-Script**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.nkcc.ikcc.info/
 - **LSC Challenge Singapore · Scratch and Python**: 5 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.lsc-challenge.org/lsc2026
-- **ITICBOT · Colombia**: 10 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://iticbot.com/robotica.html
-- **TEAM Alliance · Sphero Robotics Missions / Blueprint SRC**: 23 fichas, 11 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://teamalliance.org/events/
+- **ITICBOT · Colombia**: 10 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://iticbot.com/robotica.html
+- **TEAM Alliance · Sphero Robotics Missions / Blueprint SRC**: 23 fichas, 10 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://teamalliance.org/events/
 - **Colorado FIRST · LEGO League Explore**: 5 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://coloradofirst.org/programs/fll-explore/
 - **Wonder League Robotics Competition**: 10 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.makewonder.com/robotics-competition/
 - **Amco Robot Challenge**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://amcosummit.com/es/
 - **Amco Liga DesafIA**: 0 fichas, 0 con fechas futuras precisas. programa de formación / asistencia; no hay etapas de concurso. https://amcosummit.com/es/
 - **Junior Robot Competition · Kumamoto**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.npo-hitoproject.or.jp/roborobo/junior-robot-competition-winter/
-- **Liga Nacional de Robótica · Brasil**: 3 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.lnrobotica.com.br/
-- **FIRA Brasil · Kids**: 2 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firabrasil.com/fira-kids
+- **Liga Nacional de Robótica · Brasil**: 3 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.lnrobotica.com.br/
+- **FIRA Brasil · Kids**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firabrasil.com/fira-kids
 - **RoboCup Canada Open · RoboCupJunior / Primary**: 11 fichas, 11 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robocup.org/events/91
 - **OlimPIA Panamá · Olimpiada Panameña de Inteligencia Artificial**: 3 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://olimpanama-ia.org/
-- **IAC National Science Bee**: 147 fichas, 114 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.iacompetitions.com/emssciencebee/
-- **IAC National Mathematics Bee**: 18 fichas, 17 con fechas futuras concretas. Hay perfil y fichas; cobertura local parcial. https://www.iacompetitions.com/math/
-- **VEX IQ Thailand · Level Up**: 6 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4458.html
-- **STOGO Fest**: 14 fichas, 4 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://stogofest.com/guidelines.html
+- **IAC National Science Bee**: 147 fichas, 89 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.iacompetitions.com/emssciencebee/
+- **IAC National Mathematics Bee**: 18 fichas, 13 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.iacompetitions.com/math/
+- **VEX IQ Thailand · Level Up**: 6 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4458.html
+- **STOGO Fest**: 14 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://stogofest.com/guidelines.html
 - **International Spirit of Math® Contest**: 48 fichas, 2 con fechas futuras exactas. Hay perfil y fichas, con cobertura local parcial. https://www.spiritofmathcontest.com/
 - **International IDN IT FEST**: 9 fichas, 7 con fechas futuras exactas. Hay perfil y fichas, con cobertura local parcial. https://itfest.idn.sch.id/
-- **Shaastra Junior Make-a-Thon**: 4 fichas, 3 con fechas futuras exactas. Hay perfil y fichas, con cobertura local parcial. https://jmt.shaastra.org/
-- **Astra Challenge**: 5 fichas, 5 con fechas futuras exactas. Hay perfil y fichas, con cobertura local parcial. https://www.astranautas.com/astra-challenge-2026.php
-- **Latvijas Robotikas čempionāts**: 21 fichas, 17 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://robotuskola.lv/competitions/lrc/2026-2027/
-- **Robotex Eesti**: 12 fichas, 12 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://robotex.ee/
+- **Shaastra Junior Make-a-Thon**: 4 fichas, 1 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://jmt.shaastra.org/
+- **Astra Challenge**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.astranautas.com/astra-challenge-2026.php
+- **Latvijas Robotikas čempionāts**: 21 fichas, 6 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://robotuskola.lv/competitions/lrc/2026-2027/
+- **Robotex Eesti**: 12 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://robotex.ee/
 - **TalTech x TTK Folkrace**: 4 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://folkrace.ee/
-- **FEMIC Júnior**: 2 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://femic.com.br/regras-de-participacao-virtual/
+- **FEMIC Júnior**: 2 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://femic.com.br/regras-de-participacao-virtual/
 - **Learning Sectors · Formula 1 / British Council**: 1 ficha, 0 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.britishcouncil.org/school-resources/learningsectors/aboutlearningsectors
 - **Tecnikids · EXPO STEAM**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.tecnikidscr.com/expo-steam-2026
 - **Hackathon Nicaragua**: 1 ficha, 0 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.hackathonicaragua.com.ni/
 - **JovenTech Nicaragua**: 1 ficha, 0 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://www.mined.gob.ni/mined-realiza-etapa-nacional-del-festival-de-innovacion-tecnologica-joventech/
 - **Tournoi National de Robotique de Nîmes**: 1 ficha, 1 con fechas futuras exactas. Hay perfil y ficha, con cobertura local parcial. https://robot-sumo.fr/
-- **International Artificial Intelligence Team Contest**: 5 fichas, 4 con fechas futuras exactas. Hay perfil y fichas. La cobertura local es parcial. https://iaitc-official.org/
-- **RoboThink DREAM**: 3 fichas, 3 con fechas futuras. Incluye perfil y fichas. Cobertura local parcial. https://dreamchallenge.io/
-- **National Robotics Championship Bangladesh**: 13 fichas, 13 con fechas futuras confirmadas. Incluye perfil y fichas. Cobertura local parcial. https://www.nationalroboticschampionship.org/rulebooks/general-rules.md
+- **International Artificial Intelligence Team Contest**: 5 fichas, 2 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://iaitc-official.org/
+- **RoboThink DREAM**: 3 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://dreamchallenge.io/
+- **National Robotics Championship Bangladesh**: 13 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.nationalroboticschampionship.org/rulebooks/general-rules.md
 - **Junior Labs National Innovation Cup**: 4 fichas, 0 con fechas futuras confirmadas. Incluye perfil y fichas. Cobertura local parcial. https://juniorlabs.in/innovation-cup
 - **Uganda National STEM & Robotics Championship**: 4 fichas, 0 con fechas futuras confirmadas. Incluye perfil y fichas. Cobertura local parcial. https://asist.ac.ug/events/national-championship-2026
 - **Mubarmij Al Emarat**: 5 fichas, 0 con fechas futuras exactas. Incluye perfil y fichas. Cobertura local parcial. https://www.mubarmijalemarat.com/
@@ -398,11 +398,11 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **CRD Robotics & Innovation Championship**: 13 fichas, 0 con fechas futuras exactas. Hay un perfil y fichas. La cobertura local es parcial. https://crdthailand.com/en
 - **Taiwan Exhibition for Young Inventors · TEYI**: 1 ficha, 0 con fechas futuras precisas. Hay perfil y ficha. La cobertura local es parcial. https://www.teyi.org/Client/_InformationPopup/757dd4c116974abda50a23aed10b6ab8
 - **National Robotics Challenge · NRC**: 13 fichas, 1 con fechas futuras precisas. Hay perfil y fichas. La cobertura local es parcial. https://www.thenrc.org/contest-manual
-- **XPERTSTEM**: 7 fichas, 6 con fechas futuras exactas. Hay perfil y fichas con cobertura local parcial. https://xpertstem.org/
+- **XPERTSTEM**: 7 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://xpertstem.org/
 - **The Tech Challenge - Programa de ingeniería y showcase**: 0 tarjetas, 0 con fechas exactas futuras. https://www.thetech.org/education/tech-challenge/tech-challenge-2027/
 - **Robofest LATAM · México · disciplinas locales**: 11 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.robofestmexico.org/_files/ugd/f2d401_2e803ec9fb70468bbb51b1fff166a77c.pdf
 - **BajaBot · Tijuana · demostración menor y Mini Sumo**: 1 tarjeta, 0 con fechas exactas futuras. https://www.bajabot.com/downloads/2026/convocatoria_05.pdf
-- **FIRST LEGO League · Scandinavia**: 55 fichas, 3 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://hjernekraft.org/no
+- **FIRST LEGO League · Scandinavia**: 55 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://hjernekraft.org/no
 - **FIRST LEGO League · Hungary · local 2026/27**: 18 fichas, 18 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstlegoleague.hu/bioglow/
 - **FIRST LEGO League · Czechia · local 2026/27**: 9 fichas, 7 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.fllchallenge.cz/tema-rocniku-a-harmonogram-2026-27
 - **FIRST LEGO League · Poland · local 2026/27**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://fll.edu.pl/en/sezon-bioglow
@@ -426,25 +426,25 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **Robokup Croatia · school engineering**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.hztk.hr/robokup-2027.aspx
 - **TEKNOFEST · school projects and Robolig**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.teknofest.org/tr/yarismalar/insanlik-yararina-teknolojiler-yarismasi-ilkokul-seviyesi/
 - **International MEB Robot Competition**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://robot.meb.gov.tr/
-- **WRO · Puerto Rico / Jamaica / USVI**: 5 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wro.pr/
+- **WRO · Puerto Rico / Jamaica / USVI**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://wro.pr/
 - **BETA Hack · Bahamas**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wearebeta.co/beta-hack/
 - **FIRST LEGO League · Belize**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.bhsbes.edu.bz/robotics
-- **Moonhack · Code Club Australia**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://moonhack.com/
+- **Moonhack · Code Club Australia**: 1 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://moonhack.com/
 - **YAI Singapore · Youth AI Hackathon**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://yai.sg/
 - **Youth AI Coding · English / Chinese groups**: 6 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.wikkotech.com/airace/
-- **CodeFest · AI Games / Web**: 3 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.codefest.sg/
+- **CodeFest · AI Games / Web**: 3 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.codefest.sg/
 - **WHRO Great Computer Challenge**: 2 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://education.whro.org/great-computer-challenge
 - **DVLA Code Challenge**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://stem.dvla.gov.uk/dvla-code-challenge/
 - **Junior Coderz · Code Quest**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://juniorcoderz.com/competition/
 - **UAE InnovAIte · national high school**: 1 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.uae-innovaite.com/
 - **IKCC · own-code Scratch international**: 2 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.ikcc.info/
-- **FIRST Australia · Explore**: 8 fichas, 5 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstaustralia.org/first-lego-league-explore
-- **FIRST Australia · Challenge**: 33 fichas, 26 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstaustralia.org/first-lego-league-challenge
-- **FIRST Australia · Future Edition**: 4 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstaustralia.org/first-lego-league-future-edition
-- **FIRST Australia · Tech Challenge**: 12 fichas, 10 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstaustralia.org/first-tech-challenge
-- **FIRST New Zealand · Challenge**: 5 fichas, 2 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstnz.org/challenge
+- **FIRST Australia · Explore**: 8 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstaustralia.org/first-lego-league-explore
+- **FIRST Australia · Challenge**: 33 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstaustralia.org/first-lego-league-challenge
+- **FIRST Australia · Future Edition**: 4 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstaustralia.org/first-lego-league-future-edition
+- **FIRST Australia · Tech Challenge**: 12 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstaustralia.org/first-tech-challenge
+- **FIRST New Zealand · Challenge**: 5 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.firstnz.org/challenge
 - **RoboCupJunior New Zealand · MOI**: 8 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://ministryofinspiration.org/robocup-jr-categories/
-- **NZ AquaBots · regional to national**: 3 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://ministryofinspiration.org/nz-aquabots-nationals/
+- **NZ AquaBots · regional to national**: 3 fichas, 0 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://ministryofinspiration.org/nz-aquabots-nationals/
 - **TechFest Australia · provisional watch**: 9 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://techfestaustralia.com.au/
 - **FIRST Australia · Asia Pacific Open**: 1 fichas, 1 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.firstaustralia.org/first-lego-league-apoc
 - **WRO Kuwait**: 4 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://wro-kuwait.org/
@@ -465,7 +465,7 @@ VEX: 821 de 5584 fichas de competiciones (14.7%). La cobertura está desequilibr
 - **WRO · Zimbabwe / Girls in STEM Trust**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://girlsinstemtrust.org/
 - **WRO · Mozambique / Osuwela**: 2 fichas, 0 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://drive.google.com/uc?export=download&id=12B27_qlYAcDiwe6UqNV1c7mqe34tl0Xi
 - **FIRST LEGO League · Algeria / Robot Éducatif Algérie**: 0 fichas, 0 con fechas futuras precisas. sólo el perfil; no se ha añadido el calendario de etapas. https://www.firstinspires.org/hubfs/web/about/report/annual_report_2025.pdf
-- **SESI Brasil · FIRST CANOPY / STEM Racing 2026/27**: 28 fichas, 27 con fechas futuras precisas. tiene un perfil y tarjetas; el alcance local es parcial. https://www.sesi.portaldaindustria.com.br/para-voce/robotica
+- **SESI Brasil · FIRST CANOPY / STEM Racing 2026/27**: 28 fichas, 5 con fechas futuras exactas. Hay perfil y fichas. Cobertura local parcial. https://www.sesi.portaldaindustria.com.br/para-voce/robotica
 
 ## Grandes exposiciones: tarjetas de identidad
 

@@ -107,63 +107,63 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 
 ## Профили лиг и программ
 
-- **WRO**: 119 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro-association.org/competition/categories/
-- **FIRST**: 312 карточек, 170 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstinspires.org/programs/fll/
-- **VEX Robotics**: 821 карточек, 688 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.vexrobotics.com/official-path
-- **RoboCupJunior**: 7 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://junior.robocup.org/
-- **MakeX**: 19 карточек, 11 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.makex.cc/en/2026-makex
-- **RECF Robotics**: 624 карточек, 494 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/recf-robotics-competition/
-- **RECF Aerial Drone**: 204 карточек, 158 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/competition/aerial-drone-competition/
+- **WRO**: 119 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro-association.org/competition/categories/
+- **FIRST**: 312 карточек, 126 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstinspires.org/programs/fll/
+- **VEX Robotics**: 821 карточек, 412 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.vexrobotics.com/official-path
+- **RoboCupJunior**: 7 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://junior.robocup.org/
+- **MakeX**: 19 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.makex.cc/en/2026-makex
+- **RECF Robotics**: 624 карточек, 321 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/recf-robotics-competition/
+- **RECF Aerial Drone**: 204 карточек, 106 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/competition/aerial-drone-competition/
 - **WER**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.wermexico.com/competencia
-- **RoboMatrix / Infomatrix**: 59 карточек, 26 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robomatrix.org/
-- **RoboRAVE**: 20 карточек, 18 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.roboraveinternational.org/eventos
-- **Robofest · LTU**: 27 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robofest.net/index.php/current-competitions/main-page
+- **RoboMatrix / Infomatrix**: 59 карточек, 18 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robomatrix.org/
+- **RoboRAVE**: 20 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.roboraveinternational.org/eventos
+- **Robofest · LTU**: 27 карточек, 12 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robofest.net/index.php/current-competitions/main-page
 - **Robotex International**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotex.international/lego-sumo
 - **RobotChallenge**: 17 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robotchallenge.org.cn/competition-RobotSumo.html
-- **ENJOY AI**: 6 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.enjoyaiglobal.org/
-- **Junior Botball Challenge**: 4 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.kipr.org/junior-botball-challenge
+- **ENJOY AI**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.enjoyaiglobal.org/
+- **Junior Botball Challenge**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.kipr.org/junior-botball-challenge
 - **International Robot Olympiad**: 11 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iroc.org/home?l=ko&s=10280
 - **IYRC**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.myrobotacademy.ai/iyrcasean2026
 - **International Robot Challenge · Egypt**: 8 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://international-robotchallenge.org/competition/robo-boom
-- **TechnoXian**: 5 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.technoxian.com/events
+- **TechnoXian**: 5 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.technoxian.com/events
 - **Robofest · Azerbaijan**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robofestinternational.org/sumo-strike-junior-6-10-yas/
-- **WAICY**: 6 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.waicy.org/waicy-2026/
+- **WAICY**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.waicy.org/waicy-2026/
 - **Codeavour**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://codeavour.org/
 - **Coolest Projects**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://online.coolestprojects.org/help
-- **Bebras**: 52 карточек, 48 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.bebras.org/countries
+- **Bebras**: 52 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.bebras.org/countries
 - **ACSL**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.acsl.org/get-started/divisions
 - **Torneo Mexicano de Robótica**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://femexrobotica.org/tmr2026/index.php/participantes/inscripciones
-- **TJR Mini / RoboLeague**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.torneiojrobotica.org/TJR-MINI/
-- **ITR · международная серия TJR / RoboLeague**: 7 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://internationaltournamentofrobots.org/contribution/
+- **TJR Mini / RoboLeague**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.torneiojrobotica.org/TJR-MINI/
+- **ITR · международная серия TJR / RoboLeague**: 7 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://internationaltournamentofrobots.org/contribution/
 - **TecPro Challenge · LATAM / Virtual**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://tdrobotica.co/tecpro-challenge-2026-2027
 - **Ceibal · Uruguay**: 12 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ceibal.edu.uy/institucional/articulos/tematica-olimpiada-de-robotica-programacion-y-videojuegos-edicion13/
 - **RoboJam**: 22 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robojam.live/
-- **RoboLiga · Argentina**: 11 карточек, 11 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://roboliga.edu.ar/edicion-2026/default.asp
+- **RoboLiga · Argentina**: 11 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://roboliga.edu.ar/edicion-2026/default.asp
 - **STEMLab Sumo League**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://stemlab.co.za/sumo-robotics-league/
-- **FCTI · Costa Rica**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.mep.go.cr/sites/default/files/2026-04/ManualFCTI2026.pdf
+- **FCTI · Costa Rica**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.mep.go.cr/sites/default/files/2026-04/ManualFCTI2026.pdf
 - **LUVÁ · Costa Rica**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.torneoluva.com
 - **Play! Pokémon**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://championships.pokemon.com/en-us/about/2027-season-changes/
 - **Botball**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.kipr.org/botball
 - **RoboMaster · University**: 0 карточек, 0 с будущими точными датами. Только профиль; календарь этапов не добавлен. https://www.robomaster.com/en-US/robo/rm
-- **IOAI · Олимпиада по ИИ**: 28 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ioai-official.org/editions/singapore-2027/
+- **IOAI · Олимпиада по ИИ**: 28 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ioai-official.org/editions/singapore-2027/
 - **IOI · Олимпиада по информатике**: 0 карточек, 0 с будущими точными датами. Только профиль; календарь этапов не добавлен. https://ioinformatics.org/files/regulations24-web.pdf
 - **Regeneron ISEF**: 0 карточек, 0 с будущими точными датами. Только профиль; календарь этапов не добавлен. https://www.societyforscience.org/isef/international-rules/rules-for-all-projects/
 - **FIRST Global Challenge**: 16 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://first.global/fgc/
 - **FIRA RoboWorld Cup / Youth**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firaworldcup.org/news/fira-roboworld-cup-and-summit-2026-call-for-paper/
 - **Universal Robotics Challenge (URC)**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.urc21.org/en/overview.php
-- **World Robot Contest (CIE)**: 109 карточек, 88 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.worldrobotconference.com/contest/regulations/2632.html
+- **World Robot Contest (CIE)**: 109 карточек, 25 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.worldrobotconference.com/contest/regulations/2632.html
 - **IAIO · International Artificial Intelligence Olympiad**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iaio-official.org/
-- **SeaPerch / RoboNation**: 4 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://seaperch.org/programs/2027-challenge/
+- **SeaPerch / RoboNation**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://seaperch.org/programs/2027-challenge/
 - **MATE ROV Competition**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://materovcompetition.org/scout
 - **ICYS · Young Scientists**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://icysconference.com/
 - **PARC · Pan-African Robotics Competition**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.parcrobotics.org/
 - **ABU Robocon**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.abu.org.my/news/hong-kong-hosts-abu-robocon-2026-as-young-innovators-take-on-kung-fu-quest/
-- **ROBO-ONE / Light / auto / Beginners**: 7 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robo-one.com/en/
+- **ROBO-ONE / Light / auto / Beginners**: 7 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robo-one.com/en/
 - **RoboCup Major · Soccer / Rescue / @Home / Industrial**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robocup.org/
 - **MARC Taiwan**: 4 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.era.org.tw/main/wp-content/uploads/2026/09/2026-2027-FIRST%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%A4%A7%E8%B3%BD-%E5%8F%B0%E7%81%A3%E9%81%B8%E6%8B%94%E8%B3%BD_%E7%B0%A1%E7%AB%A0-1.pdf
 - **TIRT Taiwan**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.tirtpointsrace.org/Registration/Event/ca28e72a-26a0-49fc-8bc6-8e26fac27c68
-- **OBR / CBR / LARC · Brazil**: 16 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotica.robocup.org.br/
-- **Liga Robótica Chile**: 12 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.torneorobotica.cl/
+- **OBR / CBR / LARC · Brazil**: 16 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotica.robocup.org.br/
+- **Liga Robótica Chile**: 12 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.torneorobotica.cl/
 - **Technovation Girls**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://technovationchallenge.org/
 - **Rcube Robotics League**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.technoxian.com/rcube-robotic-league
 - **BAFTA Young Game Designers**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.bafta.org/programmes/young-game-designer/
@@ -171,30 +171,30 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **Global Robotics Games · GRG**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.globalroboticsgames.com/
 - **Liga Nacional de Robótica · Argentina**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://lnr-argentina.com.ar/
 - **Olimpíada Brasileira de Robótica · OBR**: 7 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://obr.robocup.org.br/wp-content/uploads/2026/03/OBR2026_MP_Manual-de-Inscricao.pdf%20
-- **Competição Brasileira de Robótica · CBR Petrobras**: 4 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://cbr.robocup.org.br/index.php/categorias/
-- **Mostra Nacional de Robótica · MNR**: 4 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://mnr.robocup.org.br/cronograma/
+- **Competição Brasileira de Robótica · CBR Petrobras**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://cbr.robocup.org.br/index.php/categorias/
+- **Mostra Nacional de Robótica · MNR**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://mnr.robocup.org.br/cronograma/
 - **Liga Nacional de Robótica · Paraguay / VEX**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-5257.html
-- **Global Appathon · MIT App Inventor**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://globalappathon.org/
+- **Global Appathon · MIT App Inventor**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://globalappathon.org/
 - **Games for Change · Student Challenge**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://learn.gamesforchange.org/student-challenge
 - **Astro Pi · космический учебный проект**: 0 карточек, 0 с будущими точными датами. Учебная / посещаемая программа; конкурсных этапов нет. https://astro-pi.org/mission-zero/eligibility
-- **Avishkaar League · IRC / Makeathon / CodeQuest / Soccer**: 13 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://community.avishkaar.cc/avishkaar-league-2026
+- **Avishkaar League · IRC / Makeathon / CodeQuest / Soccer**: 13 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://community.avishkaar.cc/avishkaar-league-2026
 - **Robotek Grand Tournament · Казахстан / Тайвань**: 16 карточек, 15 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://rgt.robotek.kz/
 - **RoboLand · Казахстан**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.gov.kz/memleket/entities/edu-osakarovka/press/news/details/1141030?lang=kk
 - **КазРоботикс · KazRoboSport / Project / RoboBalapan**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://t.me/s/kazrobotics2020
 - **Almaty TechCup · robotics / AI / hackathons**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.gov.kz/memleket/entities/almaty/press/news/details/1250916?lang=ru
 - **RoboBoat · RoboNation**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://roboboat.org/programs/2027/
 - **RoboSub · RoboNation**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robosub.org/programs/2027/
-- **RobotX / Virtual RobotX · RoboNation**: 4 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotx.org/programs/2026/
+- **RobotX / Virtual RobotX · RoboNation**: 4 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotx.org/programs/2026/
 - **SUAS · Student Unmanned Aerial Systems**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://suas-competition.org/competitions
 - **IGVC · Intelligent Ground Vehicle Competition**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robonation.org/2027-season-launch/
 - **IARC · International Aerial Robotics Competition**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robonation.org/2027-season-launch/
 - **Barbados Robotics Innovation Challenge**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://caribbeanscience.org/bric/
-- **Caribbean STEM Olympiads**: 7 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://caribbeanscience.org/cso/
+- **Caribbean STEM Olympiads**: 7 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://caribbeanscience.org/cso/
 - **CoderZ League · виртуальная робототехника**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://competition.gocoderz.com/fall-league/
 - **CodeAI / Hour of AI · учебная подготовка**: 0 карточек, 0 с будущими точными датами. Учебная / посещаемая программа; конкурсных этапов нет. https://code.org/es/curriculum/computer-science-fundamentals
 - **Australian STEM Video Game Challenge**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.stemgames.org.au/
 - **RoboCupJunior Australia · Primary / Australian Open**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robocupjunior.org.au/challenge-regions/nat/
-- **WRO Switzerland · Starter / Elementary**: 5 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro.swiss/en/information-on/categories-and-age-groups/
+- **WRO Switzerland · Starter / Elementary**: 5 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro.swiss/en/information-on/categories-and-age-groups/
 - **WRO Spain · RoboBasic с 6 лет / Elementary**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.wroboto.es/competicion/
 - **FIRST LEGO League · Switzerland / Spain / France**: 12 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstlegoleague.soy/inscripciones-bioglow/
 - **Coupe de France de Robotique Junior / Eurobot Junior**: 7 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.coupederobotique.fr/participer-a-la-coupe-junior/
@@ -207,15 +207,15 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **FIRST LEGO League DACH · Германия**: 5 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.first-lego-league.org/en/divisions/explore
 - **RoboCupJunior Germany · младшие Entry и финал**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robocup.de/events/junior-finale-2027
 - **WRO Netherlands · Elementary**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro-nederland.nl/Seizoen
-- **FIRST LEGO League Netherlands · сезон 2026/27**: 23 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstlegoleague.nl/seizoen_2026_2027/
-- **FIRST LEGO League Belgium / BeLux**: 10 карточек, 9 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.voka.be/first-lego-league-be/timing
-- **FIRST LEGO League Switzerland · четыре младших маршрута 2026/27**: 16 карточек, 12 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.first-lego-league.org/en/faq
+- **FIRST LEGO League Netherlands · сезон 2026/27**: 23 карточек, 20 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstlegoleague.nl/seizoen_2026_2027/
+- **FIRST LEGO League Belgium / BeLux**: 10 карточек, 8 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.voka.be/first-lego-league-be/timing
+- **FIRST LEGO League Switzerland · четыре младших маршрута 2026/27**: 16 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.first-lego-league.org/en/faq
 - **FIRST LEGO League Italia · Founders / Future**: 43 карточек, 39 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstlegoleague.it/p/edizioni
 - **WRO Italia · Kids / Elementary / Starter**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.worldrobotolympiad.it/fasce-eta/
 - **RoboCupJunior Academy Italia · OnStage ступени**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robocupjra.it/
 - **FNR / RoboCup Portugal Open · Junior 2027**: 9 карточек, 9 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.festivalnacionalrobotica.pt/
 - **RoboParty · семейная инженерная команда**: 0 карточек, 0 с будущими точными датами. Учебная / посещаемая программа; конкурсных этапов нет. https://www.roboparty.org/RPGuimaraes/pdfs/Regulamento.pdf
-- **Malaysia NRC / NROC · разные младшие правила**: 4 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://nroc.sasbadi.com/competition
+- **Malaysia NRC / NROC · разные младшие правила**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://nroc.sasbadi.com/competition
 - **IYRC ASEAN Malaysia · Foundation / Primary / Creative**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.myrobotacademy.ai/iyrcasean2026
 - **WRO Indonesia · regional Entry → National**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wroindonesia.org/kategori_00.html
 - **IYRF / IYRC Indonesia · robots, AI animation, games**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iyra-indonesia.id/iyrc-indonesia-2026/
@@ -224,10 +224,10 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **LEGO League · самостоятельная ветка с 2027/28**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.education.lego.com/en-us/lego-league/program-update/
 - **FIRST K–8 · отдельная будущая программа**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstinspires.org/programs/k-8
 - **VEX Switzerland · младшая EN / DE подготовка**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.techlabs.ch/vex-events-products
-- **Bebras / Castor · три страны, разные классы и языки**: 5 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.informatik-biber.ch/was-ist-der-informatik-biber/
+- **Bebras / Castor · три страны, разные классы и языки**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.informatik-biber.ch/was-ist-der-informatik-biber/
 - **RoboCampeones · региональный школьный путь**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://sites.google.com/view/robocampeonesfuenlabrada/
-- **RobOlympics OST · старшая школьная ступень**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robolympics.ch/
-- **WRO Kenya · Elementary / Rookie RoboStarter**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wrokenya.stemimpactcenterkenya.org/register
+- **RobOlympics OST · старшая школьная ступень**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robolympics.ch/
+- **WRO Kenya · Elementary / Rookie RoboStarter**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wrokenya.stemimpactcenterkenya.org/register
 - **WRO Nigeria / Arc-Lights · основные категории и RoboStarter**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://arclightsfoundationng.com/wro/categories
 - **RobotChallenge Nigeria / RC.CODE**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robotchallenge.ng/nationalcahllengeregistration/
 - **ENJOY AI African Open Ghana**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://makersplacegh.com/enjoyai-2026/
@@ -244,20 +244,20 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **FIRST LEGO League México · четыре маршрута BIOGLOW 2026/27**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstlegoleagues.mx/preguntas-frecuentes/
 - **LATI / LTRC Tabasco · Junior и региональный RoboMatrix**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://laliga.lati.mx/convocatoria/
 - **WRO México · Kinder / Primaria Baja / Elementary**: 24 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wromexico.org/categorias/
-- **FIRST Japan · Explore / Challenge / Future 2026–27**: 11 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstjapan.jp/events/fll-explore-2026-2027/
-- **VEX IQ Japan · domestic qualification route**: 6 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4838.html
-- **China · junior VEX / FIRST through school or academy**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ycyw-edu.com/en/2026-ycyw-summer-programme-primary-programme
+- **FIRST Japan · Explore / Challenge / Future 2026–27**: 11 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstjapan.jp/events/fll-explore-2026-2027/
+- **VEX IQ Japan · domestic qualification route**: 6 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4838.html
+- **China · junior VEX / FIRST through school or academy**: 3 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ycyw-edu.com/en/2026-ycyw-summer-programme-primary-programme
 - **World Robot League / IREA · KoreaOpen**: 14 карточек, 12 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://worldrobotleague.net/
 - **RoboLiga Virtual**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://virtual.roboliga.ar/
-- **Infomatrix · SOLACYT · proyectos**: 40 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/1x9HlwJ4FOtPf9cu_bJsSwAPXUdW9jp27/view
-- **Robomatrix · Junior / Master**: 17 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/10BTty6JLpHxooXhXKXwx7OQOeY6KulVI/view
+- **Infomatrix · SOLACYT · proyectos**: 40 карточек, 18 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/1x9HlwJ4FOtPf9cu_bJsSwAPXUdW9jp27/view
+- **Robomatrix · Junior / Master**: 17 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/10BTty6JLpHxooXhXKXwx7OQOeY6KulVI/view
 - **FIRST LEGO League Costa Rica · BIOGLOW Founders**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://fundacionsteam.org/cmsevents/festival-nacional-de-robotica/
 - **FIRE · новая институциональная сеть**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://federacionfire.org/
 - **RoboCupJunior Américas · Primary / SuperRegional**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robocupamericas.org/es/
 - **Eduvisión Robotics Challenge Panamá**: 7 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.eduvisionpnm.com/challenge/
-- **FIRST Central Asia · Kazakhstan / Kyrgyzstan / Uzbekistan**: 111 карточек, 94 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstrobotics.kz/
+- **FIRST Central Asia · Kazakhstan / Kyrgyzstan / Uzbekistan**: 111 карточек, 28 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firstrobotics.kz/
 - **Zambia JETS · Digital, Robotics & Intelligent Systems**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.dnsc.gov.zm/jets26/index.php?year=2026
-- **RoboCupJunior Japan · World / Challenge Class**: 16 карточек, 16 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/uc?export=download&id=1ZB16rlv9flh-L2RZobxL1oL_uDYUnBaW
+- **RoboCupJunior Japan · World / Challenge Class**: 16 карточек, 14 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/uc?export=download&id=1ZB16rlv9flh-L2RZobxL1oL_uDYUnBaW
 - **Código TBox · LATAM school STEAM**: 8 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.tboxplanet.com/web/codigo26/page1.html
 - **WRO El Salvador · RoboStarter / Elementary**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.wroelsalvador.org/temporada-2026/categor%C3%ADas/robo-starter
 - **World Techlympics · Cambodia national route**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://worldtechlympics.org/kh
@@ -274,8 +274,8 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **FIRST LEGO League · Sierra Leone**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://docs.google.com/forms/d/e/1FAIpQLSc1YOlpivTDVNi7sCj6L0RBb5dTNfUWkcyukl56KyRvANFhog/viewform?usp=header
 - **Robotics for Good · Lesotho / STEAMLes**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://steamles.org/2024/04/14/ai-for-good-challenge-2024-lesotho/
 - **FTC · eSwatini Qualifier / South Africa region**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ftc-events.firstinspires.org/2026/ZAESQ
-- **Robo Blasters · Lebotics / PrepaTec Cuernavaca**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/1GmLvL1QYylVly3P2_rvBXW1Ofmi-nyUL/preview
-- **ITU · Robotics for Good Youth Challenge**: 55 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://s41721.pcdn.co/wp-content/uploads/2022/06/ENG-V11-Youth-Challenge-Rulebook-2026-2027-Health-Emergencies.pdf
+- **Robo Blasters · Lebotics / PrepaTec Cuernavaca**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/file/d/1GmLvL1QYylVly3P2_rvBXW1Ofmi-nyUL/preview
+- **ITU · Robotics for Good Youth Challenge**: 55 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://s41721.pcdn.co/wp-content/uploads/2022/06/ENG-V11-Youth-Challenge-Rulebook-2026-2027-Health-Emergencies.pdf
 - **WRO Myanmar · national route**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.wro-mm.com/
 - **WRO Haiti · Pennies / STEM Alliance**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro-association.org/about-wro/association/member-countries/
 - **Robotics for Good Haiti · operator claim**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.haitistemalliance.com/national-organizer
@@ -291,15 +291,15 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **WRO Panamá · сезон 2027 и национальный маршрут**: 23 карточек, 13 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wropanama.com/temporada
 - **WRO Guatemala · STEAM Group / UVG**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://noticias.uvg.edu.gt/uvg-steam-group-final-nacional-robotica-wro-2026/
 - **WRO Colombia · Fundación Conecta +**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wrocolombia.org/
-- **RECF Achieve · Pinnacle**: 356 карточек, 281 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/recf-robotics-competition/
-- **RECF Inspire · Pinnacle**: 9 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://games.recf.org/inspire/2.0
-- **RECF ADC Pro · Off Grid**: 28 карточек, 22 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://games.recf.org/pro/2.0
+- **RECF Achieve · Pinnacle**: 356 карточек, 179 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/recf-robotics-competition/
+- **RECF Inspire · Pinnacle**: 9 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://games.recf.org/inspire/2.0
+- **RECF ADC Pro · Off Grid**: 28 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://games.recf.org/pro/2.0
 - **RECF Launch · Crossfield**: 0 карточек, 0 с будущими точными датами. Только профиль; календарь этапов не добавлен. https://games.recf.org/launch-robotics/1.1
 - **International Scratch Creative Programming Olympiad**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://creativeprogramming.org/
-- **Brainiacs · Robotics**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.brainiacsolympiad.com/en/olympiads/robotics
+- **Brainiacs · Robotics**: 5 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.brainiacsolympiad.com/en/olympiads/robotics
 - **STEMATHLON Greece 2027**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://portal.stem.edu.gr/en/contests/
-- **NASA Space Apps Challenge**: 601 карточек, 30 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.spaceappschallenge.org/2026/
-- **OICC · Olimpiada de Informática**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.oicc-oficial.org/inicio
+- **NASA Space Apps Challenge**: 601 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.spaceappschallenge.org/2026/
+- **OICC · Olimpiada de Informática**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.oicc-oficial.org/inicio
 - **PRONAFECYT · Costa Rica**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.mep.go.cr/noticias/calendario-escolar-2027-clases-1o-marzo-30-noviembre
 - **Eurobot Spain · Junior / Novel**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.eurobot.es/inscripcion-de-equipo/
 - **FIRST Tech Challenge France · BIOBUZZ**: 7 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ledefirobotique.fr/
@@ -308,18 +308,18 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **World Robot Contest Malaysia · IntelekEDU**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://intelek.edu.my/competitions/
 - **FIRST LEGO League UAE · BIOGLOW Founders 2026/27**: 11 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.flluae.org/
 - **AstanaTechCup · Kazakhstan 2027**: 7 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://astanatechcup.kz/ru
-- **HERO Challenge · Explorer / Pro**: 6 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hero-challenge.org/events
+- **HERO Challenge · Explorer / Pro**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hero-challenge.org/events
 - **FIRST LEGO League Colombia · BIOGLOW Founders**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://unno.uniminuto.edu/bioglow/
-- **Chaski Bots LAB · Ecuador**: 10 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://chaskibots.com/torneo-de-robotica-2026-el-chaco/
+- **Chaski Bots LAB · Ecuador**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://chaskibots.com/torneo-de-robotica-2026-el-chaco/
 - **STRIPE Jamaica · Ride-Rush**: 6 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.zedmakeylatechnologies.com/forum2026
-- **Classic Tetris World Championship**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://thectwc.com/events/
-- **Brainiacs · Coding & AI**: 10 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.brainiacsolympiad.com/en/olympiads/coding
-- **Global Robotics Challenge · GRC**: 13 карточек, 13 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.grc-championship.com/en
+- **Classic Tetris World Championship**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://thectwc.com/events/
+- **Brainiacs · Coding & AI**: 10 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.brainiacsolympiad.com/en/olympiads/coding
+- **Global Robotics Challenge · GRC**: 13 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.grc-championship.com/en
 - **ENJOY AI Caribbean · Curaçao**: 7 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://enjoyaicaribbean.com/
 - **OECS Super Regional Robotics**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.steamtournament.com/public-registration?tournament=126b27b2-cf70-443b-b54e-1233b10aaa9d
-- **iCode784 · NTRC Saint Vincent and the Grenadines**: 7 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ntrc.vc/general/ntrcs-i-code784-competition/
+- **iCode784 · NTRC Saint Vincent and the Grenadines**: 7 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ntrc.vc/general/ntrcs-i-code784-competition/
 - **CIPTA · Brunei and ASEAN Invention Awards**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://cipta.utb.edu.bn/
-- **APICTA · Asia Pacific ICT Alliance Awards**: 18 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.apicta.id/faq/
+- **APICTA · Asia Pacific ICT Alliance Awards**: 18 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.apicta.id/faq/
 - **APICTA Taiwan · Junior Student**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://app.apicta.tw/pdf/2026_APICTA_Awards_Guideline.pdf
 - **AIIA iAwards · Australia**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://aiia.com.au/iawards/competition/student-entries/
 - **P@SHA ICT Awards · Pakistan**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://applications.pashaictawards.com/
@@ -327,70 +327,70 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **Young Computer Scientist · FITIS Sri Lanka**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ycs.lk/
 - **Robotics by Olamí ORT**: 17 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.olamiort.edu.mx/robotics-convocatoria
 - **Liga Tabasqueña de Robótica de Competencia**: 8 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://laliga.lati.mx/wp-content/uploads/2026/09/Convocatoria-LTRC-3T-1.pdf
-- **Kanturobot Reloaded · UNE**: 9 карточек, 9 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://progluis.github.io/KantuRobot2026/
-- **BelOAI**: 4 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://edu.gov.by/molodezhnaya-politika/glavnoe-upravlenie-vospitatelnoy-raboty-i-molodezhnoy-politiki/konkurs-beloai/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%20%D0%BF%D0%BE%20%D0%98%D0%98.docx
+- **Kanturobot Reloaded · UNE**: 9 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://progluis.github.io/KantuRobot2026/
+- **BelOAI**: 4 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://edu.gov.by/molodezhnaya-politika/glavnoe-upravlenie-vospitatelnoy-raboty-i-molodezhnoy-politiki/konkurs-beloai/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D1%81%20%D0%BF%D0%BE%20%D0%98%D0%98.docx
 - **Минская открытая лига робототехники · сезон 2026–2027**: 22 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://roboturnir.by/
 - **Минский открытый роботурнир · РобоФинист**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://edu4future.by/project/minskij-otkrytyj-roboturnir
-- **innovatiQ Digital Cup**: 21 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://innovatiq.education/digitalcup/2027/
-- **RoboThink DREAM Thailand**: 2 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robothinkdreamthailand.com/2027?lang=en
-- **Encode Creative Coding**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.encode-world.com/encode-online-creative-coding-competition-2026
-- **ICCADA International Scratch**: 5 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iccada.com/scratch
-- **Main Team Coding Olympiad**: 10 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://main-team.org/documents/exam_schedule_2026_2027.pdf
+- **innovatiQ Digital Cup**: 21 карточек, 16 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://innovatiq.education/digitalcup/2027/
+- **RoboThink DREAM Thailand**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robothinkdreamthailand.com/2027?lang=en
+- **Encode Creative Coding**: 4 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.encode-world.com/encode-online-creative-coding-competition-2026
+- **ICCADA International Scratch**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iccada.com/scratch
+- **Main Team Coding Olympiad**: 10 карточек, 8 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://main-team.org/documents/exam_schedule_2026_2027.pdf
 - **STEM Birds Australian Coding**: 7 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.stembirds.com.au/stem-birds-australian-coding-competition
-- **Code Battle UAE**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://codebattle.tech/
+- **Code Battle UAE**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://codebattle.tech/
 - **Virtual Xplore League · Firefly IO**: 6 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://xploreleague.com/virtual/
 - **FIRST LEGO League Morocco · BIOGLOW 2026/27**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.loop4st.org/fll
 - **UAS4STEM**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://amablog.modelaircraft.org/uas4stem/
-- **FIRST LEGO League · Honduras**: 3 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firsthonduras.org/bioglow-2026
+- **FIRST LEGO League · Honduras**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://firsthonduras.org/bioglow-2026
 - **World Robot Olympiad · Honduras**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wrohonduras.org/wro-2026
-- **Robot Drone League · Urban Rescue 2026/27**: 10 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robotdroneleague.com/
+- **Robot Drone League · Urban Rescue 2026/27**: 10 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robotdroneleague.com/
 - **IYRC Colombia · Edubótica 2027**: 8 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.edubotica.com.co/IYRC/iyrc-colombia-2027
-- **RECF Online Challenges · 2026/27**: 14 карточек, 14 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/competition/online-challenges/
+- **RECF Online Challenges · 2026/27**: 14 карточек, 8 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/teams/competition/online-challenges/
 - **USSEO Human-in-the-Loop Robotics & AI**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://recf.org/online_challenge/usseo-human-in-the-loop-robotics-ai-challenge/
 - **VEXcode VR Autonomous Skills · Global STEM Challenge**: 4 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://kb.vex.com/hc/en-us/articles/53216784941716-Entering-the-VEXcode-VR-Autonomous-Skills-Global-STEM-Challenge
 - **Innokas · Robotics and Programming Tournament**: 8 карточек, 8 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.innokas.fi/en/turnaus-en/innokas-tournament-info/
 - **Zone01 Robotics / WRO Canada · 2027**: 23 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.zone01.ca/index.php/en-ca/events/regionals-2027
-- **FIRST LEGO League Minnesota · BIOGLOW 2026/27**: 21 карточек, 21 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hightechkids.org/fll-explore-overview/fll-explore-festival-schedule/festival-schedule-in-person-events/
-- **FIRST LEGO League East Texas · BIOGLOW 2026/27**: 11 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.kidsroboticfoundation.org/fll/schedule
+- **FIRST LEGO League Minnesota · BIOGLOW 2026/27**: 21 карточек, 9 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hightechkids.org/fll-explore-overview/fll-explore-festival-schedule/festival-schedule-in-person-events/
+- **FIRST LEGO League East Texas · BIOGLOW 2026/27**: 11 карточек, 8 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.kidsroboticfoundation.org/fll/schedule
 - **FIRST LEGO League UK · IET BIOGLOW 2026/27**: 55 карточек, 40 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://education.theiet.org/first-lego-league-programmes/challenge/find-a-tournament-near-you
 - **FIRST LEGO League Ireland · Creative Hut BIOGLOW 2026/27**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://fll.ie/
 - **ENJOY AI Morocco · Robots Makers / Crafters / Titans**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://enjoyaimorocco.org/competition/
 - **Eurobot Junior Tunisia · ATR**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://atr.tn/eurobot.html
 - **ATAST Tunisia · Robotics and science routes**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://atast.org/
 - **DVLA Code Challenge · Wales**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://stem.dvla.gov.uk/dvla-code-challenge/
-- **NKCC România · Scratch Game-Script**: 4 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.nkcc.ikcc.info/
+- **NKCC România · Scratch Game-Script**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.nkcc.ikcc.info/
 - **LSC Challenge Singapore · Scratch and Python**: 5 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.lsc-challenge.org/lsc2026
-- **ITICBOT · Colombia**: 10 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iticbot.com/robotica.html
-- **TEAM Alliance · Sphero Robotics Missions / Blueprint SRC**: 23 карточек, 11 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://teamalliance.org/events/
+- **ITICBOT · Colombia**: 10 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iticbot.com/robotica.html
+- **TEAM Alliance · Sphero Robotics Missions / Blueprint SRC**: 23 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://teamalliance.org/events/
 - **Colorado FIRST · LEGO League Explore**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://coloradofirst.org/programs/fll-explore/
 - **Wonder League Robotics Competition**: 10 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.makewonder.com/robotics-competition/
 - **Amco Robot Challenge**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://amcosummit.com/es/
 - **Amco Liga DesafIA**: 0 карточек, 0 с будущими точными датами. Учебная / посещаемая программа; конкурсных этапов нет. https://amcosummit.com/es/
 - **Junior Robot Competition · Kumamoto**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.npo-hitoproject.or.jp/roborobo/junior-robot-competition-winter/
-- **Liga Nacional de Robótica · Brasil**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.lnrobotica.com.br/
-- **FIRA Brasil · Kids**: 2 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firabrasil.com/fira-kids
+- **Liga Nacional de Robótica · Brasil**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.lnrobotica.com.br/
+- **FIRA Brasil · Kids**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firabrasil.com/fira-kids
 - **RoboCup Canada Open · RoboCupJunior / Primary**: 11 карточек, 11 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robocup.org/events/91
 - **OlimPIA Panamá · Olimpiada Panameña de Inteligencia Artificial**: 3 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://olimpanama-ia.org/
-- **IAC National Science Bee**: 147 карточек, 114 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iacompetitions.com/emssciencebee/
-- **IAC National Mathematics Bee**: 18 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iacompetitions.com/math/
-- **VEX IQ Thailand · Level Up**: 6 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4458.html
-- **STOGO Fest**: 14 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://stogofest.com/guidelines.html
+- **IAC National Science Bee**: 147 карточек, 89 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iacompetitions.com/emssciencebee/
+- **IAC National Mathematics Bee**: 18 карточек, 13 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.iacompetitions.com/math/
+- **VEX IQ Thailand · Level Up**: 6 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-4458.html
+- **STOGO Fest**: 14 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://stogofest.com/guidelines.html
 - **International Spirit of Math® Contest**: 48 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.spiritofmathcontest.com/
 - **International IDN IT FEST**: 9 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://itfest.idn.sch.id/
-- **Shaastra Junior Make-a-Thon**: 4 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://jmt.shaastra.org/
-- **Astra Challenge**: 5 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.astranautas.com/astra-challenge-2026.php
-- **Latvijas Robotikas čempionāts**: 21 карточек, 17 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotuskola.lv/competitions/lrc/2026-2027/
-- **Robotex Eesti**: 12 карточек, 12 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotex.ee/
+- **Shaastra Junior Make-a-Thon**: 4 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://jmt.shaastra.org/
+- **Astra Challenge**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.astranautas.com/astra-challenge-2026.php
+- **Latvijas Robotikas čempionāts**: 21 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotuskola.lv/competitions/lrc/2026-2027/
+- **Robotex Eesti**: 12 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robotex.ee/
 - **TalTech x TTK Folkrace**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://folkrace.ee/
-- **FEMIC Júnior**: 2 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://femic.com.br/regras-de-participacao-virtual/
+- **FEMIC Júnior**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://femic.com.br/regras-de-participacao-virtual/
 - **Learning Sectors · Formula 1 / British Council**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.britishcouncil.org/school-resources/learningsectors/aboutlearningsectors
 - **Tecnikids · EXPO STEAM**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.tecnikidscr.com/expo-steam-2026
 - **Hackathon Nicaragua**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.hackathonicaragua.com.ni/
 - **JovenTech Nicaragua**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.mined.gob.ni/mined-realiza-etapa-nacional-del-festival-de-innovacion-tecnologica-joventech/
 - **Tournoi National de Robotique de Nîmes**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robot-sumo.fr/
-- **International Artificial Intelligence Team Contest**: 5 карточек, 4 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iaitc-official.org/
-- **RoboThink DREAM**: 3 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://dreamchallenge.io/
-- **National Robotics Championship Bangladesh**: 13 карточек, 13 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.nationalroboticschampionship.org/rulebooks/general-rules.md
+- **International Artificial Intelligence Team Contest**: 5 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://iaitc-official.org/
+- **RoboThink DREAM**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://dreamchallenge.io/
+- **National Robotics Championship Bangladesh**: 13 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.nationalroboticschampionship.org/rulebooks/general-rules.md
 - **Junior Labs National Innovation Cup**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://juniorlabs.in/innovation-cup
 - **Uganda National STEM & Robotics Championship**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://asist.ac.ug/events/national-championship-2026
 - **Mubarmij Al Emarat**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.mubarmijalemarat.com/
@@ -398,11 +398,11 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **CRD Robotics & Innovation Championship**: 13 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://crdthailand.com/en
 - **Taiwan Exhibition for Young Inventors · TEYI**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.teyi.org/Client/_InformationPopup/757dd4c116974abda50a23aed10b6ab8
 - **National Robotics Challenge · NRC**: 13 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.thenrc.org/contest-manual
-- **XPERTSTEM**: 7 карточек, 6 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://xpertstem.org/
+- **XPERTSTEM**: 7 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://xpertstem.org/
 - **The Tech Challenge · инженерная программа и showcase**: 0 карточек, 0 с будущими точными датами. Учебная / посещаемая программа; конкурсных этапов нет. https://www.thetech.org/education/tech-challenge/tech-challenge-2027/
 - **Robofest LATAM · México · локальные дисциплины**: 11 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.robofestmexico.org/_files/ugd/f2d401_2e803ec9fb70468bbb51b1fff166a77c.pdf
 - **BajaBot · Tijuana · младшая демонстрация и Mini Sumo**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.bajabot.com/downloads/2026/convocatoria_05.pdf
-- **FIRST LEGO League · Scandinavia**: 55 карточек, 3 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hjernekraft.org/no
+- **FIRST LEGO League · Scandinavia**: 55 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://hjernekraft.org/no
 - **FIRST LEGO League · Hungary · local 2026/27**: 18 карточек, 18 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstlegoleague.hu/bioglow/
 - **FIRST LEGO League · Czechia · local 2026/27**: 9 карточек, 7 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.fllchallenge.cz/tema-rocniku-a-harmonogram-2026-27
 - **FIRST LEGO League · Poland · local 2026/27**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://fll.edu.pl/en/sezon-bioglow
@@ -426,25 +426,25 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **Robokup Croatia · school engineering**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.hztk.hr/robokup-2027.aspx
 - **TEKNOFEST · school projects and Robolig**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.teknofest.org/tr/yarismalar/insanlik-yararina-teknolojiler-yarismasi-ilkokul-seviyesi/
 - **International MEB Robot Competition**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://robot.meb.gov.tr/
-- **WRO · Puerto Rico / Jamaica / USVI**: 5 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro.pr/
+- **WRO · Puerto Rico / Jamaica / USVI**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro.pr/
 - **BETA Hack · Bahamas**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wearebeta.co/beta-hack/
 - **FIRST LEGO League · Belize**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.bhsbes.edu.bz/robotics
-- **Moonhack · Code Club Australia**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://moonhack.com/
+- **Moonhack · Code Club Australia**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://moonhack.com/
 - **YAI Singapore · Youth AI Hackathon**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://yai.sg/
 - **Youth AI Coding · English / Chinese groups**: 6 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.wikkotech.com/airace/
-- **CodeFest · AI Games / Web**: 3 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.codefest.sg/
+- **CodeFest · AI Games / Web**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.codefest.sg/
 - **WHRO Great Computer Challenge**: 2 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://education.whro.org/great-computer-challenge
 - **DVLA Code Challenge**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://stem.dvla.gov.uk/dvla-code-challenge/
 - **Junior Coderz · Code Quest**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://juniorcoderz.com/competition/
 - **UAE InnovAIte · national high school**: 1 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.uae-innovaite.com/
 - **IKCC · own-code Scratch international**: 2 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.ikcc.info/
-- **FIRST Australia · Explore**: 8 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-explore
-- **FIRST Australia · Challenge**: 33 карточек, 26 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-challenge
-- **FIRST Australia · Future Edition**: 4 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-future-edition
-- **FIRST Australia · Tech Challenge**: 12 карточек, 10 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-tech-challenge
-- **FIRST New Zealand · Challenge**: 5 карточек, 2 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstnz.org/challenge
+- **FIRST Australia · Explore**: 8 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-explore
+- **FIRST Australia · Challenge**: 33 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-challenge
+- **FIRST Australia · Future Edition**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-future-edition
+- **FIRST Australia · Tech Challenge**: 12 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-tech-challenge
+- **FIRST New Zealand · Challenge**: 5 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstnz.org/challenge
 - **RoboCupJunior New Zealand · MOI**: 8 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ministryofinspiration.org/robocup-jr-categories/
-- **NZ AquaBots · regional to national**: 3 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ministryofinspiration.org/nz-aquabots-nationals/
+- **NZ AquaBots · regional to national**: 3 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://ministryofinspiration.org/nz-aquabots-nationals/
 - **TechFest Australia · provisional watch**: 9 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://techfestaustralia.com.au/
 - **FIRST Australia · Asia Pacific Open**: 1 карточек, 1 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.firstaustralia.org/first-lego-league-apoc
 - **WRO Kuwait**: 4 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://wro-kuwait.org/
@@ -465,7 +465,7 @@ VEX: 821 из 5584 карточек соревнований (14.7%). Это я�
 - **WRO · Zimbabwe / Girls in STEM Trust**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://girlsinstemtrust.org/
 - **WRO · Mozambique / Osuwela**: 2 карточек, 0 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://drive.google.com/uc?export=download&id=12B27_qlYAcDiwe6UqNV1c7mqe34tl0Xi
 - **FIRST LEGO League · Algeria / Robot Éducatif Algérie**: 0 карточек, 0 с будущими точными датами. Только профиль; календарь этапов не добавлен. https://www.firstinspires.org/hubfs/web/about/report/annual_report_2025.pdf
-- **SESI Brasil · FIRST CANOPY / STEM Racing 2026/27**: 28 карточек, 27 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.sesi.portaldaindustria.com.br/para-voce/robotica
+- **SESI Brasil · FIRST CANOPY / STEM Racing 2026/27**: 28 карточек, 5 с будущими точными датами. Есть профиль и карточки; местный охват частичный. https://www.sesi.portaldaindustria.com.br/para-voce/robotica
 
 ## Крупные выставки: календарные карточки
 

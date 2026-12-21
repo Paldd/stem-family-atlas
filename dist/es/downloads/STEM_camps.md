@@ -15748,7 +15748,7 @@ Costo: 2027 - CHF 5 810/2 semanas; CHF 8 300/3 semanas.
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Conforma un mínimo 8 años. Oscar: B 2027 Sí. 6–7; mínimo estándar 8 años. Gastos adicionales: Idioma CHF 300/cambio; Ginebra CHF 200/Niño/dirección. FAQ Dice 50 minutos de idioma, Página de cálculo — 1 hora: especificar. Pago: CHF 1 500 a la cuenta de valor; Saldo a 30.04.2027.
 Fuente: https://www.campmontana.ch/faq
-Comprobado: 2026-10-04
+Verificado: 2026-12-20
 
 ### CP006-20270704-20270717 · Institut Montana Zugerberg · 2 semanas · day/boarding · 2027-07-04国2027-07-17
 
@@ -15892,7 +15892,7 @@ Costo: 2027 - CHF 13,500 / 3 semanas - pagos complementarios y condiciones de ar
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: B 2027 9–10 años: General Classic/Mountain/My Family Por edad, Pero por la mañana. Tech & Robotics c 11 No disponible. Considerar las ciencias/outdoor u otro tipo de intensificación técnica; idioma y dificultad de aclarar. Oscar: Principales Le Rosey programas c 8 años. Edad 6+ No se trasladan a los campamentos de las hermanas. Gastos adicionales: Gastos personales y dinero en efectivo, Vuelo a casa, Visados y llegadas fuera de la ventana oficial por separado. en el sector financiero PDF Todavía. SUMMER 2026: No se incluye el seguro de cancelación, CHF150 De dinero de bolsillo hasta que se vayan; Monto/Reglas 2027 no declaradas por el tratado. Pago: FAQ: CHF1 000 No reembolsable/Depósito no transferible a la tarifa. Referencia financial-conditions.pdf - Sí, claro. SUMMER 2026: devolución 70% antes 1 mayo 2026 y la falta de devolución no puede aplazarse más adelante 1 mayo 2027. Se necesita un nuevo tratado; precio My Family 13 200/13 500 hasta-Se mantiene.
 Fuente: https://www.roseysummercamps.ch/
-Comprobado: 2026-10-05
+Verificado: 2026-12-20
 
 ### CP009-20270704-20270717 · Le Rosey Summer Camps · My Family · 2 semanas · 2027-07-04国2027-07-17
 
@@ -18820,7 +18820,7 @@ Precio: 2026/27 · JPY 137 250 · Grades 1–6 · y condiciones del expediente
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: 2017 Entra en birth range; Necesitas una clase adecuada., fluent EN y preparación para el internado. Oscar: 2020 Sólo se aplica al nacimiento, a más tardar 01.04.2020; También Grade 1+. Más tarde, esta fecha es la actual winter No encaja. Gastos adicionales: Ski set +9 000, Ropa +6 000; luggage shipping Por separado; Nagoya +15 000; Deducción para los visitantes 7 000. Pago: Pago completo; cancelar 20–8/7–2/1 días: 20/30/40%, al día antes check-in 50%, más tarde 100%. De la devolución de la devolución 3,6% card fee; Las opciones se incluyen en la base de retención.
 Fuente: https://www.english-adventure.org/en/winter/
-Se ha comprobado: 2026-11-05
+Verificado: 2026-12-20
 
 ### CP075-20270103-20270106 · English Adventure · Winter Holiday · English Immersion · 3 Noche. / 4 días · 2027-01-03–2027-01-06
 
@@ -18836,7 +18836,7 @@ Precio: 2027 · JPY 120 800 · Grades 1–6 · y condiciones del expediente
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: 2017 Entra en birth range; Necesitas una clase adecuada., fluent EN y preparación para el internado. Oscar: 2020 Sólo se aplica al nacimiento, a más tardar 01.04.2020; También Grade 1+. Más tarde, esta fecha es la actual winter No encaja. Gastos adicionales: Ski set +9 000, Ropa +6 000; luggage shipping Por separado; Nagoya +15 000; Deducción para los visitantes 7 000. Pago: Pago completo; cancelar 20–8/7–2/1 días: 20/30/40%, al día antes check-in 50%, más tarde 100%. De la devolución de la devolución 3,6% card fee; Las opciones se incluyen en la base de retención.
 Fuente: https://www.english-adventure.org/en/winter/
-Se ha comprobado: 2026-11-05
+Verificado: 2026-12-20
 
 ### CP077-20261012-20261016 · LCCL · Early Creators · Early Creators · 14:30–17:30 · 2026-10-12–2026-10-16
 
@@ -38324,7 +38324,7 @@ Precio: 2027 · CHF5 500/Niño/Dos semanas. a Oscar 6–7 Necesitas una sola. Ju
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Sólo después de la fecha efectiva 10-El verano de la carrera. Después de tres años de competencia, se necesitan tareas para los participantes experimentados.; complejidad, El reloj y el profesor inglés aún no han sido identificados. Oscar: B 2027 Sí. 6–7, mínimo 10. Personal Junior7–9 Después de 7-años, no STEM. Gastos adicionales: Transferido PDF Sin año: Ginebra CHF 100 En un lado/200 Por ahí.-Retroceder, Aterrizaje 09–19/Salida 11–19; Estación Lausanne55/110,08–18. Noche extra 215/El niño sólo se puede obtener por acuerdo previo. El formulario actual ofrece un seguro no obligatorio contra lesiones/Enfermedades 140/Niño/cambio. En condiciones de reserva y en el folleto Leysin en metadatos 2026: de la aplicación de la Convención a los 2027 confirmar. La lealtad se considera según las diferentes estaciones de verano de la familia; Dos turnos o dos niños en el primer verano no dan descuentos. Después de un verano, con las reservas siguientes hasta finales de noviembre 200/Niño, a otros niveles. El operador utiliza el descuento manualmente después de la reserva. Pago: Conectado PDF nombre Parent Guide2026 en metadatos; Contrato definitivo 2027 Si no, lo harás.. En él.: Anticipo no reembolsable CHF1 000 a la cuenta del precio 48 h, Saldo a 1 mayo; después 1 pago total de los gastos 48 h. Cancelación antes 1 Mayo de mayo,1–31 mayo 50%Cargos pagados, c 1 junio antes de la carrera 100%; después de que se inicie sin devolver. Si se elimina el programa temático-por un pequeño conjunto ofrece una alternativa o devolución de este programa. Ningún pago de tarjeta. El tiempo de información sobre la carretera se va: PDF Al mismo tiempo 1 mayo y 15 mayo, forma mínima 30 días antes de la llegada. No es el plazo de inscripción.. Aplicabilidad de las condiciones 2027 y el cálculo de las retenciones de garantía.
 Fuente: https://www.villagecamps.com/STEM-robotics-summer-school-camp-in-leysin-switzerland
-Comprobado: 2026-10-05
+Verificado: 2026-12-20
 
 ### CP622-20270718-20270731 · Village Camps · Leysin STEM & Robotics · 2027-07-18–2027-07-31
 
@@ -38340,7 +38340,7 @@ Precio: 2027 · CHF5 500/Niño/Dos semanas. a Oscar 6–7 Necesitas una sola. Ju
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Sólo después de la fecha efectiva 10-El verano de la carrera. Después de tres años de competencia, se necesitan tareas para los participantes experimentados.; complejidad, El reloj y el profesor inglés aún no han sido identificados. Oscar: B 2027 Sí. 6–7, mínimo 10. Personal Junior7–9 Después de 7-años, no STEM. Gastos adicionales: Transferido PDF Sin año: Ginebra CHF 100 En un lado/200 Por ahí.-Retroceder, Aterrizaje 09–19/Salida 11–19; Estación Lausanne55/110,08–18. Noche extra 215/El niño sólo se puede obtener por acuerdo previo. El formulario actual ofrece un seguro no obligatorio contra lesiones/Enfermedades 140/Niño/cambio. En condiciones de reserva y en el folleto Leysin en metadatos 2026: de la aplicación de la Convención a los 2027 confirmar. La lealtad se considera según las diferentes estaciones de verano de la familia; Dos turnos o dos niños en el primer verano no dan descuentos. Después de un verano, con las reservas siguientes hasta finales de noviembre 200/Niño, a otros niveles. El operador utiliza el descuento manualmente después de la reserva. Pago: Conectado PDF nombre Parent Guide2026 en metadatos; Contrato definitivo 2027 Si no, lo harás.. En él.: Anticipo no reembolsable CHF1 000 a la cuenta del precio 48 h, Saldo a 1 mayo; después 1 pago total de los gastos 48 h. Cancelación antes 1 Mayo de mayo,1–31 mayo 50%Cargos pagados, c 1 junio antes de la carrera 100%; después de que se inicie sin devolver. Si se elimina el programa temático-por un pequeño conjunto ofrece una alternativa o devolución de este programa. Ningún pago de tarjeta. El tiempo de información sobre la carretera se va: PDF Al mismo tiempo 1 mayo y 15 mayo, forma mínima 30 días antes de la llegada. No es el plazo de inscripción.. Aplicabilidad de las condiciones 2027 y el cálculo de las retenciones de garantía.
 Fuente: https://www.villagecamps.com/STEM-robotics-summer-school-camp-in-leysin-switzerland
-Comprobado: 2026-10-05
+Verificado: 2026-12-20
 
 ### CP623-20261019-20261023-20261019 · Whizz Kidz · La Petite École holiday camps · Medley Mayhem · The Ring · 2026-10-19–2026-10-23
 
@@ -41828,7 +41828,7 @@ Precio: 2027 · CHF375/5medio día o595/5Días completos por hijo. En la página
 Entrada: solicitud individual al operador; trayectoria exacta, edad, idioma y disponibilidad de espacio.
 Limitaciones: Matvey: Edad8–10 Ajustado; EN-only apoyo de laboratorio. Oscar: Más joven8 en2026–27. Gastos adicionales: La cena es la suya. lunchbox;08:00o do18:00 por solicitud CHF25/hora. Vivienda/Seguro familiar por separado. Pago: Condiciones de redacción conexas2019: >30días CHF50;30–10 retención50%;10–0días100%. Algunos CHF50 admin Y exactamente10Días de incertidumbre. Enfermedades/Lesiones con certificado médico — Exclusión. Un error de edad puede llevar a la cancelación sin devolución; aplicabilidad2027 confirmar.
 Fuente: https://xlabs.ch/en/geneva/camps
-Comprobado: 2026-10-05
+Verificado: 2026-12-20
 
 ### CP757-20270705-20270709 · École M · Summer English Immersion · 2027-07-05–2027-07-09
 

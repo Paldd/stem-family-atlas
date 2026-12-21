@@ -128,6 +128,11 @@ current_audits = [
                  'taiwan-maker-and-science-fair-audit-v388.json',
                  'mexico-regular-robotics-and-ayarco-audit-v389.json')
 ]
+# Preserve the current registration fields through older enrichment imports.
+refresh_ids = set(json.loads((ROOT/'data/registration-review-v390.json').read_text())['updated_ids'])
+refresh_fields = {e['id']: {k: deepcopy(e[k]) for k in ('checked', 'action', 'proof', 'age', 'registration_status', 'availability', 'source', 'start', 'end', 'deadline', 'deadline_note', 'deadline_label', 'deadline_utc', 'date_status', 'date_conflict') if k in e}
+                  for e in d['events'] if e['id'] in refresh_ids}
+assert refresh_fields.keys() == refresh_ids
 current_event_ids = {i for audit in current_audits for i in audit.get('legacy_overlay_event_ids', [])}
 current_league_ids = {i for audit in current_audits for i in audit.get('legacy_overlay_league_ids', [])}
 current_events = {e['id']: deepcopy(e) for e in d['events'] if e['id'] in current_event_ids}
@@ -340,6 +345,8 @@ enrich_v210(d)
 
 d['events'] = [current_events.get(e['id'], e) for e in d['events']]
 d['asof'] = max(source_asof, d['asof'])
+for e in d['events']:
+    e.update(refresh_fields.get(e['id'], {}))
 for event in d['events']:
     for _, day in timed_public_days(event):
         start = local_to_utc(day['date'], day['start_time'], day['timezone'])

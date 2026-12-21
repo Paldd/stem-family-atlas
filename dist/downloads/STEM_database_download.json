@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "download": "STEM_database.zip",
-  "archive_bytes": 9662289,
-  "archive_sha256": "2085678185406816f46b87ca870c89486bfec92369ee32fa2ff026dc77480a65",
+  "archive_bytes": 9678081,
+  "archive_sha256": "7d75711c40c38c11a75d84388b8d345478302bda5fe19c42dc2802d39a27d85f",
   "sqlite_entry": "STEM_database.sqlite",
-  "sqlite_bytes": 107277312,
-  "sqlite_sha256": "b8ba8bb03c0ae8796e84926cac9f9fcefb673f7cc6c6154602310f8780549f3f",
+  "sqlite_bytes": 107356160,
+  "sqlite_sha256": "0ad85673cda4c82916cc7a1c0ee77bc64656c2c032932abdbc01e7640c5f594b",
   "raw_download_available": false,
   "complete_database": true,
   "instructions": "Распакуйте архив: внутри полная база SQLite и README. Сжатие без удаления записей."

@@ -120,7 +120,7 @@ Acceso: Operador local Fundación STEAM publica ambas inscripciones hasta 30 de 
 Precio: CRC: Explore — 1 equipo 70000 / 1 kit; 3 equipos 120000 / 3 kits; 5 equipos 175000 / 5 kits. Challenge — 1 equipo 220000 / 1 kit; 3 equipos 265000 / 1 kit; 5 equipos 295000 / 1 kit. Paquetes por equipo, no tarifas por niño. Póster incluye inscripción, set de categoría, material digital, medalla LEGO y certificado digital para participantes. Contenido de kit, inclusión de robot programable, impuestos, envío, entrenador, ordenador y viaje requieren factura aparte.
 Limitaciones: Publicado Founders, sin trasladar condiciones de equipo Future Edition México a Costa Rica. Medalla y certificado del paquete son participación; puesto Challenge y cupo internacional requieren acta / decisión separada. Una Explore cuesta 70000; Challenge + Explore separados 220000 + 70000 = 290000 CRC antes de suplementos sin confirmar. Fecha general no fija hora separada de Explore o Challenge.
 Fuente: https://fundacionsteam.org/cmsevents/festival-nacional-de-robotica/
-Se ha comprobado: 2026-11-08
+Verificado: 2026-12-20
 
 ### C004 · FIRST LEGO League BIOGLOW — Explore / Challenge
 
@@ -255,7 +255,7 @@ Se ha comprobado: 2026-11-07
 ### E002 · Talent Land México 2027
 
 Fecha: 2027-04-27 - 2027-04-29
-Edad: niños con permiso de adulto y firmado
+Edad: De los 3 a los 17 años se exige entrada de pago y registro de menores. El padre, la madre o el tutor debe autorizarlo por escrito.
 Sí.
 Sí.
 Idioma: ES
@@ -263,7 +263,7 @@ Entrada: billete + autorización de los padres; hakatones según reglas separada
 Costo: Billetes de edición 2027 para verificar; los precios viejos no se pueden transferir
 Limitaciones: La asistencia a la exposición no confirma la admisión de un adulto a un hackathon; camping ○ formato separado.
 Fuente: https://talent-land.mx/terminos
-Comprobado: 2026-09-29
+Verificado: 2026-12-20
 
 ### E003 · Maker Faire Costa Rica — 2027
 
@@ -497,7 +497,7 @@ Acceso: RRID de cada alumno y coach → evento → challenge → division → in
 Precio: Página del evento: 580 USD por cada alumno y coach; lista de eventos: 650 USD sin unidad de pago. Discrepancia sin resolver. Mínimo 2 alumnos + 1 coach: cálculo base según primera tarifa 1740 USD para esas tres personas, no factura familiar completa. Confirmar equipo, viaje, adultos y Oscar como visitantes, impuestos, cancelación e inclusión de alojamiento.
 Limitaciones: 25–28 de febrero de 2027 es periodo del festival, día concreto de cada challenge desconocido. Cuota por persona, no por equipo completo. Alojamiento de Ruta Científica vecina no se traslada al paquete robótico. Houston requiere admisión siguiente separada, no premio automático por viajar.
 Fuente: https://www.roboraveinternational.org/en/events/roborave-puerto-vallarta-open-2027
-Se ha comprobado: 2026-11-09
+Verificado: 2026-12-20
 
 ### C083 · RoboRAVE Guanajuato Open 2027
 
@@ -510,7 +510,7 @@ Entrada: En primer lugar, RRID gratis, luego un equipo y un permiso de pago para
 Costo: No se ha publicado el valor actual
 Limitaciones: 21–22 de mayo de 2027 figuran como provisionales. Antes de viajar, confirmar fecha, sede exacta y disciplina elegida.
 Fuente: https://roboraveinternational.org/eventos/roborave-guanajuato-open-2027
-Se ha comprobado: 2026-11-09
+Verificado: 2026-12-20
 
 ### E041 · World Science & Technology Expo — Ruta Científica Puerto Vallarta 2027
 
@@ -562,7 +562,7 @@ Acceso: Confirmar las condiciones de invitación o selección escolar en la fich
 Precio: Portal y Bases locales indican ausencia de cuota Robótica Móvil; confirmar invitación y gastos obligatorios finales. Cuota de evento y VEX-ID son distintos. Convocatorias anuncian subsidio del 100% de VEX-ID para equipos mexicanos; confirmar aplicación a familia residente en Costa Rica. Robot, campo, piezas de temporada, portátil, mentor, seguro y viaje no incluidos en esa línea de cero.
 Limitaciones: Se requiere cuaderno de ingeniería y tres resúmenes preparados por alumnos: temporada, código y fuentes externas / credits. Equipo sin código exento de resumen de código. Ayudan a entrevista, no son tres premios separados; el niño debe comprender y explicar su solución. Se requiere cuaderno de ingeniería y tres resúmenes preparados por alumnos: temporada, código y fuentes externas / credits. Equipo sin código exento de resumen de código. Ayudan a entrevista, no son tres premios separados; el niño debe comprender y explicar su solución. Punto 11 exige acreditar matrícula regular en institución participante con documento escolar vigente. Acordar admisión de club independiente, homeschooling o equipo de Costa Rica a esta convocatoria mexicana; nacionalidad infantil no determina país del equipo. Payment Deadline de página señala enero de 2026 erróneamente para torneo de enero de 2027. Calendario conserva Registration Deadline de 2027; sin planificar pago con año antiguo.
 Fuente: https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-5421.html
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### C514 · 7° Campeonato Internacional de Robótica y habilidades STEM
 
@@ -575,7 +575,7 @@ Acceso: Punto 11 exige acreditar matrícula regular en institución participante
 Precio: PDF oficial enlazado: Robótica Móvil / VEX Air sin cuota de inscripción del evento. Robótica Colaborativa / AI & IoT aparte cuestan 1000 MXN + IVA; no es precio IQ ni automáticamente de VEX AI. Cuota de evento y VEX-ID son distintos. Convocatorias anuncian subsidio del 100% de VEX-ID para equipos mexicanos; confirmar aplicación a familia residente en Costa Rica. Robot, campo, piezas de temporada, portátil, mentor, seguro y viaje no incluidos en esa línea de cero.
 Limitaciones: Se requiere cuaderno de ingeniería y tres resúmenes preparados por alumnos: temporada, código y fuentes externas / credits. Equipo sin código exento de resumen de código. Ayudan a entrevista, no son tres premios separados; el niño debe comprender y explicar su solución. Se requiere cuaderno de ingeniería y tres resúmenes preparados por alumnos: temporada, código y fuentes externas / credits. Equipo sin código exento de resumen de código. Ayudan a entrevista, no son tres premios separados; el niño debe comprender y explicar su solución. Punto 11 exige acreditar matrícula regular en institución participante con documento escolar vigente. Acordar admisión de club independiente, homeschooling o equipo de Costa Rica a esta convocatoria mexicana; nacionalidad infantil no determina país del equipo. Convocatorias vigentes condicionan validez de ciertos pases mundiales a participar en otros dos campeonatos de temporada, incluido Girl Powered. Sin embargo Girl Powered admite solo equipos femeninos. Contradicción para equipo masculino requiere aclaración escrita; ruta garantizada de hermanos a Worlds sin confirmar. No demuestra prohibición de todos los torneos mundiales VEX para niños. Payment Deadline aún indica enero de 2026; Registration Deadline confirmado corresponde a enero de 2027. Encabezado International y texto general que dice National discrepan; sin deducir cupo Signature / Worlds solo de encabezado.
 Fuente: https://events.vex.com/robot-competitions/vex-iq-competition/RE-VIQRC-26-5432.html
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### C597 · XVIII Campeonato Nacional de Robótica y STEM
 
@@ -952,7 +952,7 @@ Acceso: Acceso gratuito para profesionales del sector mayores de 21 años. Prein
 Costo: Entrada gratuita a la feria con registro.
 Limitaciones: 23–25 de febrero de 2027, de 12:00 a 19:00 cada día, Cintermex.
 Fuente: https://expomanufactura.com.mx/
-Se ha comprobado: 2026-11-09
+Verificado: 2026-12-20
 
 ### E097 · Smart Technology Expo 2026
 
@@ -1042,8 +1042,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 30 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-cdmx-tec-de-monterrey/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C790 · FTC México · Regional Nuevo León · San Pedro · BIOBUZZ 2026–2027
 
@@ -1055,8 +1055,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 31 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-nuevo-leon-san-pedro/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C791 · FTC México · Regional CDMX · Maguen David · BIOBUZZ 2026–2027
 
@@ -1068,8 +1068,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 10 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-cdmx-colegio-hebreo-maguen-david/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C792 · FTC México · Regional Coahuila · Torreón · BIOBUZZ 2026–2027
 
@@ -1081,8 +1081,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 30 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-coahuila-torreon/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C793 · FTC México · Regional Jalisco · Guadalajara · BIOBUZZ 2026–2027
 
@@ -1094,8 +1094,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 20 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-jalisco-guadalajara/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C794 · FTC México · Regional Chihuahua · BIOBUZZ 2026–2027
 
@@ -1107,8 +1107,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 18 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-chihuahua-chihuahua/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C795 · FTC México · Regional Estado de México · Toluca · BIOBUZZ 2026–2027
 
@@ -1120,8 +1120,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 24 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-edo-mex-metepec/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C796 · FTC México · Regional Yucatán · Mérida · BIOBUZZ 2026–2027
 
@@ -1133,8 +1133,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 16 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-yucatan-merida/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C797 · FTC México · Regional San Luis Potosí · BIOBUZZ 2026–2027
 
@@ -1146,8 +1146,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 18 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-slp-san-luis-potosi/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C798 · FTC México · Regional Estado de México · Cuautitlán · BIOBUZZ 2026–2027
 
@@ -1159,8 +1159,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 20 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-edo-mex-cuautitlan/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C799 · FTC México · Regional Nuevo León · San Nicolás · BIOBUZZ 2026–2027
 
@@ -1172,8 +1172,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Activar el equipo oficial FIRST ○ pago de temporada local ○ solicitud separada para la fase regional. Recepción del equipo de Costa Rica y derecho a la cuota nacional.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 24 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/regional-nuevo-leon-san-nicolas/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/#regionales
+Verificado: 2026-12-20
 
 ### C800 · FTC México · Nacional CDMX · Azcapotzalco · BIOBUZZ 2026–2027
 
@@ -1185,8 +1185,8 @@ Idioma: ES: Páginas locales; EN: material mundial.
 Entrada: Orden oficial FIRST → Etapas regionales resueltas → Selección nacional. Procedimiento de calificación vigente 2026–2027 y la cuota extranjera para confirmar.
 Precio: Página México: US$350 Activar FIRST + MX$7 500 temporada; regional MX$3 750 c IVA. Cuenta actual, Aranceles y contribución nacional; robot, y viajes.
 Limitaciones: En la página de campo Number of Participants: 44 órdenes; No es un saldo de espacio comprobado.. El tiempo de las páginas no es el horario completo: Y CDMX Tec muestra 03:00. Antiguos lineamientos tienen versiones 2024–2025 / 2025–2026; - ¿Qué? HOME EVENT y cuotas no arrastradas a la temporada 2026–2027. Los pases de los niños no se publican en las páginas consultadas.
-Fuente: https://www.first.org.mx/fm/evento/torneo-nacional-cdmx-azcapotzalco/
-Se ha comprobado: 2026-11-09
+Fuente: https://first.org.mx/nacional/
+Verificado: 2026-12-20
 
 ### C805 · TecPro Costa Rica · Artifact Fest · 2026
 
@@ -2200,7 +2200,7 @@ Acceso: Explore para edades de 6–10 años. Equipo de 3–6 menores y una perso
 Precio: Un equipo Explore CRC 70000, con 1 kit de temporada en el paquete. Confirmar aparte SPIKE Essential, entrenador y factura total.
 Limitaciones: Publicado Founders, sin trasladar condiciones de equipo Future Edition México a Costa Rica. Medalla y certificado del paquete son participación; puesto Challenge y cupo internacional requieren acta / decisión separada. Una Explore cuesta 70000; Challenge + Explore separados 220000 + 70000 = 290000 CRC antes de suplementos sin confirmar. Fecha general no fija hora separada de Explore o Challenge.
 Fuente: https://fundacionsteam.org/cmsevents/festival-nacional-de-robotica/
-Se ha comprobado: 2026-11-08
+Verificado: 2026-12-20
 
 ### C1296 · FIRST LEGO League Costa Rica · BIOGLOW Challenge
 
@@ -2213,7 +2213,7 @@ Acceso: Challenge para edades de 9–16 años. Equipo de 3–8 menores y una per
 Precio: Un equipo Challenge CRC 220000, con 1 kit de temporada en el paquete. Confirmar aparte si incluye el robot programable y la factura total.
 Limitaciones: Publicado Founders, sin trasladar condiciones de equipo Future Edition México a Costa Rica. Medalla y certificado del paquete son participación; puesto Challenge y cupo internacional requieren acta / decisión separada. Una Explore cuesta 70000; Challenge + Explore separados 220000 + 70000 = 290000 CRC antes de suplementos sin confirmar. Fecha general no fija hora separada de Explore o Challenge.
 Fuente: https://fundacionsteam.org/cmsevents/festival-nacional-de-robotica/
-Se ha comprobado: 2026-11-08
+Verificado: 2026-12-20
 
 ### C1308 · Academia STEM · Chihuahua Zona Centro · 2026-11-09
 
@@ -4193,7 +4193,7 @@ Se ha comprobado: 2026-11-07
 
 ### C4190 · Torneo Estatal de Michoacan · VEX V5 · High School
 
-Fecha: 2026-12-03 国 2026-12-04
+Fecha: 2026-11-18 — 2026-11-18
 edad: VEX V5 High hasta 19 años al 1 de junio de 2027. El participante aún estudia en la escuela. Confirmar curso local.
 Matvey: Condicional. La participación depende de la escuela o de una invitación.
 Oscar: Condicional. La participación depende de la escuela o de una invitación.
@@ -4202,7 +4202,7 @@ Acceso: El portal muestra inscripción abierta. Confirmar por separado el acceso
 Precio: La ficha indica inscripción gratuita. ID de equipo, material y viaje por separado.
 Limitaciones: La ficha publica el formato de entrevista y de entrega del cuaderno. Comprobar el plazo del cuaderno aparte del registro.
 Fuente: https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-5426.html
-Se ha comprobado: 2026-11-07
+Verificado: 2026-12-20
 
 ### C4223 · Torneo Local de Robótica VEX IQ - Anglo Aleman · Elementary
 
